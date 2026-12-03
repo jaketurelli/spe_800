@@ -1,0 +1,82 @@
+This is BibTeX, Version 0.99d (TeX Live 2019/Debian)
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: speManual.aux
+A level-1 auxiliary file: spePrologue.aux
+A level-1 auxiliary file: speIntroduction.aux
+A level-1 auxiliary file: speDevelopmentPlan.aux
+A level-1 auxiliary file: speSystemContext.aux
+A level-1 auxiliary file: speUserStories.aux
+A level-1 auxiliary file: speRequirements.aux
+A level-1 auxiliary file: speUseCases.aux
+A level-1 auxiliary file: speArchitectureOverview.aux
+A level-1 auxiliary file: speUserInterfaceDesign.aux
+A level-1 auxiliary file: speLogicalView.aux
+A level-1 auxiliary file: speProcessView.aux
+A level-1 auxiliary file: speDevelopmentView.aux
+A level-1 auxiliary file: spePhysicalView.aux
+A level-1 auxiliary file: speImplementation.aux
+A level-1 auxiliary file: speTests.aux
+A level-1 auxiliary file: speTraceability.aux
+A level-1 auxiliary file: speVerification.aux
+A level-1 auxiliary file: speValidation.aux
+A level-1 auxiliary file: speRelease.aux
+A level-1 auxiliary file: speDocumentGuide.aux
+A level-1 auxiliary file: speEmbeddedSystemsProfile.aux
+A level-1 auxiliary file: speAIAgentGuide.aux
+A level-1 auxiliary file: speAIImplementationWorkflow.aux
+A level-1 auxiliary file: speAIPromptLog.aux
+A level-1 auxiliary file: speTestEvidence.aux
+A level-1 auxiliary file: speDocumentHistory.aux
+The style file: IEEEtran.bst
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated wiz_functions (elt_size=4) to 6000 items from 3000.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Database file #1: speReferences.bib
+-- IEEEtran.bst version 1.10 (2002/09/27) by Michael Shell.
+-- http://www.ctan.org/tex-archive/macros/latex/contrib/supported/IEEEtran/
+-- See the "IEEEtran_bst_HOWTO.pdf" manual for usage information.
+
+Done.
+You've used 9 entries,
+            3975 wiz_defined-function locations,
+            871 strings with 8764 characters,
+and the built_in function-call counts, 4096 in all, are:
+= -- 287
+> -- 55
+< -- 46
++ -- 31
+- -- 6
+* -- 188
+:= -- 713
+add.period$ -- 9
+call.type$ -- 9
+change.case$ -- 7
+chr.to.int$ -- 138
+cite$ -- 9
+duplicate$ -- 302
+empty$ -- 298
+format.name$ -- 0
+if$ -- 868
+int.to.chr$ -- 0
+int.to.str$ -- 9
+missing$ -- 63
+newline$ -- 65
+num.names$ -- 0
+pop$ -- 153
+preamble$ -- 1
+purify$ -- 0
+quote$ -- 2
+skip$ -- 307
+stack$ -- 0
+substring$ -- 156
+swap$ -- 248
+text.length$ -- 0
+text.prefix$ -- 0
+top$ -- 5
+type$ -- 0
+warning$ -- 0
+while$ -- 2
+width$ -- 10
+write$ -- 109
