@@ -8,5 +8,80 @@ Explain the major design choices and why they address the design drivers.
 
 \section{How to Use This Chapter}
 Explain the forces that shape the design, the major decisions, alternatives considered, and consequences. Use the 4+1 views only when they help readers answer different architectural questions.
-\section{Decision Template and Example}
-\textbf{ARC-001:} \textit{[Decision]}; \textbf{Drivers:} \textit{[quality attributes and constraints]}; \textbf{Rationale:} \textit{[why selected]}; \textbf{Consequences:} \textit{[benefits, trade-offs, and risks]}. Example: use an asynchronous message queue to protect request processing from transient downstream outages; this improves resilience but introduces eventual consistency.
+\section{ADC0804 Analog-Input Architecture Candidate}
+\label{Section:ADC0804Architecture}
+The supplied course scenario supports a candidate path: analog sensor input to
+the \gls{adc0804}; digital observations plus a separate clock/counter input to a local
+acquisition component; qualification and timing metadata in the host-side
+software boundary; and a derived status/data product for the intended
+consumer. The exact hardware/software boundary, capture profile, and interface
+contract remain TBD. The Chapter 14 free-running Bit Bang lab reads present
+pin levels and can observe a transition between bits; it is not evidence of a
+coherent or lossless sample stream \cite{MSEStudentV144}.
+
+\textbf{Candidate architecture decision ARC-ADC-001:} Preserve local raw ADC
+observations separately from qualification and mission-facing publication.
+\textbf{Status:} Candidate. \textbf{Owner:} Jacob Turelli (decision authority
+TBD); integration owner TBD. \textbf{Rationale:} The course scenario
+distinguishes the eight-bit local acquisition path from the derived
+mission-facing product and states that selection of \gls{oms} does not determine
+conversion timing, sample integrity, buffering, or recovery
+\cite{MSEStudentV144}. \textbf{Consequences:} It keeps hardware acquisition
+and mission product contracts reviewable separately; it requires explicit
+sample identity, status, \gls{freshness}, and failure mappings before integration.
+
+\section{OMS Research and Applicability}
+\label{Section:OMSApplicability}
+\textbf{Research record, accessed December 3, 2026:}
+\begin{itemize}
+\item The U.S. Air Force Open Arsenal \emph{Mission Systems Architectures}
+overview describes its public mission-systems architecture resources
+\cite{OpenArsenalMissionArchitectures}. The official \emph{Platforms} page
+describes platform architecture context and now places OMS among the
+historical foundations incorporated into \gls{amsgra}; this evolution alone does
+not change a program's governing contract \cite{OpenArsenalPlatforms}.
+\item The official OMS repository README identifies OMS Definition and
+Documentation Version 2.5 as released January 22, 2026 and provides the
+standard package \cite{OMSRepositoryV25}. OMSC-STD-001 Revision M,
+\emph{OMS Standard Version 2.5}, states in \S 1.1 that its RQMT statements and
+VCRM define obligations for an Adopting Program claiming OMS compliance;
+\S 3.2 describes the reference architecture, \S 3.3 the message set/schema,
+\S 3.4.2--3.4.5 state/status, time, and \gls{cal} concepts, and \S 6 describes
+architecture elements and data exchanges across the \gls{asb} and other
+defined interfaces \cite{OMSStandardV25}. The student scenario names \gls{uci}
+as a possible mission-contract basis; it does not identify a message or schema.
+\item The course assignment cites DoWI 8430.01, \emph{Accelerated Mission
+Software}, paragraphs 2.8.c and 3.2.e, for program policy review. The official
+DoW Issuances index lists DoWI 8430.01 dated September 8, 2026
+\cite{DoWI843001Index}. The official full-text PDF could not be retrieved
+during this review; the cited paragraphs' content and applicability are
+therefore not represented here as independently verified facts.
+\end{itemize}
+
+\textbf{Applicability recommendation:} Keep OMS as a candidate only for the
+mission-gateway/service boundary if the responsible program selects OMS and a
+mission consumer requires that integration. The local ADC0804/FT245R or
+UM245R acquisition path is a hardware/electrical and host-driver interface;
+the reviewed OMS architecture concerns mission-package elements and their
+standardized data exchanges. No OMS conformance, UCI message, CAL profile,
+status mapping, or security policy is approved by the supplied context. Defer
+conformance claims pending a named adopting program, baseline/revision,
+mission consumer, service boundary, and integration owner. The two mission
+interface requirements \RequirementRef{REQ-I-004} and
+\RequirementRef{REQ-I-005} are project-derived candidates; their mappings and
+semantics remain TBD, not mandates inferred from OMS.
+
+\section{Other Open Architecture Decisions}
+\label{Section:OtherOpenArchitectureDecisions}
+\begin{itemize}
+\item Select the acquisition profile: free-running asynchronous Bit Bang,
+controlled handshake, asynchronous FIFO, or another documented design.
+Owner: Jacob Turelli (authority TBD) with hardware owner TBD.
+\item Decide whether a full-width coherent capture mechanism is required and
+how the ADC conversion event is observed. Owner: Jacob Turelli (authority TBD)
+with hardware/integration owner TBD.
+\item Define the sensor, counter, sample identity, timestamp event, workload,
+buffering, overload, recovery, and validation semantics listed in
+\hyperref[Section:SensorOpenDecisions]{the open-decision register}. Owner:
+Jacob Turelli (authority TBD) with stakeholder owners TBD.
+\end{itemize}

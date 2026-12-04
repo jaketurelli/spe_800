@@ -8,5 +8,17 @@ Explain how the system behaves while it is running.
 
 \section{How to Use This Chapter}
 Describe runtime behavior, concurrency, state transitions, workflows, error handling, and significant sequences. Use activity, sequence, or state diagrams when prose is insufficient.
-\section{Example State Model}
-Request states are Draft, Submitted, Under Review, Approved, Rejected, and Cancelled. Submission moves Draft to Submitted only when required data is valid. Approval and rejection are terminal except for an authorized correction workflow.
+\section{Candidate Acquisition and Recovery Flow}
+The candidate run-time flow is: configure and identify the source; observe
+raw ADC/interface data; associate only defined metadata; qualify the record
+under stakeholder-approved rules; record/replay or publish through the
+selected boundary; and expose overload or source faults. A host read of a
+free-running ADC bus may be incoherent, so the state flow does not itself
+guarantee a coherent conversion. The acquisition profile is TBD.
+
+Candidate states are \textit{Not Configured}, \textit{Acquiring},
+\textit{Qualification Pending}, \textit{Overload}, \textit{Source Fault},
+\textit{Recovering}, and \textit{Stopped}. These are descriptive placeholders,
+not approved interface status values. Entry conditions, transitions, retry
+policy, sample-loss behavior, and recovery acceptance are TBD. State status
+must not be mapped to OMS/UCI until a program contract is selected.

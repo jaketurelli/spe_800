@@ -8,12 +8,81 @@ Define the system boundary and its relationship to the surrounding environment.
 
 \section{How to Use This Chapter}
 Define the problem, stakeholders, system boundary, external actors and systems, assumptions, dependencies, and exclusions. Add a context diagram when it clarifies interactions.
-\section{Current Context Gaps}
-No stakeholder scenario, system boundary, external actor or system, interface,
-operational environment, assumption, dependency, or exclusion is supported by
-the supplied project evidence. These items remain open in
-\hyperref[Table:InitializationGaps]{the initialization gap register}. The
-Embedded Systems profile is TBD; if applicable, establish the hardware--software
-boundary, platform and hardware revisions, physical environment, sensors,
-actuators, buses, power sources, and service interfaces from controlled
-evidence before developing the context view.
+\section{Qualified Sensor-Sample Context}
+\label{Section:QualifiedSensorContext}
+The course scenario describes a sensor and \gls{adc0804} producing an eight-bit
+\gls{conversioncode}, a clock/counter supplying a counter value alongside the code
+to the FT245R data path, and a host application qualifying and publishing a
+code, status, and timing information to a downstream consumer
+\cite{MSEStudentV144}. The assignment's candidate host-application boundary
+places the sensor, ADC0804, FT245R, and host driver outside the application;
+the intended software allocation and any gateway boundary remain to be
+confirmed. This is the supplied teaching scenario, not evidence of measured
+performance or an approved production specification.
+
+The course hardware chapter describes a potentiometer-driven ADC0804 and
+UM245R setup. Its free-running asynchronous Bit Bang example observes present
+pin levels; a host read can coincide with a bus transition and capture a
+mixed byte. That demonstration does not guarantee coherent samples. The
+manual describes a separate four-bit handshake alternative and says a full-
+width controlled interface needs additional logic or an appropriate FIFO
+design \cite{MSEStudentV144}. The selected acquisition profile, board revision,
+and interface behavior for this package are TBD.
+
+\section{Stakeholder Needs}
+\label{Section:StakeholderNeeds}
+The needs below are derived from the course scenario's operator, integration
+consumer, and maintainer interests. The stakeholder identities and acceptance
+authority are TBD; Jacob Turelli is the named proposed decision owner, with
+decision authority to be confirmed.
+\begin{enumerate}
+\item \NeedID{NEED-001}: An operator needs to decide whether an acquired
+measurement can be used or acquisition should be repeated. The qualification
+policy and decision criteria are TBD. Related story: \UserStoryRef{US-004}.
+\item \NeedID{NEED-002}: An integration consumer needs to interpret the
+published measurement, status, and timing information correctly. The
+consumer, interface contract, encoding, and freshness criteria are TBD.
+Related story: \UserStoryRef{US-005}.
+\item \NeedID{NEED-003}: A maintainer needs evidence that distinguishes a
+disconnected source from a software defect and supports diagnosis. Diagnostic
+observations and recovery acceptance are TBD. Related story:
+\UserStoryRef{US-006}.
+\end{enumerate}
+
+\section{System Boundary and External Entities}
+\label{Section:SensorSystemBoundary}
+For this candidate package, the system of interest is the host-side qualified
+sensor-sample path from digital observation through qualification and
+publication. Teaching hardware consists of the sensor input, ADC0804, clock/
+counter source, and FT245R/UM245R interface. External actors are the operator,
+downstream integration consumer or mission gateway, and maintainer. Whether
+acquisition software and gateway are inside the system boundary is TBD. The
+eight-bit local acquisition path and any mission-facing data product are
+separate interface decisions; no OMS/CAL/UCI mapping is approved.
+
+\section{Open Decisions}
+\label{Section:SensorOpenDecisions}
+Every decision below is TBD. Proposed owner for resolution: Jacob Turelli;
+his decision authority and any integration authority are TBD.
+\begin{itemize}
+\item System boundary, stakeholder names, operating environment, intended
+mission consumer, and approval authority: TBD.
+\item Sensor type, signal range, ADC reference configuration, calibration,
+qualification policy, and accepted measurement conditions: TBD.
+\item Hardware and module revisions; use of FT245R versus UM245R teaching
+module; acquisition profile (free-running Bit Bang, controlled handshake,
+FIFO, or another design); and capture coherence: TBD.
+\item Clock/counter meaning, relation to conversions, counter width and
+rollover, sample identity, timestamp event, clock domain, units, and allowed
+uncertainty: TBD.
+\item Workload, data arrival and service assumptions, buffering capacity,
+overload/loss policy, freshness limit, latency bounds, and recovery criteria:
+TBD.
+\item Supported host platforms, operating systems, driver/API versions,
+deployment configurations, and security/data-handling policy: TBD.
+\item OMS applicability, program-selected baseline and profile, adopting
+program, CAL/service boundary, UCI message set and revision, status mapping,
+and integration owner: TBD.
+\item Applicable DoWI/policy obligations, applicable safety/security profiles,
+verification configuration, and stakeholder validation acceptance: TBD.
+\end{itemize}

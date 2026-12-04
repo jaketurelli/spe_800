@@ -13,6 +13,10 @@ Show that each requirement conforms to its specification using test, inspection,
 Verification answers ``Did we build the system right?''
 
 \section{Verification Register}
+VER-001 through VER-009 are retained template examples outside the sensor
+package and remain pending; they are not project evidence. VER-010 through
+VER-021 are planned candidate verification entries. No test has been run and
+no requirement has a pass disposition in this package.
 \small
 \begin{tabularx}{\linewidth}{L{1.8cm}L{2.6cm}L{2.0cm}YL{2.2cm}}
 \caption{Verification Register\label{Table:VerificationRegister}}\\
@@ -30,14 +34,26 @@ Verification answers ``Did we build the system right?''
 \endfoot
 \bottomrule
 \endlastfoot
-\VerificationID{VER-001} & \RequirementRef{REQ-F-001} & Test & Passing \TestCaseRef{TC-001} execution record showing creation of one request with a unique identifier. & \StatusPass\\
-\VerificationID{VER-002} & \RequirementRef{REQ-F-002} & Test & Passing \TestCaseRef{TC-002} execution record showing the current status and most recent update. & \StatusPass\\
-\VerificationID{VER-003} & \RequirementRef{REQ-Q-001} & Analysis and test & Timing analysis and passing \TestCaseRef{TC-003} measurements under the reference workload. & \StatusPass\\
-\VerificationID{VER-004} & \RequirementRef{REQ-F-003} & Inspection and test & Export inspection and passing \TestCaseRef{TC-004} execution record. & \StatusPending\\
-\VerificationID{VER-005} & \RequirementRef{REQ-I-001} & Inspection and test & Schema-validation report and passing \TestCaseRef{TC-005} execution record. & \StatusPending\\
-\VerificationID{VER-006} & \RequirementRef{REQ-S-001} & Analysis and test & Access-control analysis, denial records, and passing \TestCaseRef{TC-006} execution record. & \StatusPass\\
-\VerificationID{VER-007} & \RequirementRef{REQ-D-001} & Inspection and test & Stored-history inspection and passing \TestCaseRef{TC-007} execution record. & \StatusPass\\
-\VerificationID{VER-008} & \RequirementRef{REQ-C-001} & Test & Approved deployment baseline and passing \TestCaseRef{TC-008} compatibility results. & \StatusPass\\
-\VerificationID{VER-009} & \RequirementRef{REQ-B-001} & Test & Timed analyst demonstration and passing \TestCaseRef{TC-009} execution record. & \StatusPending\\
+\VerificationID{VER-001} & \RequirementRef{REQ-F-001} & Test & Template example only: a future \TestCaseRef{TC-001} execution record; no project evidence supplied. & \StatusPending\\
+\VerificationID{VER-002} & \RequirementRef{REQ-F-002} & Test & Template example only: a future \TestCaseRef{TC-002} execution record; no project evidence supplied. & \StatusPending\\
+\VerificationID{VER-003} & \RequirementRef{REQ-Q-001} & Analysis and test & Template example only: future timing analysis and \TestCaseRef{TC-003} evidence; no project evidence supplied. & \StatusPending\\
+\VerificationID{VER-004} & \RequirementRef{REQ-F-003} & Inspection and test & Template example only: future export inspection and \TestCaseRef{TC-004} evidence; no project evidence supplied. & \StatusPending\\
+\VerificationID{VER-005} & \RequirementRef{REQ-I-001} & Inspection and test & Template example only: future schema inspection and \TestCaseRef{TC-005} evidence; no project evidence supplied. & \StatusPending\\
+\VerificationID{VER-006} & \RequirementRef{REQ-S-001} & Analysis and test & Template example only: future policy and \TestCaseRef{TC-006} evidence; no project evidence supplied. & \StatusPending\\
+\VerificationID{VER-007} & \RequirementRef{REQ-D-001} & Inspection and test & Template example only: future \TestCaseRef{TC-007} evidence; no project evidence supplied. & \StatusPending\\
+\VerificationID{VER-008} & \RequirementRef{REQ-C-001} & Test & Template example only: future deployment baseline and \TestCaseRef{TC-008} evidence; no project evidence supplied. & \StatusPending\\
+\VerificationID{VER-009} & \RequirementRef{REQ-B-001} & Test & Template example only: future analyst demonstration and \TestCaseRef{TC-009} evidence; no project evidence supplied. & \StatusPending\\
+\VerificationID{VER-010} & \RequirementRef{REQ-I-002} & Test and inspection & Configuration record and retained logic-analyzer capture from \TestCaseRef{TC-010}, assessed against its observable pass/fail rule. Execution pending; no result claimed. & \StatusPending\\
+\VerificationID{VER-011} & \RequirementRef{REQ-I-003} & Test and inspection & Configuration record and retained interface capture from \TestCaseRef{TC-011}, assessed for 8-bit transfers. Execution pending; no result claimed. & \StatusPending\\
+\VerificationID{VER-012} & \RequirementRef{REQ-F-004} & Test and inspection & Approved acquisition configuration, controlled input/reference conditions, reference oracle, and capture from \TestCaseRef{TC-012}; assess complete raw-byte preservation. Prerequisites TBD; pending, not performed. & \StatusPending\\
+\VerificationID{VER-013} & \RequirementRef{REQ-D-002} & Test and inspection & Record fixture and field-level inspection from \TestCaseRef{TC-013}; assess separate ADC/counter fields and approved association. Mapping TBD; pending, not performed. & \StatusPending\\
+\VerificationID{VER-014} & \RequirementRef{REQ-Q-002} & Analysis and test & Timestamp definition, clock configuration, and observations from \TestCaseRef{TC-014}; assess event, domain, units, uncertainty, and freshness rule. Bounds TBD; pending, not performed. & \StatusPending\\
+\VerificationID{VER-015} & \RequirementRef{REQ-Q-003} & Test and analysis & Approved workload/buffer configuration and captured overload/status evidence from \TestCaseRef{TC-015}. Workload and policy TBD; pending, not performed. & \StatusPending\\
+\VerificationID{VER-016} & \RequirementRef{REQ-D-003} & Test and inspection & Recording artifact and replay comparison from \TestCaseRef{TC-016}, assessed against the approved format/provenance definition. Definition TBD; pending, not performed. & \StatusPending\\
+\VerificationID{VER-017} & \RequirementRef{REQ-F-005} & Test and demonstration & Fault/recovery configuration and retained state/diagnostic evidence from \TestCaseRef{TC-017}, assessed against approved recovery outcome. Criteria TBD; pending, not performed. & \StatusPending\\
+\VerificationID{VER-018} & \RequirementRef{REQ-C-002} & Test & Approved platform matrix, build logs, and interface compatibility results from \TestCaseRef{TC-018}. Matrix TBD; pending, not performed. & \StatusPending\\
+\VerificationID{VER-019} & \RequirementRef{REQ-S-002} & Inspection and test & Approved data policy and access/retention evidence from \TestCaseRef{TC-019}. Policy TBD; pending, not performed. & \StatusPending\\
+\VerificationID{VER-020} & \RequirementRef{REQ-I-004} & Inspection and test & Approved boundary/interface definition and product capture from \TestCaseRef{TC-020}. Mission boundary TBD; pending, not performed. & \StatusPending\\
+\VerificationID{VER-021} & \RequirementRef{REQ-I-005} & Test and inspection & Selected OMS/UCI baseline, approved message mapping, and receiver evidence from \TestCaseRef{TC-021}. Dependencies TBD; pending and blocked, not performed. & \StatusPending\\
 \end{tabularx}
 \normalsize

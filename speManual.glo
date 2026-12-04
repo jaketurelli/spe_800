@@ -2,31 +2,54 @@
 \glossaryentry{Should?\glossentry{should}|setentrycounter[]{page}\glsnumberformat}{2}
 \glossaryentry{Could?\glossentry{could}|setentrycounter[]{page}\glsnumberformat}{2}
 \glossaryentry{Would?\glossentry{would}|setentrycounter[]{page}\glsnumberformat}{2}
-\glossaryentry{Must?\glossentry{must}|setentrycounter[]{page}\glsnumberformat}{9}
-\glossaryentry{Should?\glossentry{should}|setentrycounter[]{page}\glsnumberformat}{9}
-\glossaryentry{Would?\glossentry{would}|setentrycounter[]{page}\glsnumberformat}{10}
-\glossaryentry{Must?\glossentry{must}|setentrycounter[]{page}\glsnumberformat}{19}
-\glossaryentry{Must?\glossentry{must}|setentrycounter[]{page}\glsnumberformat}{20}
-\glossaryentry{Should?\glossentry{should}|setentrycounter[]{page}\glsnumberformat}{20}
-\glossaryentry{Would?\glossentry{would}|setentrycounter[]{page}\glsnumberformat}{20}
-\glossaryentry{Could?\glossentry{could}|setentrycounter[]{page}\glsnumberformat}{20}
-\glossaryentry{Should?\glossentry{should}|setentrycounter[]{page}\glsnumberformat}{21}
-\glossaryentry{Must?\glossentry{must}|setentrycounter[]{page}\glsnumberformat}{21}
-\glossaryentry{Must?\glossentry{must}|setentrycounter[]{page}\glsnumberformat}{22}
-\glossaryentry{Must?\glossentry{must}|setentrycounter[]{page}\glsnumberformat}{22}
-\glossaryentry{Must?\glossentry{must}|setentrycounter[]{page}\glsnumberformat}{69}
-\glossaryentry{Should?\glossentry{should}|setentrycounter[]{page}\glsnumberformat}{69}
-\glossaryentry{Could?\glossentry{could}|setentrycounter[]{page}\glsnumberformat}{69}
-\glossaryentry{Would?\glossentry{would}|setentrycounter[]{page}\glsnumberformat}{69}
-\glossaryentry{acceptance criterion?\glossentry{acceptancecriterion}|setentrycounter[]{page}\glsnumberformat}{103}
-\glossaryentry{Must?\glossentry{must}|setentrycounter[]{page}\glsnumberformat}{103}
-\glossaryentry{Should?\glossentry{should}|setentrycounter[]{page}\glsnumberformat}{103}
-\glossaryentry{Could?\glossentry{could}|setentrycounter[]{page}\glsnumberformat}{103}
-\glossaryentry{Would?\glossentry{would}|setentrycounter[]{page}\glsnumberformat}{103}
-\glossaryentry{requirement?\glossentry{requirement}|setentrycounter[]{page}\glsnumberformat}{103}
-\glossaryentry{stakeholder?\glossentry{stakeholder}|setentrycounter[]{page}\glsnumberformat}{103}
-\glossaryentry{traceability?\glossentry{traceability}|setentrycounter[]{page}\glsnumberformat}{103}
-\glossaryentry{use case?\glossentry{usecase}|setentrycounter[]{page}\glsnumberformat}{103}
-\glossaryentry{validation?\glossentry{validation}|setentrycounter[]{page}\glsnumberformat}{103}
-\glossaryentry{verification?\glossentry{verification}|setentrycounter[]{page}\glsnumberformat}{103}
-\glossaryentry{V-model?\glossentry{vmodel}|setentrycounter[]{page}\glsnumberformat}{103}
+\glossaryentry{ADC0804?\glossentry{adc0804}|setentrycounter[]{page}\glsnumberformat}{9}
+\glossaryentry{conversion code?\glossentry{conversioncode}|setentrycounter[]{page}\glsnumberformat}{9}
+\glossaryentry{Must?\glossentry{must}|setentrycounter[]{page}\glsnumberformat}{12}
+\glossaryentry{Should?\glossentry{should}|setentrycounter[]{page}\glsnumberformat}{12}
+\glossaryentry{Would?\glossentry{would}|setentrycounter[]{page}\glsnumberformat}{13}
+\glossaryentry{FT245R?\glossentry{ft245r}|setentrycounter[]{page}\glsnumberformat}{21}
+\glossaryentry{TXE\#?\glossentry{txe}|setentrycounter[]{page}\glsnumberformat}{21}
+\glossaryentry{WR\#?\glossentry{wr}|setentrycounter[]{page}\glsnumberformat}{21}
+\glossaryentry{raw observation?\glossentry{rawobservation}|setentrycounter[]{page}\glsnumberformat}{25}
+\glossaryentry{sample identity?\glossentry{sampleidentity}|setentrycounter[]{page}\glsnumberformat}{25}
+\glossaryentry{qualification status?\glossentry{qualificationstatus}|setentrycounter[]{page}\glsnumberformat}{25}
+\glossaryentry{Must?\glossentry{must}|setentrycounter[]{page}\glsnumberformat}{26}
+\glossaryentry{Must?\glossentry{must}|setentrycounter[]{page}\glsnumberformat}{27}
+\glossaryentry{Should?\glossentry{should}|setentrycounter[]{page}\glsnumberformat}{27}
+\glossaryentry{Would?\glossentry{would}|setentrycounter[]{page}\glsnumberformat}{27}
+\glossaryentry{Could?\glossentry{could}|setentrycounter[]{page}\glsnumberformat}{28}
+\glossaryentry{Should?\glossentry{should}|setentrycounter[]{page}\glsnumberformat}{29}
+\glossaryentry{Should?\glossentry{should}|setentrycounter[]{page}\glsnumberformat}{29}
+\glossaryentry{Should?\glossentry{should}|setentrycounter[]{page}\glsnumberformat}{29}
+\glossaryentry{Must?\glossentry{must}|setentrycounter[]{page}\glsnumberformat}{30}
+\glossaryentry{Must?\glossentry{must}|setentrycounter[]{page}\glsnumberformat}{31}
+\glossaryentry{Must?\glossentry{must}|setentrycounter[]{page}\glsnumberformat}{31}
+\glossaryentry{ADC0804?\glossentry{adc0804}|setentrycounter[]{page}\glsnumberformat}{39}
+\glossaryentry{freshness?\glossentry{freshness}|setentrycounter[]{page}\glsnumberformat}{39}
+\glossaryentry{ADC0804?\glossentry{adc0804}|setentrycounter[]{page}\glsnumberformat}{43}
+\glossaryentry{sample identity?\glossentry{sampleidentity}|setentrycounter[]{page}\glsnumberformat}{44}
+\glossaryentry{Must?\glossentry{must}|setentrycounter[]{page}\glsnumberformat}{93}
+\glossaryentry{Should?\glossentry{should}|setentrycounter[]{page}\glsnumberformat}{93}
+\glossaryentry{Could?\glossentry{could}|setentrycounter[]{page}\glsnumberformat}{93}
+\glossaryentry{Would?\glossentry{would}|setentrycounter[]{page}\glsnumberformat}{93}
+\glossaryentry{FT245R?\glossentry{ft245r}|setentrycounter[]{page}\glsnumberformat}{128}
+\glossaryentry{TXE\#?\glossentry{txe}|setentrycounter[]{page}\glsnumberformat}{128}
+\glossaryentry{WR\#?\glossentry{wr}|setentrycounter[]{page}\glsnumberformat}{128}
+\glossaryentry{ADC0804?\glossentry{adc0804}|setentrycounter[]{page}\glsnumberformat}{128}
+\glossaryentry{conversion code?\glossentry{conversioncode}|setentrycounter[]{page}\glsnumberformat}{128}
+\glossaryentry{raw observation?\glossentry{rawobservation}|setentrycounter[]{page}\glsnumberformat}{128}
+\glossaryentry{sample identity?\glossentry{sampleidentity}|setentrycounter[]{page}\glsnumberformat}{128}
+\glossaryentry{freshness?\glossentry{freshness}|setentrycounter[]{page}\glsnumberformat}{128}
+\glossaryentry{qualification status?\glossentry{qualificationstatus}|setentrycounter[]{page}\glsnumberformat}{128}
+\glossaryentry{acceptance criterion?\glossentry{acceptancecriterion}|setentrycounter[]{page}\glsnumberformat}{128}
+\glossaryentry{Must?\glossentry{must}|setentrycounter[]{page}\glsnumberformat}{128}
+\glossaryentry{Should?\glossentry{should}|setentrycounter[]{page}\glsnumberformat}{128}
+\glossaryentry{Could?\glossentry{could}|setentrycounter[]{page}\glsnumberformat}{128}
+\glossaryentry{Would?\glossentry{would}|setentrycounter[]{page}\glsnumberformat}{128}
+\glossaryentry{requirement?\glossentry{requirement}|setentrycounter[]{page}\glsnumberformat}{128}
+\glossaryentry{stakeholder?\glossentry{stakeholder}|setentrycounter[]{page}\glsnumberformat}{128}
+\glossaryentry{traceability?\glossentry{traceability}|setentrycounter[]{page}\glsnumberformat}{128}
+\glossaryentry{use case?\glossentry{usecase}|setentrycounter[]{page}\glsnumberformat}{128}
+\glossaryentry{validation?\glossentry{validation}|setentrycounter[]{page}\glsnumberformat}{128}
+\glossaryentry{verification?\glossentry{verification}|setentrycounter[]{page}\glsnumberformat}{128}
+\glossaryentry{V-model?\glossentry{vmodel}|setentrycounter[]{page}\glsnumberformat}{128}

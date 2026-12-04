@@ -2,6 +2,50 @@
 \newacronym{ui}{UI}{user interface}
 \newacronym{uml}{UML}{Unified Modeling Language}
 \newacronym{vnv}{V\&V}{verification and validation}
+\newacronym{fifo}{FIFO}{first in, first out}
+
+\newglossaryentry{ft245r}{
+  name={FT245R},
+  description={FTDI device identified in the instructor manual as supporting asynchronous FIFO operation}
+}
+\newglossaryentry{txe}{
+  name={TXE\#},
+  description={FT245R transmit-buffer status output}
+}
+\newglossaryentry{wr}{
+  name={WR\#},
+  description={FT245R asynchronous FIFO write-strobe input}
+}
+
+\newglossaryentry{adc0804}{
+  name={ADC0804},
+  description={Eight-bit analog-to-digital converter used in the supplied course sensor-input scenario; project hardware revision and configuration are TBD}
+}
+\newglossaryentry{conversioncode}{
+  name={conversion code},
+  description={Digital value produced by the ADC0804 for its analog input; the capture profile and coherence conditions must be identified}
+}
+\newglossaryentry{rawobservation}{
+  name={raw observation},
+  description={Unmodified digital value observed at the acquisition boundary before qualification or mission-facing transformation}
+}
+\newglossaryentry{sampleidentity}{
+  name={sample identity},
+  description={Fields and rules that distinguish and associate an acquired observation with its source and any sequence or counter; project semantics are TBD}
+}
+\newglossaryentry{freshness}{
+  name={freshness},
+  description={Whether information is recent enough for its intended use under a defined observation event, time basis, and approved limit; project criteria are TBD}
+}
+\newglossaryentry{qualificationstatus}{
+  name={qualification status},
+  description={Project-defined indication of whether a sensor result may be used, is stale, or has a fault; exact meanings and mapping are TBD}
+}
+\newacronym{oms}{OMS}{Open Mission Systems}
+\newacronym{amsgra}{AMS GRA}{Agile Mission Suite Government Reference Architecture}
+\newacronym{cal}{CAL}{Critical Abstraction Layer}
+\newacronym{uci}{UCI}{Universal Command and Control Interface}
+\newacronym{asb}{ASB}{Abstract Service Bus}
 
 \newglossaryentry{acceptancecriterion}{
   name={acceptance criterion},

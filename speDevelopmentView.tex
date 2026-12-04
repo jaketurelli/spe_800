@@ -8,5 +8,23 @@ Map the design to source organization and build artifacts.
 
 \section{How to Use This Chapter}
 Show how source code, modules, services, libraries, and build artifacts are organized. State dependency rules so that implementers do not create forbidden coupling.
-\section{Example}
-Organize a service into presentation/API, application workflow, domain model, and infrastructure adapters. The API calls application services; application services depend on domain abstractions; infrastructure implements those abstractions. Domain logic must not depend on the web framework or database driver.
+\section{Candidate Source Organization}
+Keep the architecture expressed as responsibilities until the language,
+repository structure, and build system are confirmed. Candidate modules are:
+\begin{itemize}
+\item \textbf{Acquisition adapter:} owns the selected ADC/interface profile
+and emits raw observations with configuration identity.
+\item \textbf{Qualification and sample model:} defines record identity,
+status, timing, counter association, and qualification rules after their
+semantics are approved.
+\item \textbf{Record/replay adapter:} preserves and replays versioned records
+without treating replay metadata as physical source time.
+\item \textbf{Mission product adapter:} maps a derived product only to an
+approved external contract; OMS/CAL/UCI selection is TBD.
+\item \textbf{Test fixtures:} supply deterministic input, counter/time
+fixtures, overload stimuli, and source-fault conditions for planned checks.
+\end{itemize}
+The qualification logic shall depend on an acquisition abstraction rather
+than directly on a specific USB driver. This is a candidate design constraint;
+implementation language, dependencies, build commands, and deployment targets
+are TBD.

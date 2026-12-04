@@ -19,11 +19,13 @@ other project artifacts. Replace bracketed text with project-specific content.
 Keep binding obligations in the Requirements chapter.
 
 \section{Purpose}
-This draft is intended to become the authoritative engineering specification
-for \ProjectName. Project evidence establishing why the system is needed, what
-it shall do, how it is structured, how it will be tested, and what evidence is
-required before release has not yet been supplied. The document remains
-unbaselined while the initialization gaps in the Development Plan are open.
+This draft develops a reviewable architecture package for the course's
+qualified sensor-sample scenario: analog input through an ADC0804, local
+acquisition and qualification, and a possible derived mission-facing product.
+The student manual supplies teaching context, not an approved production
+specification. Candidate requirements and architecture decisions remain
+unbaselined until a named human owner resolves the open decisions and accepts
+the package.
 
 \begin{speNote}[Central lesson]
 A vague request produces unpredictable software. A precise, traceable
@@ -32,16 +34,19 @@ regenerate a conforming implementation.
 \end{speNote}
 
 \section{Scope}
-The project purpose, system boundary, included capabilities, exclusions,
-operating environment, constraints, and release scope are unknown. Resolve
-these gaps from authorized project evidence before defining requirements or
-architecture.
+The candidate scope covers the sensor/ADC0804 observation path, host-side
+qualification, record/replay, recovery, and an optional mission gateway
+interface. The physical sensor range, coherent-capture design, platform,
+supported modes, limits, approved external contract, and release scope are
+TBD. The boundary and exclusions are recorded in
+\hyperref[Section:SensorSystemBoundary]{System Context}.
 
 \section{Audience}
-Project beneficiaries, users, operators, maintainers, implementers, testers,
-reviewers, and approvers have not been identified in supplied evidence. Assign
-decision owners and document role-specific review needs when stakeholder
-evidence is available.
+The course scenario identifies operator, integration-consumer, and maintainer
+interests. Their names, responsibilities, acceptance authority, and the team
+roster are TBD. Candidate needs are in
+\hyperref[Section:StakeholderNeeds]{System Context}; Jacob Turelli is the
+proposed owner for open decisions, with authority to be confirmed.
 
 \section{Normative Language and Priority}
 Use \textbf{shall} for every binding requirement. Do not use \textbf{should} as
