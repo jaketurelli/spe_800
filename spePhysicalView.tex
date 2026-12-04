@@ -8,5 +8,24 @@ Describe where the system runs and how deployed elements communicate.
 
 \section{How to Use This Chapter}
 Describe deployment nodes, networks, environments, runtime dependencies, trust boundaries, data stores, and operations constraints. Include a deployment diagram for distributed systems.
-\section{Example}
-A browser communicates over TLS with an API service. The API service uses a private database network; backups are encrypted and access is limited to the operations role. Define availability targets, monitoring, and recovery responsibilities.
+\section{Teaching Hardware and Host Boundary (Candidate)}
+The supplied course hardware setup places a sensor input and ADC0804 on a
+breadboard and connects its digital data path through a UM245R/FT245R family
+module to a host over USB. The ADC pin-level schematic and module connections
+are documented in the student manual, Chapter 14, Figures 14.1--14.2, printed
+pp. 196 and 199 \cite{MSEStudentV144}. This describes the teaching setup;
+project board revisions, actual wiring, power arrangement, host platform,
+driver, operating environment, and trust boundaries remain TBD.
+
+The selected acquisition profile matters physically: the course free-running
+Bit Bang example uses the module data pins as inputs and does not use FIFO
+handshake pins as extra GPIO. Its independent host snapshots can coincide
+with ADC bus transitions. The manual's four-bit handshake option changes the
+pin allocation and data width; full-width controlled capture requires a
+separately designed interface. Do not treat these alternatives as the same
+deployment configuration \cite{MSEStudentV144}.
+
+\textbf{Deployment nodes:} sensor/ADC hardware (revision TBD), interface
+module (revision TBD), host computer and software (platform TBD), and optional
+mission gateway/consumer (boundary and OMS applicability TBD). No network,
+mission transport, or security boundary is selected by this physical view.

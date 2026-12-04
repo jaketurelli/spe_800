@@ -258,6 +258,133 @@ Do not create a category solely to avoid resolving an ambiguous requirement.
 If one statement contains multiple independently verifiable obligations, split
 it into singular requirements and assign each one a primary category.
 
+\section{Sensor-Sample Source Facts and Applicability}
+\index{FT245R}
+\index{FIFO}
+\index{TXE\#}
+\index{WR\#}
+The following instructor-provided manual facts inform candidate
+\RequirementRef{REQ-I-002}; they do not establish that the project hardware or
+platform uses the described configuration.
+The source review concerns \gls{ft245r} asynchronous \gls{fifo} operation and
+its \gls{txe} and \gls{wr} flow-control signals.
+\begin{enumerate}
+  \item \emph{FIFO Basics (USB2.0)}, Technical Note TN\_167, Version 1.0,
+  \S 1.1, printed p. 3: the stated scope includes FT245R and identifies the
+  listed devices as FIFO slaves.
+  \item \emph{FIFO Basics (USB2.0)}, Technical Note TN\_167, Version 1.0,
+  \S 2.1, printed p. 4: FT245R asynchronous FIFO is listed at 1 Mbyte/sec;
+  synchronous FIFO is listed as unavailable and asynchronous FIFO as default.
+  This is a manual interface figure, not a project sample-rate requirement.
+  \item \emph{FIFO Basics (USB2.0)}, Technical Note TN\_167, Version 1.0,
+  \S 2.2, printed p. 5: asynchronous FIFO uses an 8-bit data bus and RD\#/WR\#;
+  VCP and D2XX access are described, and D2XX requires no special bit-mode
+  setting for asynchronous FIFO.
+  \item \emph{FIFO Basics (USB2.0)}, Technical Note TN\_167, Version 1.0,
+  \S 2.2.1, printed p. 7: TXE\# and RXF\# are buffer-status outputs, and the
+  external FPGA or microcontroller must monitor buffer status to avoid
+  overrun and data loss. TXE\# low indicates enough transmit-buffer space;
+  WR\# must be throttled when TXE\# remains high for over 400 ns.
+  \item \emph{Bit Bang Modes For The FT232R and FT245R}, Application Note
+  AN\_232R-01, Version 2.02, \S 2 and \S 3, printed pp. 4--5: asynchronous
+  Bit Bang samples are returned by D2XX FT\_Read and data can be lost if read
+  buffers fill; synchronous Bit Bang reads pins before applying the transmitted
+  byte, producing a one-byte lag. These are mode-specific behaviors and do not
+  establish that either Bit Bang mode is selected here.
+  \item \emph{Software Application Development D2XX Programmer's Guide},
+  Version 1.3, \S 2, printed p. 5: the described D2XX/VCP driver choices vary
+  by platform. This guide-level platform statement applies only after the host
+  OS and driver configuration are identified; it does not itself establish
+  FT245R project applicability.
+\end{enumerate}
+\textbf{Course context facts:} The student manual's qualified sensor-sample
+scenario states that an ADC0804 conversion code and a clock/counter value feed
+an FT245R path, after which a host qualifies and publishes code, status, and
+timing information (\S 1.1, printed pp. 1--2; \S 2.3, pp. 20--21). Its
+ADC0804 lab describes an eight-bit raw-code setup using continuous conversion
+and asynchronous Bit Bang, and explicitly cautions that a host snapshot can
+coincide with a bus transition and may contain mixed old/new bits (Chapter 14,
+\S\S 14.1, 14.4, printed pp. 195, 198--199). It describes a distinct
+four-bit handshake option and says a full-width controlled interface needs
+additional logic or an appropriate FIFO design (\S 14.4, p. 198). The later
+integration chapter distinguishes raw eight-bit, tagged six-bit, and replay
+profiles; these are alternatives and shall not be confused (Chapter 15,
+\S 15.1--15.1.1, pp. 201--202). These teaching facts do not select this
+project's mode or prove coherent capture.
+
+\textbf{Unresolved applicability:} Sensor identity/range, hardware and module
+revisions, acquisition profile, counter mapping, capture-coherence solution,
+host platform, driver/API, security policy, product contract, stakeholder
+criteria, and all timing, workload, freshness, buffering, and recovery limits
+are TBD. Proposed decision owner for all: Jacob Turelli; decision authority is
+TBD. See \hyperref[Section:SensorOpenDecisions]{Open Decisions}.
+
+\section{Candidate Requirement Decision and Allocation Register}
+\label{Section:SensorRequirementCandidates}
+The following twelve linked requirements form the candidate sensor-sample
+package. Candidate status means they are not an approved baseline. Each has a
+named proposed owner (Jacob Turelli; authority TBD), source/rationale,
+allocation, and acceptance dependency. Numeric thresholds are intentionally
+left TBD unless a conditional manual-sourced behavior is stated.
+\small
+\begin{landscape}
+\begin{tabularx}{\linewidth}{L{2.8cm}YYYY}
+\caption{Candidate Sensor-Sample Requirement Decisions\label{Table:SensorRequirementCandidates}}\\
+\toprule
+\textbf{Requirement} & \textbf{Source and rationale} & \textbf{Allocation} & \textbf{Proposed owner} & \textbf{Acceptance condition or dependency}\\
+\midrule
+\endfirsthead
+\multicolumn{5}{l}{\small\itshape Candidate Sensor-Sample Requirement Decisions (continued)}\\
+\toprule
+\textbf{Requirement} & \textbf{Source and rationale} & \textbf{Allocation} & \textbf{Proposed owner} & \textbf{Acceptance condition or dependency}\\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+\RequirementRef{REQ-I-002} & FTDI TN\_167 \S 2.2.1, p. 7; conditional buffer-flow-control fact. & Interface controller, only if asynchronous FIFO selected. & Jacob Turelli; authority TBD. & No active-low WR\# pulse after TXE\# remains high over 400 ns until TXE\# returns low; mode applicability TBD.\\
+\RequirementRef{REQ-I-003} & Course manual Chapter 14, \S\S 14.1 and 14.4, pp. 195, 198--199; eight-bit ADC path. & ADC-to-acquisition input boundary. & Jacob Turelli; authority TBD. & Capture all eight ADC bits under approved profile; ordering and capture coherence must be defined.\\
+\RequirementRef{REQ-F-004} & Course manual Chapter 14, \S 14.4, p. 198 and Chapter 15, \S 15.1, p. 201; preserve raw-code profile. & Acquisition reader/decoder. & Jacob Turelli; authority TBD. & Compare unmodified observed byte with approved reference; stimulus, timing window, and oracle TBD.\\
+\RequirementRef{REQ-D-002} & Course manual \S 1.1, pp. 1--2; code and clock/counter are distinct inputs. & Acquisition record/envelope. & Jacob Turelli; authority TBD. & Counter association, assignment point, width, rollover, and source semantics TBD.\\
+\RequirementRef{REQ-Q-002} & Course manual \S 2.4, pp. 19--20; timestamp event and uncertainty determine freshness claims. & Acquisition and publication timestamp boundary. & Jacob Turelli; authority TBD. & Event, clock, units, uncertainty and freshness threshold TBD.\\
+\RequirementRef{REQ-Q-003} & Course manual \S 2.4, p. 20 and assignment \S 2.9.2, p. 24; bounded buffers need explicit overload policy. & Reader/channel and observable status. & Jacob Turelli; authority TBD. & Workload, queue bounds, overload trigger, loss semantics, and response TBD.\\
+\RequirementRef{REQ-D-003} & Course manual Chapter 15, \S 15.1.1, p. 202; recording must preserve profile and provenance, and unknown times remain unknown. & Recorder/replay format. & Jacob Turelli; authority TBD. & Format version, source mapping, time metadata, config, and termination reason inspectable; format definition TBD.\\
+\RequirementRef{REQ-F-005} & Assignment \S 2.9.2, p. 24 asks for recovery; maintainer need from course scenario \S 1.1, p. 2. & Source adapter/recovery workflow. & Jacob Turelli; authority TBD. & Fault trigger, recovery state, retry policy, and safe outcome TBD.\\
+\RequirementRef{REQ-C-002} & Assignment \S 2.9.2, p. 24 requires platform support to be addressed; no project matrix supplied. & Build/deployment configuration. & Jacob Turelli; authority TBD. & Named host/OS/driver/API matrix and compatibility oracle TBD.\\
+\RequirementRef{REQ-S-002} & Assignment \S 2.9.2, p. 24 requires security coverage; no project classification/control evidence supplied. & Recording store and mission-facing interface. & Jacob Turelli; authority TBD. & Data classification, access, retention, and applicable controls TBD.\\
+\RequirementRef{REQ-I-004} & Course manual \S 2.3, pp. 20--21 separates local acquisition from proposed gateway product; OMS is an optional direction. & Gateway/product boundary; raw capture remains local unless decided otherwise. & Jacob Turelli; integration authority TBD. & Adopt/defer OMS, service boundary, and approved interface contract TBD.\\
+\RequirementRef{REQ-I-005} & OMS Standard Version 2.5, OMSC-STD-001 Rev M, \S\S 3.2--3.4 and 6; course manual \S 2.5, pp. 20--21. & Candidate mission status/product mapping. & Jacob Turelli; program integration authority TBD. & Select OMS baseline and actual message/fields; valid/stale/faulted semantics are project choices unless contract confirms otherwise.\\
+\end{tabularx}
+\end{landscape}
+\normalsize
+
+\section{Defined Terms and Candidate Semantics}
+\label{Section:SensorSampleDefinitions}
+\begin{description}
+\item[\gls{rawobservation}.] The complete unmodified digital value observed at
+the acquisition boundary before qualification or publication. The course's
+raw-eight-bit profile preserves all ADC bits; a host observation of a
+free-running bus can nevertheless be incoherent.
+\item[\gls{sampleidentity}.] Candidate fields are a configured source identifier
+and an observation sequence assigned when the host accepts a record. A host
+sequence can reveal gaps after assignment but cannot reveal ADC conversions
+missed before host admission. ADC code and clock/counter value are distinct
+fields unless an approved mapping explicitly defines otherwise.
+\item[\gls{qualificationstatus}.] Candidate states include valid, stale, and
+faulted. Their exact meaning, transitions, precedence, and downstream mapping
+are TBD; these words are not an approved OMS mapping.
+\item[Timestamp.] A time value with an explicitly named observation event,
+clock domain, units, and uncertainty. Conversion time and host-observation
+time are distinct; the selected event and values are TBD. Unknown source time
+remains marked unknown.
+\item[Workload and overload.] Workload shall eventually define arrival rate,
+burst assumptions, service behavior, and available buffer. Capacity and
+overload response (drop, backpressure, stop, or another policy) are TBD.
+\item[Recovery acceptance.] Recovery shall eventually state the detectable
+fault, reported state, permitted retry/restart behavior, data-loss reporting,
+and return-to-service condition. Each criterion is TBD pending the named
+owner's decision.
+\end{description}
+
 \section{Review Rules}
 Reject a requirement row if its priority, status, use-case mapping, or test-case
 mapping is empty. The \textbf{Status} field shall contain Open, In Progress,
@@ -278,6 +405,11 @@ use the same traceability columns.
 
 \subsection{Business Requirements}
 \index{requirement!business}
+The inherited customer/service-request requirement rows below are retained
+template examples for ID stability and are outside the ADC0804 candidate
+package; they are not approved SPE800 obligations. Sensor-sample candidates
+are identified separately in \hyperref[Table:SensorRequirementCandidates]{the
+candidate decision register}.
 \begin{tabularx}{\linewidth}{L{2.1cm}YL{2.0cm}L{2.1cm}L{1.5cm}L{2.6cm}L{2.6cm}}
 \caption{Business Requirements Register\label{Table:BusinessRequirements}}\\
 \toprule
@@ -294,7 +426,7 @@ use the same traceability columns.
 \endfoot
 \bottomrule
 \endlastfoot
-\RequirementID{REQ-B-001} & The system shall enable an authorized analyst to prepare approved request-history data for analysis within five minutes for the reference data set. & \gls{must} & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-003} & \TestCaseRef{TC-009}\\
+\RequirementID{REQ-B-001} & Template example (outside sensor scope): the system shall enable an authorized analyst to prepare request-history data for analysis. & \gls{must} & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-003} & \TestCaseRef{TC-009}\\
 \end{tabularx}
 
 \clearpage
@@ -315,9 +447,11 @@ use the same traceability columns.
 \endfoot
 \bottomrule
 \endlastfoot
-\RequirementID{REQ-F-001} & The system shall accept a valid service request and assign it a unique identifier. & \gls{must} & \ReqStatusDone & 1.0 & \UseCaseRef{UC-001} & \TestCaseRef{TC-001}\\
-\RequirementID{REQ-F-002} & The system shall display the current status and most recent update for a submitted request. & \gls{should} & \ReqStatusDone & 1.1 & \UseCaseRef{UC-002} & \TestCaseRef{TC-002}\\
-\RequirementID{REQ-F-003} & The system shall export request history in the approved interchange format. & \gls{would} & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-003} & \TestCaseRef{TC-004}\\
+\RequirementID{REQ-F-001} & Template example (outside sensor scope): the system shall accept a valid service request and assign it an identifier. & \gls{must} & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-001} & \TestCaseRef{TC-001}\\
+\RequirementID{REQ-F-002} & Template example (outside sensor scope): the system shall display a service-request status. & \gls{should} & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-002} & \TestCaseRef{TC-002}\\
+\RequirementID{REQ-F-003} & Template example (outside sensor scope): the system shall export request history. & \gls{would} & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-003} & \TestCaseRef{TC-004}\\
+\RequirementID{REQ-F-004} & Candidate: The acquisition component shall preserve each observed ADC0804 conversion code as an unmodified eight-bit raw value. & TBD & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-004} & \TestCaseRef{TC-012}\\
+\RequirementID{REQ-F-005} & Candidate: When the approved source-disconnection condition is detected, the acquisition system shall enter and report the approved recovery state. Detection condition, state, and recovery behavior are TBD. & TBD & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-006} & \TestCaseRef{TC-017}\\
 \end{tabularx}
 
 \subsection{Quality Requirements}
@@ -337,7 +471,9 @@ use the same traceability columns.
 \endfoot
 \bottomrule
 \endlastfoot
-\RequirementID{REQ-Q-001} & The system shall display a request status within two seconds under the reference workload. & \gls{could} & \ReqStatusDone & 1.2 & \UseCaseRef{UC-002} & \TestCaseRef{TC-003}\\
+\RequirementID{REQ-Q-001} & Template example (outside sensor scope): the system shall display a request status within an approved response bound. & \gls{could} & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-002} & \TestCaseRef{TC-003}\\
+\RequirementID{REQ-Q-002} & Candidate: The published sample shall identify its timestamp observation event, clock domain, and units; any freshness classification and limits are TBD. & TBD & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-004} & \TestCaseRef{TC-014}\\
+\RequirementID{REQ-Q-003} & Candidate: When acquisition cannot accept an observation under the approved workload, the system shall expose the approved overload or data-loss condition. Workload, threshold, and response are TBD. & TBD & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-004}, \UseCaseRef{UC-006} & \TestCaseRef{TC-015}\\
 \end{tabularx}
 
 \clearpage
@@ -359,7 +495,11 @@ use the same traceability columns.
 \endfoot
 \bottomrule
 \endlastfoot
-\RequirementID{REQ-I-001} & The system shall exchange request-history exports using the approved, versioned interface schema. & \gls{should} & \ReqStatusInProgress & \NoVersion & \UseCaseRef{UC-003} & \TestCaseRef{TC-005}\\
+\RequirementID{REQ-I-001} & Template example (outside sensor scope): the system shall exchange request-history exports using an approved versioned schema. & \gls{should} & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-003} & \TestCaseRef{TC-005}\\
+\RequirementID{REQ-I-002} & Candidate (conditional): If the selected interface is FT245R asynchronous FIFO, the interface controller shall issue no active-low WR\# pulse after TXE\# has remained continuously high for more than 400 ns, until TXE\# returns low. Not applicable to the Chapter 14 free-running Bit Bang setup unless the interface profile changes. & \gls{should} & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-004} & \TestCaseRef{TC-010}\\
+\RequirementID{REQ-I-003} & Candidate (conditional): If the selected interface is the FT245R asynchronous FIFO path, the interface controller shall transfer the ADC code as an 8-bit value. & \gls{should} & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-004} & \TestCaseRef{TC-011}\\
+\RequirementID{REQ-I-004} & Candidate: The mission-facing interface shall keep the derived data product distinct from local raw ADC acquisition and identify the selected service/gateway boundary. OMS profile and interface mapping are TBD. & TBD & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-005} & \TestCaseRef{TC-020}\\
+\RequirementID{REQ-I-005} & Candidate: If OMS is selected, the mission-facing data product shall map sample validity/freshness states to the approved OMS/UCI contract. Message, fields, and state mapping are TBD and are not asserted to be mandated by OMS. & TBD & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-005} & \TestCaseRef{TC-021}\\
 \end{tabularx}
 
 \subsection{Security Requirements}
@@ -380,7 +520,8 @@ use the same traceability columns.
 \endfoot
 \bottomrule
 \endlastfoot
-\RequirementID{REQ-S-001} & The system shall permit request-history exports only to authenticated actors assigned the approved export role. & \gls{must} & \ReqStatusDone & 1.0 & \UseCaseRef{UC-003} & \TestCaseRef{TC-006}\\
+\RequirementID{REQ-S-001} & Template example (outside sensor scope): the system shall permit request-history exports only to authorized actors. & \gls{must} & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-003} & \TestCaseRef{TC-006}\\
+\RequirementID{REQ-S-002} & Candidate: The system shall handle recorded sensor data and mission-facing products according to an approved data classification, access, retention, and protection policy. Policy and applicable controls are TBD. & TBD & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-005}, \UseCaseRef{UC-006} & \TestCaseRef{TC-019}\\
 \end{tabularx}
 
 \clearpage
@@ -402,7 +543,9 @@ use the same traceability columns.
 \endfoot
 \bottomrule
 \endlastfoot
-\RequirementID{REQ-D-001} & The system shall retain each request status transition with its timestamp, actor identifier, previous status, and new status. & \gls{must} & \ReqStatusDone & 1.1 & \UseCaseRef{UC-002}, \UseCaseRef{UC-003} & \TestCaseRef{TC-007}\\
+\RequirementID{REQ-D-001} & Template example (outside sensor scope): the system shall retain service-request status transitions. & \gls{must} & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-002}, \UseCaseRef{UC-003} & \TestCaseRef{TC-007}\\
+\RequirementID{REQ-D-002} & Candidate: Each acquired sample record shall preserve the ADC code separately from its associated clock/counter value. Counter semantics and association point are TBD. & TBD & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-004}, \UseCaseRef{UC-005} & \TestCaseRef{TC-013}\\
+\RequirementID{REQ-D-003} & Candidate: Each recording shall identify its format version, acquisition profile, source-ID mapping, timestamp units and clock domain, configuration, and termination reason; unknown source time shall remain identified as unknown. & TBD & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-005}, \UseCaseRef{UC-006} & \TestCaseRef{TC-016}\\
 \end{tabularx}
 
 \subsection{Constraint Requirements}
@@ -423,6 +566,7 @@ use the same traceability columns.
 \endfoot
 \bottomrule
 \endlastfoot
-\RequirementID{REQ-C-001} & The system shall support the deployment platform and browser versions identified in the approved deployment baseline. & \gls{must} & \ReqStatusDone & 1.0 & \UseCaseRef{UC-001}, \UseCaseRef{UC-002}, \UseCaseRef{UC-003} & \TestCaseRef{TC-008}\\
+\RequirementID{REQ-C-001} & Template example (outside sensor scope): the system shall support platforms listed in its deployment baseline. & \gls{must} & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-001}, \UseCaseRef{UC-002}, \UseCaseRef{UC-003} & \TestCaseRef{TC-008}\\
+\RequirementID{REQ-C-002} & Candidate: The acquisition and qualification software shall be built and deployed only on the host platforms and driver/API configurations in an approved support matrix. Matrix and compatibility evidence are TBD. & TBD & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-006} & \TestCaseRef{TC-018}\\
 \end{tabularx}
 \end{landscape}

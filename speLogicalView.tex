@@ -8,14 +8,25 @@ Define the concepts, classes, interfaces, and responsibilities of the design.
 
 \section{How to Use This Chapter}
 Model the domain concepts, responsibilities, relationships, data ownership, and invariants without committing to code-level structure. Use a class, entity, or conceptual diagram where useful. For every class and interface in a class diagram, list its primary responsibility in a titled and labeled register, as required by \hyperref[Requirement:DOCCLASS001]{DOC-CLASS-001}. Reference that register from the logical view and keep it synchronized with the diagram. Under \hyperref[Requirement:DOCLINK001]{DOC-LINK-001}, give each class or interface row a stable label and link class names in diagrams and prose to that row.
-\section{Example}
-\hyperref[Class:Request]{\textit{Request}} has an identifier, submitter, status, and submitted time. A request has one or more \hyperref[Class:RequestItem]{\textit{Request Items}}. Invariants: every identifier is unique; every request has a valid status; an approved request cannot return to Draft without an authorized transition.
-
-
-Table~\ref{Table:ExampleClassResponsibilities} illustrates the required register.
-\begin{tabularx}{\linewidth}{L{4.2cm}Y}
-\caption{Example Class Responsibilities Register\label{Table:ExampleClassResponsibilities}}\\
-\toprule Class & Primary responsibility\\\midrule
-\phantomsection\label{Class:Request}\textit{Request} & Hold one request's identity, submitter, status, and submission time; enforce valid status transitions.\\
-\phantomsection\label{Class:RequestItem}\textit{Request Item} & Hold one item belonging to a request and its item-specific data.\\\bottomrule
+\section{ADC0804 Sensor-Sample Responsibilities (Candidate)}
+The conceptual components below describe candidate responsibilities, not
+approved implementation classes or interface signatures. The acquisition
+profile and ownership of timing/counter data are TBD.
+\begin{tabularx}{\linewidth}{L{4.4cm}Y}
+\caption{Sensor-Sample Component Responsibilities\label{Table:SensorComponentResponsibilities}}\\
+\toprule
+\textbf{Component} & \textbf{Candidate responsibility}\\
+\midrule
+\endfirsthead
+\multicolumn{2}{l}{\small\itshape Sensor-Sample Component Responsibilities (continued)}\\
+\toprule\textbf{Component} & \textbf{Candidate responsibility}\\\midrule
+\endhead
+\bottomrule
+\endlastfoot
+Sensor input and \gls{adc0804} & Convert the sensor's analog input to the digital code as described by the course hardware setup; sensor range, reference, calibration, and revision TBD.\\
+Acquisition adapter & Observe the selected ADC/interface profile and report raw observations plus explicit capture configuration; coherent capture is not assumed.\\
+Sample record/envelope & Keep raw code, \gls{sampleidentity}, optional source time, counter, and configuration as distinct fields; mappings TBD.\\
+Qualification component & Apply stakeholder-approved validity/freshness/fault rules; criteria and status semantics TBD.\\
+Recorder and replay source & Preserve profile and provenance and identify replayed/synthetic input; format TBD.\\
+Mission product adapter & Transform qualified records into a separately defined mission-facing product only if OMS or another contract is selected; mapping TBD.\\
 \end{tabularx}

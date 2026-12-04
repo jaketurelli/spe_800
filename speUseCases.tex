@@ -22,12 +22,18 @@ Figure~\ref{Figure:UseCaseDiagram} provides the template example.
 \begin{figure}[htbp]
 \centering
 \input{TikZ/speUseCases/speUseCaseDiagram.tex}
-\caption{Generic high-level use case diagram.}
+\caption{Candidate ADC0804 sensor-sample use cases.}
 \label{Figure:UseCaseDiagram}
 \end{figure}
 \index{use case diagram}
 
-\section{Submit a Service Request}
+\section{Retained Template Examples}
+Use cases \UseCaseRef{UC-001}--\UseCaseRef{UC-003} are retained template
+examples for stable-ID history and are outside the ADC0804 sensor-sample
+candidate package. The project use-case diagram links to the three scoped
+tables below.
+
+\section{Submit a Service Request (Template Example)}
 \begin{tabularx}{\linewidth}{L{3.5cm}Y}
 \toprule
 \textbf{Identifier} & \UseCaseID{UC-001}\\
@@ -42,7 +48,7 @@ Figure~\ref{Figure:UseCaseDiagram} provides the template example.
 \bottomrule
 \end{tabularx}
 
-\section{View Request Status}
+\section{View Request Status (Template Example)}
 \begin{tabularx}{\linewidth}{L{3.5cm}Y}
 \toprule
 \textbf{Identifier} & \UseCaseID{UC-002}\\
@@ -57,7 +63,7 @@ Figure~\ref{Figure:UseCaseDiagram} provides the template example.
 \bottomrule
 \end{tabularx}
 
-\section{Export Request History}
+\section{Export Request History (Template Example)}
 \begin{tabularx}{\linewidth}{L{3.5cm}Y}
 \toprule
 \textbf{Identifier} & \UseCaseID{UC-003}\\
@@ -69,5 +75,56 @@ Figure~\ref{Figure:UseCaseDiagram} provides the template example.
 \textbf{Main flow} & The system validates authorization, generates the export, and makes the result available to the actor.\\
 \textbf{Alternate flow} & If no records match, the system produces an empty result with an explanatory status.\\
 \textbf{Postconditions} & An export artifact exists; source request records are unchanged.\\
+\bottomrule
+\end{tabularx}
+
+\section{Acquire and Qualify an ADC Observation (Candidate)}
+\begin{tabularx}{\linewidth}{L{3.5cm}Y}
+\toprule
+\textbf{Identifier} & \UseCaseID{UC-004}\\
+\textbf{Related story / need} & \UserStoryRef{US-004}; \NeedRef{NEED-001}\\
+\textbf{Mapped requirements} & \RequirementRef{REQ-I-002}, \RequirementRef{REQ-I-003}, \RequirementRef{REQ-F-004}, \RequirementRef{REQ-D-002}, \RequirementRef{REQ-Q-002}, \RequirementRef{REQ-Q-003}\\
+\textbf{Mapped test cases} & \TestCaseRef{TC-010}--\TestCaseRef{TC-015}\\
+\textbf{Goal} & Observe the ADC0804 conversion path and let an operator decide whether a qualified result is usable or acquisition should be repeated; acceptance policy is TBD.\\
+\textbf{Primary actor} & Acquisition operator (named person TBD).\\
+\textbf{Preconditions} & Approved sensor/hardware revision, acquisition profile, input conditions, timestamp/counter semantics, and qualification policy are configured; all remain TBD.\\
+\textbf{Trigger} & Operator requests acquisition or starts the approved monitoring procedure.\\
+\textbf{Main flow} & The acquisition component observes the ADC digital output, preserves the raw eight-bit value, associates any approved counter and timestamp data without conflating fields, applies the approved qualification rules, and presents value and status. All mappings and rules are Candidate/TBD.\\
+\textbf{Alternate / exception flows} & If observation occurs during a bus transition, capture is potentially incoherent per the course manual; the system follows an approved reject/mark/retry policy (TBD). If acquisition cannot accept data, the approved overload response is exposed (TBD).\\
+\textbf{Postconditions} & Observation and qualification outcome are available for review with unknown timing or validity represented explicitly; no use decision is inferred.\\
+\bottomrule
+\end{tabularx}
+
+\section{Record, Replay, and Publish a Sensor Product (Candidate)}
+\begin{tabularx}{\linewidth}{L{3.5cm}Y}
+\toprule
+\textbf{Identifier} & \UseCaseID{UC-005}\\
+\textbf{Related story / need} & \UserStoryRef{US-005}; \NeedRef{NEED-002}\\
+\textbf{Mapped requirements} & \RequirementRef{REQ-D-002}, \RequirementRef{REQ-D-003}, \RequirementRef{REQ-I-004}, \RequirementRef{REQ-I-005}, \RequirementRef{REQ-S-002}\\
+\textbf{Mapped test cases} & \TestCaseRef{TC-013}, \TestCaseRef{TC-016}, \TestCaseRef{TC-019}--\TestCaseRef{TC-021}\\
+\textbf{Goal} & Provide a reproducible local record and an interpretable derived data product for an intended downstream consumer; product contract and consumer are TBD.\\
+\textbf{Primary actor} & Downstream integration consumer; named consumer TBD.\\
+\textbf{Preconditions} & Acquisition profile, record format, source mapping, time semantics, security policy, and selected OMS baseline/contract (if applicable) are approved; all are TBD.\\
+\textbf{Trigger} & An operator requests recording, replay, or publication under the approved workflow.\\
+\textbf{Main flow} & The system records raw observations and required provenance; replay identifies synthetic/replayed input; a separate derived product presents approved value/status/timing fields at the defined mission boundary. No message or field map is selected here.\\
+\textbf{Alternate / exception flows} & If source time is unavailable, retain it as unknown. If OMS is not selected, publication follows the later approved interface; no OMS conformance is claimed. Unauthorized access follows the approved security policy (TBD).\\
+\textbf{Postconditions} & A version-identifiable record/replay artifact and, when configured, a separately identifiable derived product are available for inspection.\\
+\bottomrule
+\end{tabularx}
+
+\section{Diagnose and Recover Acquisition (Candidate)}
+\begin{tabularx}{\linewidth}{L{3.5cm}Y}
+\toprule
+\textbf{Identifier} & \UseCaseID{UC-006}\\
+\textbf{Related story / need} & \UserStoryRef{US-006}; \NeedRef{NEED-003}\\
+\textbf{Mapped requirements} & \RequirementRef{REQ-Q-003}, \RequirementRef{REQ-F-005}, \RequirementRef{REQ-D-003}, \RequirementRef{REQ-C-002}, \RequirementRef{REQ-S-002}\\
+\textbf{Mapped test cases} & \TestCaseRef{TC-015}--\TestCaseRef{TC-019}\\
+\textbf{Goal} & Help a maintainer distinguish a disconnected source from a software defect and restore acquisition according to an approved policy.\\
+\textbf{Primary actor} & Maintainer (named person and authority TBD).\\
+\textbf{Preconditions} & Diagnostic signals, supported platform, fault definitions, recovery procedure, and security policy are approved; all are TBD.\\
+\textbf{Trigger} & The source disconnects, the acquisition path reports overload, or an operator/maintainer detects missing or abnormal observations.\\
+\textbf{Main flow} & The system captures the observed fault and configuration, reports the defined state, and follows the approved recovery procedure.\\
+\textbf{Alternate / exception flows} & If the cause cannot be distinguished, preserve the evidence and report an unknown cause; do not infer a sensor failure or software defect. Retry limits and safe-state behavior are TBD.\\
+\textbf{Postconditions} & Recovery outcome and any data loss are recorded; stakeholder acceptance is pending.\\
 \bottomrule
 \end{tabularx}

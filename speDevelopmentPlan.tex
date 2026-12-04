@@ -33,18 +33,21 @@ development plan.
 \bottomrule
 \endlastfoot
 \hyperref[Chapter:EmbeddedSystemsProfile]{Embedded Systems} &
-TBD &
-Project evidence does not establish whether the system has embedded hardware,
-firmware, physical, timing, or resource concerns. Applicability rationale,
-authorized decision owner, and decision date remain open.\\
+TBD (likely applicable) &
+The supplied scenario includes a physical analog sensor input, ADC0804, and
+FT245R/UM245R interface, so embedded hardware and physical-interface concerns
+are implicated. Authorized profile disposition, exact board, mode, and
+hardware/software allocation remain TBD. Named proposed decision owner: Jacob
+Turelli; authority and decision date TBD.\\
 \end{tabularx}
 \normalsize
 
 \section{Initialization Gap Register}
 \label{Section:InitializationGapRegister}
-The supplied workspace contains the generic architecture template but no
-project-specific evidence. The following gaps remain open; no project facts or
-approvals are inferred from template examples.
+The course scenario and student manual provide a teaching context, but do not
+settle product-level boundaries, limits, interface contracts, or approval
+decisions. The following project-specific gaps remain open. Jacob Turelli is
+the proposed owner for resolution; authority is TBD.
 
 \small
 \begin{tabularx}{\linewidth}{L{3.0cm}Y Y}
@@ -60,14 +63,13 @@ approvals are inferred from template examples.
 \endhead
 \bottomrule
 \endlastfoot
-Project identity & Document version, owner or team, and organization are not supplied. & Confirm remaining metadata and authorized document owner.\\
-Purpose and scope & Need, outcomes, system boundary, included capabilities, exclusions, operating environment, and release scope are unknown. & Approved project description, operational scenario, and scope authority.\\
-Stakeholders & Beneficiaries, users, operators, maintainers, implementers, reviewers, and approvers are unidentified. & Stakeholder list, needs, responsibilities, and decision authority.\\
-Interfaces & External systems, actors, hardware interfaces, exchanged data, interface owners, and failure assumptions are unknown. & Interface-control sources and responsible owners.\\
-Constraints and quality & Applicable standards, regulatory or contractual constraints, and measurable quality attributes are unknown. & Approved constraints and measurable acceptance targets.\\
-Risks & Project risks, mitigations, owners, and residual-risk decisions are not provided. & Risk evidence, accountable owners, and authorized dispositions.\\
-Evidence and approvals & Requirements sources, design records, test evidence, validation evidence, and approval records are absent. & Controlled source artifacts and authorized review/approval records.\\
-Governance & Lifecycle, roles, milestones, change control, reviews, and baseline or release gates are unknown. & Approved project plan and named decision owners.\\
-Embedded profile & Applicability is TBD. If relevant, platform class, hardware revisions, boot chain, operating system, BSP/HAL/SDK/toolchain, physical interfaces, timing, resources, power, safety, security, environment, manufacturing, updates, service, and regulatory obligations are unknown. & Confirm applicability and provide controlled platform, interface, constraint, hazard/threat, toolchain, and verification evidence; record authorized rationale.\\
+Mission and purpose & Operator need is to decide whether a sample can be used or reacquisition is needed; integration and maintenance needs are recorded in \hyperref[Section:StakeholderNeeds]{Stakeholder Needs}. Specific criteria and boundary are TBD. & Jacob Turelli (proposed owner; authority TBD): confirm scope, beneficiaries, use need, and acceptance.\\
+Stakeholders & Operator, downstream consumer, and maintainer roles are identified from course context; named people, responsibilities, and acceptance authority are TBD. & Jacob Turelli (proposed): identify stakeholders and decision authorities.\\
+ADC and interface & ADC0804 is in the course sensor scenario. Sensor, ADC/module revisions, selected free-running/handshake/FIFO profile, physical mapping, and capture-coherence strategy are TBD. & Jacob Turelli and hardware/integration owner TBD: confirm controlled hardware and interface evidence.\\
+Sample semantics & Sample identity, counter association, validity, timestamp event, clock domain, freshness, and uncertainty are TBD. & Jacob Turelli (proposed), operator and integration owner TBD: approve definitions and limits.\\
+Workload and faults & Workload, buffering and overload policy, data-loss response, disconnection detection, and recovery acceptance are TBD. & Jacob Turelli (proposed), engineering owner TBD: provide operating envelope and fault policy.\\
+Platform and security & Host platforms, OS/driver/API versions, deployment support, data sensitivity, access policy, and cybersecurity boundaries are TBD. & Jacob Turelli (proposed), platform/security authority TBD: approve platform and security baselines.\\
+OMS and policy & OMS/AMS GRA relevance is researched in \hyperref[Section:OMSApplicability]{the applicability analysis}; program adoption, baseline, CAL/service boundary, UCI mapping, and DoWI applicability remain TBD. & Jacob Turelli (proposed), mission integration/program authority TBD: select or defer standards and mappings.\\
+Verification and validation & Planned tests, test equipment/configuration, thresholds, validation participants, and stakeholder acceptance remain TBD; no execution evidence is supplied. & Jacob Turelli (proposed), independent reviewer and stakeholders TBD: approve evidence plans and review outcomes.\\
 \end{tabularx}
 \normalsize
