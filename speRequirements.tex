@@ -451,7 +451,8 @@ candidate decision register}.
 \RequirementID{REQ-F-002} & Template example (outside sensor scope): the system shall display a service-request status. & \gls{should} & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-002} & \TestCaseRef{TC-002}\\
 \RequirementID{REQ-F-003} & Template example (outside sensor scope): the system shall export request history. & \gls{would} & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-003} & \TestCaseRef{TC-004}\\
 \RequirementID{REQ-F-004} & Candidate: The acquisition component shall preserve each observed ADC0804 conversion code as an unmodified eight-bit raw value. & TBD & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-004} & \TestCaseRef{TC-012}\\
-\RequirementID{REQ-F-005} & Candidate: When the approved source-disconnection condition is detected, the acquisition system shall enter and report the approved recovery state. Detection condition, state, and recovery behavior are TBD. & TBD & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-006} & \TestCaseRef{TC-017}\\
+\RequirementID{REQ-F-005} & Candidate: When the approved source-disconnection condition is detected, the acquisition system shall enter the approved recovery state. Detection condition, state, and recovery behavior are TBD. & TBD & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-006} & \TestCaseRef{TC-017}\\
+\RequirementID{REQ-F-006} & Candidate: When the acquisition system enters the approved recovery state, it shall report that state. Reporting mechanism and state definition are TBD. & TBD & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-006} & \TestCaseRef{TC-017}\\
 \end{tabularx}
 
 \subsection{Quality Requirements}
@@ -545,7 +546,7 @@ candidate decision register}.
 \endlastfoot
 \RequirementID{REQ-D-001} & Template example (outside sensor scope): the system shall retain service-request status transitions. & \gls{must} & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-002}, \UseCaseRef{UC-003} & \TestCaseRef{TC-007}\\
 \RequirementID{REQ-D-002} & Candidate: Each acquired sample record shall preserve the ADC code separately from its associated clock/counter value. Counter semantics and association point are TBD. & TBD & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-004}, \UseCaseRef{UC-005} & \TestCaseRef{TC-013}\\
-\RequirementID{REQ-D-003} & Candidate: Each recording shall identify its format version, acquisition profile, source-ID mapping, timestamp units and clock domain, configuration, and termination reason; unknown source time shall remain identified as unknown. & TBD & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-005}, \UseCaseRef{UC-006} & \TestCaseRef{TC-016}\\
+\RequirementID{REQ-D-003} & Candidate: Each recording shall identify its format version, acquisition profile, source-ID mapping, timestamp units and clock domain, configuration, and termination reason; unknown source time shall remain identified as unknown. Replay shall preserve each recorded sample value without alteration. & TBD & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-005}, \UseCaseRef{UC-006} & \TestCaseRef{TC-016}\\
 \end{tabularx}
 
 \subsection{Constraint Requirements}
