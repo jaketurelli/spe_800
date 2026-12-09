@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.14159265-2.6-1.40.20 (TeX Live 2019/Debian) (preloaded format=pdflatex 2026.11.5)  3 DEC 2026 22:30
+This is pdfTeX, Version 3.14159265-2.6-1.40.20 (TeX Live 2019/Debian) (preloaded format=pdflatex 2026.11.5)  8 DEC 2026 23:42
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1295,21 +1295,21 @@ Chapter 16.
 
 
 
-] [60]) [61]
+] [60] [61]) [62]
 \openout2 = `speValidation.aux'.
 
  (./speValidation.tex
 Chapter 17.
-[62
+[63
 
 
 
-] [63]) [64]
+] [64]) [65]
 \openout2 = `speRelease.aux'.
 
  (./speRelease.tex
 Chapter 18.
-) [65
+) [66
 
 
 
@@ -1318,17 +1318,17 @@ Chapter 18.
 
  (./speDocumentGuide.tex
 Appendix A.
-[66
+[67
 
 
 
-] [67] [68] [69] [70] [71] [72] [73] [74]) [75]
+] [68] [69] [70] [71] [72] [73] [74] [75]) [76]
 \openout2 = `speEmbeddedSystemsProfile.aux'.
 
 
 (./speEmbeddedSystemsProfile.tex
 Appendix B.
-[76
+[77
 
 
 
@@ -1336,12 +1336,12 @@ Appendix B.
 Overfull \vbox (19.60286pt too high) has occurred while \output is active []
 
 
-[77] [78] [79] [80] [81] [82]) [83]
+[78] [79] [80] [81] [82] [83]) [84]
 \openout2 = `speAIAgentGuide.aux'.
 
  (./speAIAgentGuide.tex
 Appendix C.
-[84
+[85
 
 
 
@@ -1352,38 +1352,38 @@ for AI agent role iden-ti-fiers: \T1/lmtt/m/n/12 aiaCoordinator\T1/lmr/m/n/12 ,
 
  []
 
-[85] [86] [87] (./TikZ/speAIAgentGuide/speAIGuideActivity.tex) [88] [89]
-[90] [91] [92] [93] [94] [95] [96] [97] [98] [99] [100] [101] [102] [103])
-[104]
+[86] [87] [88] (./TikZ/speAIAgentGuide/speAIGuideActivity.tex) [89] [90]
+[91] [92] [93] [94] [95] [96] [97] [98] [99] [100] [101] [102] [103] [104])
+[105]
 \openout2 = `speAIImplementationWorkflow.aux'.
 
  (./speAIImplementationWorkflow.tex
 Appendix D.
-[105
+[106
 
 
 
-] [106] [107] [108] [109] [110] [111]
+] [107] [108] [109] [110] [111] [112]
 (./TikZ/speAIImplementationWorkflow/speAIImplementationSequence.tex)
 
 LaTeX Warning: Float too large for page by 0.23164pt on input line 315.
 
-(./TikZ/speAIImplementationWorkflow/speAITaskExecutionActivity.tex)) [112]
-[113] [114]
+(./TikZ/speAIImplementationWorkflow/speAITaskExecutionActivity.tex)) [113]
+[114] [115]
 \openout2 = `speAIPromptLog.aux'.
 
  (./speAIPromptLog.tex
 Appendix E.
-[115
+[116
 
 
 
-]) [116]
+]) [117]
 \openout2 = `speTestEvidence.aux'.
 
  (./speTestEvidence.tex
 Appendix F.
-) [117
+) [118
 
 
 
@@ -1393,40 +1393,40 @@ Appendix F.
  (./speDocumentHistory.tex
 Appendix G.
 
-Overfull \hbox (8.69502pt too wide) in paragraph at lines 92--92
+Overfull \hbox (8.69502pt too wide) in paragraph at lines 93--93
 []|[][]\T1/lmr/m/n/12 Initialization 
  []
 
 
-Overfull \hbox (11.95901pt too wide) in paragraph at lines 92--92
+Overfull \hbox (11.95901pt too wide) in paragraph at lines 93--93
 []|[][]\T1/lmr/m/n/12 Initialization[][], 
  []
 
 
-Overfull \hbox (5.1039pt too wide) in paragraph at lines 92--92
+Overfull \hbox (5.1039pt too wide) in paragraph at lines 93--93
 []|[][]\T1/lmr/m/n/12 Verification[][], 
  []
 
-[118
+[119
 
 
 
-] [119] [120] [121] [122] [123] [124] [125] [126]) [127] (./speManual.gls
-[128
+] [120] [121] [122] [123] [124] [125] [126] [127]) [128] (./speManual.gls
+[129
 
-] [129
-
-
-]) (./speManual.acr [130]) (./speManual.bbl [131
+] [130
 
 
-] [132
-
-]) [133]
-(./speManual.ind [134
+]) (./speManual.acr [131]) (./speManual.bbl [132
 
 
-] [135] [136
+] [133
+
+]) [134]
+(./speManual.ind [135
+
+
+] [136] [137
 
 ])
 Package atveryend Info: Empty hook `BeforeClearDocument' on input line 196.
@@ -1444,13 +1444,13 @@ Package atveryend Info: Empty hook `AfterLastShipout' on input line 196.
 Package atveryend Info: Executing hook `AtVeryEndDocument' on input line 196.
 Package atveryend Info: Executing hook `AtEndAfterFileList' on input line 196.
 Package rerunfilecheck Info: File `speManual.out' has not changed.
-(rerunfilecheck)             Checksum: B478DA15C47F186985AAF60A5148B39D;16637.
+(rerunfilecheck)             Checksum: 676DC79F9340277AE4AE3A0FC0BCC01C;16637.
  ) 
 Here is how much of TeX's memory you used:
- 28772 strings out of 483183
- 530389 string characters out of 5966292
- 1031233 words of memory out of 5000000
- 42323 multiletter control sequences out of 15000+600000
+ 28777 strings out of 483183
+ 530466 string characters out of 5966292
+ 1037519 words of memory out of 5000000
+ 42325 multiletter control sequences out of 15000+600000
  630461 words of font info for 89 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
  60i,12n,79p,1410b,894s stack positions out of 5000i,500n,10000p,200000b,80000s
@@ -1465,10 +1465,10 @@ pe1/public/lm/lmr8.pfb></usr/share/texmf/fonts/type1/public/lm/lmri10.pfb></usr
 lic/lm/lmri8.pfb></usr/share/texmf/fonts/type1/public/lm/lmtt10.pfb></usr/share
 /texmf/fonts/type1/public/lm/lmtt12.pfb></usr/share/texlive/texmf-dist/fonts/ty
 pe1/public/amsfonts/symbols/msbm10.pfb>
-Output written on speManual.pdf (150 pages, 709080 bytes).
+Output written on speManual.pdf (151 pages, 712401 bytes).
 PDF statistics:
- 4905 PDF objects out of 5155 (max. 8388607)
- 3383 compressed objects within 34 object streams
- 662 named destinations out of 1000 (max. 500000)
+ 4993 PDF objects out of 5155 (max. 8388607)
+ 3419 compressed objects within 35 object streams
+ 665 named destinations out of 1000 (max. 500000)
  1837 words of extra memory for PDF output out of 10000 (max. 10000000)
 

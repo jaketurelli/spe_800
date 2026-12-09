@@ -1,63 +1,63 @@
 \begin{theindex}
 
   \item acceptance criterion, \hyperpage{12}
-  \item AGENTS.md, \hyperpage{86}
+  \item AGENTS.md, \hyperpage{87}
   \item AI
     \subitem architecture as maintained input, \hyperpage{2}
-  \item AI agent, \hyperpage{84}
-    \subitem agent-count decision, \hyperpage{109}
-    \subitem aiaCoordinator, \hyperpage{110}
-    \subitem aiaDeveloper, \hyperpage{110}
-    \subitem aiaReviewer, \hyperpage{110}
-    \subitem architecture workflow, \hyperpage{4}, \hyperpage{66}
-    \subitem completion checklist, \hyperpage{103}
-    \subitem consistency rules, \hyperpage{94}
-    \subitem context pack, \hyperpage{92}
-    \subitem context routing, \hyperpage{84}
-    \subitem embedded systems tailoring, \hyperpage{82}
-    \subitem example prompts, \hyperpage{84}, \hyperpage{100}
-    \subitem execution workflow, \hyperpage{105}
-    \subitem guide activity, \hyperpage{88}
-    \subitem human review, \hyperpage{84}, \hyperpage{102}
-    \subitem independent review, \hyperpage{105}
-    \subitem LaTeX installation prompt, \hyperpage{66}
-    \subitem linked references, \hyperpage{85}
-    \subitem parallel delegation, \hyperpage{105}
+  \item AI agent, \hyperpage{85}
+    \subitem agent-count decision, \hyperpage{110}
+    \subitem aiaCoordinator, \hyperpage{111}
+    \subitem aiaDeveloper, \hyperpage{111}
+    \subitem aiaReviewer, \hyperpage{111}
+    \subitem architecture workflow, \hyperpage{4}, \hyperpage{67}
+    \subitem completion checklist, \hyperpage{104}
+    \subitem consistency rules, \hyperpage{95}
+    \subitem context pack, \hyperpage{93}
+    \subitem context routing, \hyperpage{85}
+    \subitem embedded systems tailoring, \hyperpage{83}
+    \subitem example prompts, \hyperpage{85}, \hyperpage{101}
+    \subitem execution workflow, \hyperpage{106}
+    \subitem guide activity, \hyperpage{89}
+    \subitem human review, \hyperpage{85}, \hyperpage{103}
+    \subitem independent review, \hyperpage{106}
+    \subitem LaTeX installation prompt, \hyperpage{67}
+    \subitem linked references, \hyperpage{86}
+    \subitem parallel delegation, \hyperpage{106}
     \subitem project initialization, \hyperpage{3}
-    \subitem quick start, \hyperpage{85}
-    \subitem repository bootstrap, \hyperpage{86}
-    \subitem skill selection, \hyperpage{88}
-    \subitem task steps, \hyperpage{95}
-    \subitem terminology consistency, \hyperpage{85}
-    \subitem TikZ requirement, \hyperpage{84}
+    \subitem quick start, \hyperpage{86}
+    \subitem repository bootstrap, \hyperpage{87}
+    \subitem skill selection, \hyperpage{89}
+    \subitem task steps, \hyperpage{96}
+    \subitem terminology consistency, \hyperpage{86}
+    \subitem TikZ requirement, \hyperpage{85}
   \item Appendix
-    \subitem AI Agent Usage Guide, \hyperpage{84}
-    \subitem Document Authoring Guide, \hyperpage{66}
+    \subitem AI Agent Usage Guide, \hyperpage{85}
+    \subitem Document Authoring Guide, \hyperpage{67}
   \item architecture
     \subitem AI-assisted design, \hyperpage{2}
 
   \indexspace
 
-  \item build tools, \hyperpage{66}
+  \item build tools, \hyperpage{67}
 
   \indexspace
 
   \item Chapter
     \subitem Introduction, \hyperpage{1}
-  \item CLAUDE.md, \hyperpage{86}
+  \item CLAUDE.md, \hyperpage{87}
 
   \indexspace
 
   \item diagram
-    \subitem TikZ source, \hyperpage{70}
-  \item document conventions, \hyperpage{66}
-  \item document history, \hyperpage{118}
+    \subitem TikZ source, \hyperpage{71}
+  \item document conventions, \hyperpage{67}
+  \item document history, \hyperpage{119}
   \item domain tailoring profile, \hyperpage{4}
-    \subitem embedded systems, \hyperpage{76}
+    \subitem embedded systems, \hyperpage{77}
 
   \indexspace
 
-  \item embedded systems, \hyperpage{76}
+  \item embedded systems, \hyperpage{77}
 
   \indexspace
 
@@ -66,7 +66,7 @@
 
   \indexspace
 
-  \item hardware--software co-design, \hyperpage{76}
+  \item hardware--software co-design, \hyperpage{77}
 
   \indexspace
 
@@ -74,7 +74,7 @@
 
   \indexspace
 
-  \item LaTeX, \hyperpage{66}
+  \item LaTeX, \hyperpage{67}
 
   \indexspace
 
@@ -106,6 +106,7 @@
     \subitem REQ-F-003, \hyperpage{27}
     \subitem REQ-F-004, \hyperpage{27}
     \subitem REQ-F-005, \hyperpage{27}
+    \subitem REQ-F-006, \hyperpage{27}
     \subitem REQ-I-001, \hyperpage{29}
     \subitem REQ-I-002, \hyperpage{29}
     \subitem REQ-I-003, \hyperpage{29}
@@ -135,8 +136,8 @@
 
   \indexspace
 
-  \item SKILL.md, \hyperpage{86}
-  \item source of truth, \hyperpage{1}, \hyperpage{84}
+  \item SKILL.md, \hyperpage{87}
+  \item source of truth, \hyperpage{1}, \hyperpage{85}
   \item status
     \subitem Done, \hyperpage{16}
     \subitem In Progress, \hyperpage{16}
@@ -149,7 +150,7 @@
     \subitem project initialization, \hyperpage{3}
     \subitem tailoring, \hyperpage{4}
   \item template attribution, \hyperpage{iii}
-  \item template provenance, \hyperpage{66}
+  \item template provenance, \hyperpage{67}
   \item TestCase
     \subitem TC-001, \hyperpage{50}
     \subitem TC-002, \hyperpage{50}
@@ -162,17 +163,17 @@
     \subitem TC-009, \hyperpage{51}
     \subitem TC-010, \hyperpage{52}
     \subitem TC-011, \hyperpage{52}
-    \subitem TC-012, \hyperpage{52}
+    \subitem TC-012, \hyperpage{53}
     \subitem TC-013, \hyperpage{53}
     \subitem TC-014, \hyperpage{53}
     \subitem TC-015, \hyperpage{53}
-    \subitem TC-016, \hyperpage{53}
+    \subitem TC-016, \hyperpage{54}
     \subitem TC-017, \hyperpage{54}
     \subitem TC-018, \hyperpage{54}
     \subitem TC-019, \hyperpage{54}
-    \subitem TC-020, \hyperpage{54}
+    \subitem TC-020, \hyperpage{55}
     \subitem TC-021, \hyperpage{55}
-  \item TikZ, \hyperpage{66}
+  \item TikZ, \hyperpage{67}
   \item traceability, \hyperpage{56}
   \item TXE\#, \hyperpage{21}
 
@@ -199,14 +200,14 @@
 
   \item V-model, \hyperpage{1}
   \item Validation
-    \subitem VAL-001, \hyperpage{62}
-    \subitem VAL-002, \hyperpage{62}
-    \subitem VAL-003, \hyperpage{63}
-    \subitem VAL-004, \hyperpage{63}
-    \subitem VAL-005, \hyperpage{63}
-    \subitem VAL-006, \hyperpage{64}
-  \item validation, \hyperpage{62}
-  \item validation scenario, \hyperpage{62}
+    \subitem VAL-001, \hyperpage{63}
+    \subitem VAL-002, \hyperpage{63}
+    \subitem VAL-003, \hyperpage{64}
+    \subitem VAL-004, \hyperpage{64}
+    \subitem VAL-005, \hyperpage{64}
+    \subitem VAL-006, \hyperpage{65}
+  \item validation, \hyperpage{63}
+  \item validation scenario, \hyperpage{63}
   \item Verification
     \subitem VER-001, \hyperpage{59}
     \subitem VER-002, \hyperpage{59}
@@ -228,7 +229,8 @@
     \subitem VER-018, \hyperpage{61}
     \subitem VER-019, \hyperpage{61}
     \subitem VER-020, \hyperpage{61}
-    \subitem VER-021, \hyperpage{61}
+    \subitem VER-021, \hyperpage{62}
+    \subitem VER-022, \hyperpage{61}
   \item verification, \hyperpage{59}
   \item verification method, \hyperpage{59}
 
