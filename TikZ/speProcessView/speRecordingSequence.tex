@@ -1,0 +1,31 @@
+\begin{tikzpicture}[
+  lifeline/.style={draw=speBlue, fill=speLightBlue, rounded corners=2pt,
+    minimum width=1.75cm, minimum height=0.55cm, align=center, font=\tiny},
+  actor/.style={draw=speGray, fill=speGray!8, rounded corners=2pt,
+    minimum width=1.6cm, minimum height=0.55cm, align=center, font=\tiny},
+  call/.style={-Latex, draw=speGray, line width=0.6pt},
+  reply/.style={-Latex, draw=speGray, dashed, line width=0.5pt}
+]
+  \node[actor] (op) at (0,0) {Operator};
+  \node[lifeline] (ctl) at (2.0,0) {Controller};
+  \node[lifeline] (read) at (4.0,0) {ADCReader};
+  \node[lifeline] (qual) at (6.0,0) {Qualifier};
+  \node[lifeline] (buf) at (8.0,0) {Buffer};
+  \node[lifeline] (rec) at (10.0,0) {Recorder};
+  \node[lifeline] (write) at (12.0,0) {Writer};
+  \node[actor] (store) at (14.0,0) {Storage};
+  \foreach \x in {0,2,4,6,8,10,12,14} {\draw[dashed,speGray!60] (\x,-0.4) -- (\x,-8.0);}
+  \draw[call] (op.south) -- ++(0,-0.8) -| node[above,font=\tiny]{start()} (ctl.south);
+  \draw[call] (ctl.south) -- ++(0,-1.2) -| node[above,font=\tiny]{begin()} (read.south);
+  \draw[call] (read.south) -- ++(0,-1.6) -| node[above,font=\tiny]{qualify(sample)} (qual.south);
+  \draw[call] (qual.south) -- ++(0,-2.0) -| node[above,font=\tiny]{enqueue(sample,result)} (buf.south);
+  \draw[call] (rec.south) -- ++(0,-2.5) -| node[above,font=\tiny]{take()} (buf.south);
+  \draw[reply] (buf.south) -- ++(0,-3.0) -| node[above,font=\tiny]{sample} (rec.south);
+  \draw[call] (rec.south) -- ++(0,-3.6) -| node[above,font=\tiny]{write(sample)} (write.south);
+  \draw[call] (write.south) -- ++(0,-4.2) -| node[above,font=\tiny]{store(record)} (store.south);
+  \draw[reply] (store.south) -- ++(0,-4.8) -| node[above,font=\tiny]{success} (write.south);
+  \draw[call] (op.south) -- ++(0,-6.0) -| node[above,font=\tiny]{stop()} (ctl.south);
+  \draw[call] (ctl.south) -- ++(0,-6.7) -| node[above,font=\tiny]{stop starting reads} (read.south);
+  \node[draw=speRed, rounded corners=2pt, align=left, font=\tiny, text width=5.0cm] at (4.2,-7.5)
+    {alt SDK read error: ADCReader reports error; Controller enters Faulted and reports it. Continuation is TBD.};
+\end{tikzpicture}

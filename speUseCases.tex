@@ -78,20 +78,20 @@ tables below.
 \bottomrule
 \end{tabularx}
 
-\section{Acquire and Qualify an ADC Observation (Candidate)}
+\section{Record Samples (Candidate)}
 \begin{tabularx}{\linewidth}{L{3.5cm}Y}
 \toprule
 \textbf{Identifier} & \UseCaseID{UC-004}\\
-\textbf{Related story / need} & \UserStoryRef{US-004}; \NeedRef{NEED-001}\\
-\textbf{Mapped requirements} & \RequirementRef{REQ-I-002}, \RequirementRef{REQ-I-003}, \RequirementRef{REQ-F-004}, \RequirementRef{REQ-D-002}, \RequirementRef{REQ-Q-002}, \RequirementRef{REQ-Q-003}\\
-\textbf{Mapped test cases} & \TestCaseRef{TC-010}--\TestCaseRef{TC-015}\\
-\textbf{Goal} & Observe the ADC0804 conversion path and let an operator decide whether a qualified result is usable or acquisition should be repeated; acceptance policy is TBD.\\
+\textbf{Related story / need} & \UserStoryRef{US-004}, \UserStoryRef{US-007}; \NeedRef{NEED-001}, \NeedRef{NEED-004}\\
+\textbf{Mapped requirements} & \RequirementRef{REQ-I-002}, \RequirementRef{REQ-I-003}, \RequirementRef{REQ-F-004}, \RequirementRef{REQ-F-007}, \RequirementRef{REQ-D-002}, \RequirementRef{REQ-Q-002}, \RequirementRef{REQ-Q-003}\\
+\textbf{Mapped test cases} & \TestCaseRef{TC-010}--\TestCaseRef{TC-015}; test mapping for \RequirementRef{REQ-F-007} is TBD.\\
+\textbf{Goal} & Start acquisition, qualify and record ADC0804 observations, report status, and let the operator decide whether a result is usable or acquisition should be repeated; acceptance policy is TBD.\\
 \textbf{Primary actor} & Acquisition operator (named person TBD).\\
 \textbf{Preconditions} & Approved sensor/hardware revision, acquisition profile, input conditions, timestamp/counter semantics, and qualification policy are configured; all remain TBD.\\
 \textbf{Trigger} & Operator requests acquisition or starts the approved monitoring procedure.\\
-\textbf{Main flow} & The acquisition component observes the ADC digital output, preserves the raw eight-bit value, associates any approved counter and timestamp data without conflating fields, applies the approved qualification rules, and presents value and status. All mappings and rules are Candidate/TBD.\\
-\textbf{Alternate / exception flows} & If observation occurs during a bus transition, capture is potentially incoherent per the course manual; the system follows an approved reject/mark/retry policy (TBD). If acquisition cannot accept data, the approved overload response is exposed (TBD).\\
-\textbf{Postconditions} & Observation and qualification outcome are available for review with unknown timing or validity represented explicitly; no use decision is inferred.\\
+\textbf{Main flow} & The operator requests start while the session is Stopped. The system enters Acquiring and observes the ADC digital output, preserves the raw eight-bit value, associates any approved counter and timestamp data without conflating fields, applies the approved qualification rules, and presents value and status. All mappings and rules are Candidate/TBD.\\
+\textbf{Alternate / exception flows} & On an operator stop request, the session enters Stop requested and no new ADC read begins; treatment of an in-progress read and pending writes, and the shutdown completion condition, are TBD. If an SDK read error occurs, the controller enters Faulted; subsequent behavior is TBD. If observation occurs during a bus transition, capture is potentially incoherent per the course manual; the system follows an approved reject/mark/retry policy (TBD). If acquisition cannot accept data, the approved overload response is exposed (TBD).\\
+\textbf{Postconditions} & Observation and qualification outcome are available for review with unknown timing or validity represented explicitly; no use decision is inferred. After a stop request, no new ADC reads begin; shutdown completion is subject to the TBD pending-work policy.\\
 \bottomrule
 \end{tabularx}
 

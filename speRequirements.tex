@@ -321,7 +321,7 @@ TBD. See \hyperref[Section:SensorOpenDecisions]{Open Decisions}.
 
 \section{Candidate Requirement Decision and Allocation Register}
 \label{Section:SensorRequirementCandidates}
-The following twelve linked requirements form the candidate sensor-sample
+The following thirteen linked requirements form the candidate sensor-sample
 package. Candidate status means they are not an approved baseline. Each has a
 named proposed owner (Jacob Turelli; authority TBD), source/rationale,
 allocation, and acceptance dependency. Numeric thresholds are intentionally
@@ -344,6 +344,7 @@ left TBD unless a conditional manual-sourced behavior is stated.
 \RequirementRef{REQ-I-002} & FTDI TN\_167 \S 2.2.1, p. 7; conditional buffer-flow-control fact. & Interface controller, only if asynchronous FIFO selected. & Jacob Turelli; authority TBD. & No active-low WR\# pulse after TXE\# remains high over 400 ns until TXE\# returns low; mode applicability TBD.\\
 \RequirementRef{REQ-I-003} & Course manual Chapter 14, \S\S 14.1 and 14.4, pp. 195, 198--199; eight-bit ADC path. & ADC-to-acquisition input boundary. & Jacob Turelli; authority TBD. & Capture all eight ADC bits under approved profile; ordering and capture coherence must be defined.\\
 \RequirementRef{REQ-F-004} & Course manual Chapter 14, \S 14.4, p. 198 and Chapter 15, \S 15.1, p. 201; preserve raw-code profile. & Acquisition reader/decoder. & Jacob Turelli; authority TBD. & Compare unmodified observed byte with approved reference; stimulus, timing window, and oracle TBD.\\
+\RequirementRef{REQ-F-007} & MSE manual \S 4.25.1 requires operator start/stop control \cite{MSEStudentV147}; selected states follow the candidate acquisition lifecycle model. & Acquisition session controller and ADC reader. & Jacob Turelli; authority TBD. & Start preconditions and shutdown completion criteria require team review; a requirement-specific test case is not yet defined.\\
 \RequirementRef{REQ-D-002} & Course manual \S 1.1, pp. 1--2; code and clock/counter are distinct inputs. & Acquisition record/envelope. & Jacob Turelli; authority TBD. & Counter association, assignment point, width, rollover, and source semantics TBD.\\
 \RequirementRef{REQ-Q-002} & Course manual \S 2.4, pp. 19--20; timestamp event and uncertainty determine freshness claims. & Acquisition and publication timestamp boundary. & Jacob Turelli; authority TBD. & Event, clock, units, uncertainty and freshness threshold TBD.\\
 \RequirementRef{REQ-Q-003} & Course manual \S 2.4, p. 20 and assignment \S 2.9.2, p. 24; bounded buffers need explicit overload policy. & Reader/channel and observable status. & Jacob Turelli; authority TBD. & Workload, queue bounds, overload trigger, loss semantics, and response TBD.\\
@@ -453,6 +454,7 @@ candidate decision register}.
 \RequirementID{REQ-F-004} & Candidate: The acquisition component shall preserve each observed ADC0804 conversion code as an unmodified eight-bit raw value. & TBD & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-004} & \TestCaseRef{TC-012}\\
 \RequirementID{REQ-F-005} & Candidate: When the approved source-disconnection condition is detected, the acquisition system shall enter the approved recovery state. Detection condition, state, and recovery behavior are TBD. & TBD & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-006} & \TestCaseRef{TC-017}\\
 \RequirementID{REQ-F-006} & Candidate: When the acquisition system enters the approved recovery state, it shall report that state. Reporting mechanism and state definition are TBD. & TBD & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-006} & \TestCaseRef{TC-017}\\
+\RequirementID{REQ-F-007} & Candidate: The acquisition system shall accept an operator request to start a session while Stopped and enter Acquiring, and accept a stop request while Acquiring, enter Stop requested, and prevent new ADC reads from starting. Start preconditions and shutdown completion criteria are TBD. & TBD & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-004} & TBD\\
 \end{tabularx}
 
 \subsection{Quality Requirements}

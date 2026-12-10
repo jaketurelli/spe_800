@@ -6,21 +6,27 @@
   association/.style={draw=speGray, line width=0.7pt},
   system boundary/.style={draw=speBlue, rounded corners=4pt, inner sep=0.5cm}
 ]
-  \node[use case] (acquire) at (0,2.1)
-    {\UseCaseRef{UC-004}\\Acquire and qualify an ADC observation};
-  \node[use case] (record) at (0,0)
-    {\UseCaseRef{UC-005}\\Record, replay, and publish a product};
-  \node[use case] (recover) at (0,-2.1)
-    {\UseCaseRef{UC-006}\\Diagnose and recover acquisition};
-  \node[system boundary, fit=(acquire)(record)(recover),
-    label={[font=\small\bfseries, text=speBlue]above:\ProjectName\ Sensor-Sample System}]
+  \node[use case] (start) at (0,2.7)
+    {Start acquisition};
+  \node[use case] (record) at (0,0.9)
+    {\UseCaseRef{UC-004}\\Record samples};
+  \node[use case] (status) at (0,-0.9)
+    {Observe status};
+  \node[use case] (stop) at (0,-2.7)
+    {Stop acquisition};
+  \node[use case] (recover) at (5.2,0.9)
+    {\UseCaseRef{UC-006}\\Diagnose and recover\\acquisition};
+  \node[system boundary, fit=(start)(record)(status)(stop),
+    label={[font=\small\bfseries, text=speBlue]above:\ProjectName\ Acquisition Application}]
     (system) {};
 
-  \node[actor] (operator) at (-4.5,2.1) {Acquisition operator};
-  \node[actor] (consumer) at (4.5,0) {Downstream consumer};
-  \node[actor] (maintainer) at (-4.5,-2.1) {Maintainer};
-  \draw[association] (operator.east) -- (acquire.west);
-  \draw[association] (operator.east) -- ++(3mm,0) |- (record.west);
-  \draw[association] (consumer.west) -- (record.east);
-  \draw[association] (maintainer.east) -- (recover.west);
+  \node[actor] (operator) at (-4.8,0.9) {Acquisition operator};
+  \node[actor] (storage) at (4.8,-2.7) {External storage};
+  \node[actor] (maintainer) at (8.8,0.9) {Maintainer};
+  \draw[association] (operator.east) -- ++(5mm,0) |- (start.west);
+  \draw[association] (operator.east) -- ++(5mm,0) |- (record.west);
+  \draw[association] (operator.east) -- ++(5mm,0) |- (status.west);
+  \draw[association] (operator.east) -- ++(5mm,0) |- (stop.west);
+  \draw[association] (storage.west) -- ++(-5mm,0) |- (record.east);
+  \draw[association] (maintainer.west) -- (recover.east);
 \end{tikzpicture}

@@ -22,3 +22,42 @@ Candidate states are \textit{Not Configured}, \textit{Acquiring},
 not approved interface status values. Entry conditions, transitions, retry
 policy, sample-loss behavior, and recovery acceptance are TBD. State status
 must not be mapped to OMS/UCI until a program contract is selected.
+
+\section{Recording Interaction and Lifecycle (Candidate)}
+The sequence view answers how one representative sample moves from the
+operator's start request through acquisition, qualification, buffering, and
+storage, and how stop and SDK-error alternatives are reported. Figure~\ref{Figure:RecordingSequence}
+shows the interaction; repetition is represented by the recurring sample
+messages rather than by drawing every sample.
+
+\begin{figure}[htbp]
+\centering
+\resizebox{\linewidth}{!}{\input{TikZ/speProcessView/speRecordingSequence.tex}}
+\caption{Candidate UML sequence diagram for Record samples. The design question is how concurrent acquisition and recording exchange ownership of a sample.}
+\label{Figure:RecordingSequence}
+\end{figure}
+
+\section{Acquisition Session State Machine (Candidate)}
+The state view answers which acquisition-session states and transitions are
+legal. `Stop requested' is distinct from `Stopped' so that pending work and
+shutdown completion are not silently conflated. Figure~\ref{Figure:AcquisitionStateMachine}
+shows the candidate lifecycle; the fault and pending-work policies remain TBD.
+
+\begin{figure}[htbp]
+\centering
+\input{TikZ/speProcessView/speAcquisitionStateMachine.tex}
+\caption{Candidate UML state machine for the acquisition session. The design question is how start, stop, SDK read error, and shutdown completion affect lifecycle state.}
+\label{Figure:AcquisitionStateMachine}
+\end{figure}
+
+\section{Concurrent Acquisition and Recording (Candidate)}
+The optional activity view answers whether acquisition and recording proceed in
+parallel and where synchronization is required. Figure~\ref{Figure:ConcurrentRecordingActivity}
+shows the proposed fork and join; the exact shutdown join condition is TBD.
+
+\begin{figure}[htbp]
+\centering
+\input{TikZ/speProcessView/speConcurrentRecordingActivity.tex}
+\caption{Optional UML activity diagram for concurrent acquisition and recording.}
+\label{Figure:ConcurrentRecordingActivity}
+\end{figure}

@@ -1,0 +1,20 @@
+\begin{tikzpicture}[
+  action/.style={draw=speBlue, fill=speLightBlue, rounded corners=4pt,
+    minimum width=3.0cm, minimum height=0.65cm, align=center, font=\scriptsize},
+  decision/.style={draw=speGray, diamond, aspect=2, fill=speGray!8,
+    align=center, font=\scriptsize},
+  flow/.style={-Latex, draw=speGray, line width=0.7pt}
+]
+  \node[action] (start) at (0,2.8) {Start session};
+  \node[decision] (fork) at (0,1.4) {fork};
+  \node[action] (read) at (-3.4,0) {Read and qualify sample};
+  \node[action] (record) at (3.4,0) {Take and write sample};
+  \node[decision] (join) at (0,-1.4) {join};
+  \node[action] (stop) at (0,-2.8) {Stop requested;\\shutdown policy TBD};
+  \draw[flow] (start) -- (fork);
+  \draw[flow] (fork.west) -- ++(-1.0,0) |- (read.north);
+  \draw[flow] (fork.east) -- ++(1.0,0) |- (record.north);
+  \draw[flow] (read.south) -- ++(0,-0.5) -| (join.west);
+  \draw[flow] (record.south) -- ++(0,-0.5) -| (join.east);
+  \draw[flow] (join) -- (stop);
+\end{tikzpicture}

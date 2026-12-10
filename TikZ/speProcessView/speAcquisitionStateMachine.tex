@@ -1,0 +1,17 @@
+\begin{tikzpicture}[
+  state/.style={draw=speBlue, fill=speLightBlue, rounded corners=5pt,
+    minimum width=2.7cm, minimum height=0.8cm, align=center, font=\small},
+  transition/.style={-Latex, draw=speGray, line width=0.7pt}
+]
+  \node[state] (stopped) at (0,0) {Stopped};
+  \node[state] (acq) at (4,0) {Acquiring};
+  \node[state] (stop) at (4,-2.3) {Stop requested};
+  \node[state] (fault) at (0,-2.3) {Faulted};
+  \draw[transition] (stopped) -- node[above,font=\scriptsize]{start [preconditions met]} (acq);
+  \draw[transition] (acq) -- node[right,font=\scriptsize]{stop} (stop);
+  \draw[transition] (acq.west) -- ++(-1.0,0) |- node[near start,left,font=\scriptsize]{SDK read error} (fault.east);
+  \draw[transition] (stop.west) -- ++(-1.0,0) |- node[near start,below,font=\scriptsize]{shutdown complete [policy TBD]} (stopped.south);
+  \draw[transition,dashed] (fault.east) -- ++(1.0,0) |- node[near start,above,font=\scriptsize]{recovery response TBD} (acq.south);
+  \node[font=\scriptsize,align=left] at (2,-4.0)
+    {No new ADC reads start after stop.\\Fault continuation and pending-work handling are TBD.};
+\end{tikzpicture}
