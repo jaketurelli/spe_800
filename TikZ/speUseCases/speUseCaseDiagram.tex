@@ -6,27 +6,31 @@
   association/.style={draw=speGray, line width=0.7pt},
   system boundary/.style={draw=speBlue, rounded corners=4pt, inner sep=0.5cm}
 ]
-  \node[use case] (start) at (0,2.7)
+  \node[use case] (start) at (-1.8,4.5)
     {Start acquisition};
-  \node[use case] (record) at (0,0.9)
+  \node[use case] (record) at (-1.8,2.5)
     {\UseCaseRef{UC-004}\\Record samples};
-  \node[use case] (status) at (0,-0.9)
+  \node[use case] (status) at (-1.8,0.5)
     {Observe status};
-  \node[use case] (stop) at (0,-2.7)
+  \node[use case] (stop) at (-1.8,-1.5)
     {Stop acquisition};
-  \node[use case] (recover) at (5.2,0.9)
+  \node[use case] (recover) at (2.8,0.5)
     {\UseCaseRef{UC-006}\\Diagnose and recover\\acquisition};
-  \node[system boundary, fit=(start)(record)(status)(stop),
+  \node[use case] (publish) at (-1.8,-3.5)
+    {\UseCaseRef{UC-005}\\Record, replay, and\\publish sensor product};
+  \node[system boundary, fit=(start)(record)(status)(stop)(recover)(publish),
     label={[font=\small\bfseries, text=speBlue]above:\ProjectName\ Acquisition Application}]
     (system) {};
 
-  \node[actor] (operator) at (-4.8,0.9) {Acquisition operator};
-  \node[actor] (storage) at (4.8,-2.7) {External storage};
+  \node[actor] (operator) at (-6.2,1.5) {Acquisition operator};
+  \node[actor] (storage) at (6.7,-2.7) {External storage};
   \node[actor] (maintainer) at (8.8,0.9) {Maintainer};
+  \node[actor] (consumer) at (6.7,-4.5) {Downstream integration\\consumer};
   \draw[association] (operator.east) -- ++(5mm,0) |- (start.west);
   \draw[association] (operator.east) -- ++(5mm,0) |- (record.west);
   \draw[association] (operator.east) -- ++(5mm,0) |- (status.west);
   \draw[association] (operator.east) -- ++(5mm,0) |- (stop.west);
   \draw[association] (storage.west) -- ++(-5mm,0) |- (record.east);
   \draw[association] (maintainer.west) -- (recover.east);
+  \draw[association] (consumer.west) -- ++(-5mm,0) |- (publish.east);
 \end{tikzpicture}

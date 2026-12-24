@@ -344,12 +344,12 @@ left TBD unless a conditional manual-sourced behavior is stated.
 \RequirementRef{REQ-I-002} & FTDI TN\_167 \S 2.2.1, p. 7; conditional buffer-flow-control fact. & Interface controller, only if asynchronous FIFO selected. & Jacob Turelli; authority TBD. & No active-low WR\# pulse after TXE\# remains high over 400 ns until TXE\# returns low; mode applicability TBD.\\
 \RequirementRef{REQ-I-003} & Course manual Chapter 14, \S\S 14.1 and 14.4, pp. 195, 198--199; eight-bit ADC path. & ADC-to-acquisition input boundary. & Jacob Turelli; authority TBD. & Capture all eight ADC bits under approved profile; ordering and capture coherence must be defined.\\
 \RequirementRef{REQ-F-004} & Course manual Chapter 14, \S 14.4, p. 198 and Chapter 15, \S 15.1, p. 201; preserve raw-code profile. & Acquisition reader/decoder. & Jacob Turelli; authority TBD. & Compare unmodified observed byte with approved reference; stimulus, timing window, and oracle TBD.\\
-\RequirementRef{REQ-F-007} & MSE manual \S 4.25.1 requires operator start/stop control \cite{MSEStudentV147}; selected states follow the candidate acquisition lifecycle model. & Acquisition session controller and ADC reader. & Jacob Turelli; authority TBD. & Start preconditions and shutdown completion criteria require team review; a requirement-specific test case is not yet defined.\\
+\RequirementRef{REQ-F-007} & MSE manual \S 4.25.1 requires operator start/stop control \cite{MSEStudentV147}; selected states follow the candidate acquisition lifecycle model. & Acquisition session controller, ADC reader, buffer, recorder, and storage writer. & Jacob Turelli; authority TBD. & Start preconditions remain TBD. Stop completion is selected: finish the current read, inhibit new reads, drain accepted samples, finalize/close the recording, and enter Stopped only after all accepted samples resolve to successful writes or explicit loss records; storage failure routes to Faulted.\\
 \RequirementRef{REQ-D-002} & Course manual \S 1.1, pp. 1--2; code and clock/counter are distinct inputs. & Acquisition record/envelope. & Jacob Turelli; authority TBD. & Counter association, assignment point, width, rollover, and source semantics TBD.\\
 \RequirementRef{REQ-Q-002} & Course manual \S 2.4, pp. 19--20; timestamp event and uncertainty determine freshness claims. & Acquisition and publication timestamp boundary. & Jacob Turelli; authority TBD. & Event, clock, units, uncertainty and freshness threshold TBD.\\
 \RequirementRef{REQ-Q-003} & Course manual \S 2.4, p. 20 and assignment \S 2.9.2, p. 24; bounded buffers need explicit overload policy. & Reader/channel and observable status. & Jacob Turelli; authority TBD. & Workload, queue bounds, overload trigger, loss semantics, and response TBD.\\
 \RequirementRef{REQ-D-003} & Course manual Chapter 15, \S 15.1.1, p. 202; recording must preserve profile and provenance, and unknown times remain unknown. & Recorder/replay format. & Jacob Turelli; authority TBD. & Format version, source mapping, time metadata, config, and termination reason inspectable; format definition TBD.\\
-\RequirementRef{REQ-F-005} & Assignment \S 2.9.2, p. 24 asks for recovery; maintainer need from course scenario \S 1.1, p. 2. & Source adapter/recovery workflow. & Jacob Turelli; authority TBD. & Fault trigger, recovery state, retry policy, and safe outcome TBD.\\
+\RequirementRef{REQ-F-005} & Assignment \S 2.9.2, p. 24 asks for recovery; maintainer need from course scenario \S 1.1, p. 2. & Source adapter/recovery workflow. & Jacob Turelli; authority TBD. & Faulted entry, read suppression, pending-sample drain, no automatic retry, and explicit recovery/stop decision are selected; exact fault trigger and safe outcome remain TBD.\\
 \RequirementRef{REQ-C-002} & Assignment \S 2.9.2, p. 24 requires platform support to be addressed; no project matrix supplied. & Build/deployment configuration. & Jacob Turelli; authority TBD. & Named host/OS/driver/API matrix and compatibility oracle TBD.\\
 \RequirementRef{REQ-S-002} & Assignment \S 2.9.2, p. 24 requires security coverage; no project classification/control evidence supplied. & Recording store and mission-facing interface. & Jacob Turelli; authority TBD. & Data classification, access, retention, and applicable controls TBD.\\
 \RequirementRef{REQ-I-004} & Course manual \S 2.3, pp. 20--21 separates local acquisition from proposed gateway product; OMS is an optional direction. & Gateway/product boundary; raw capture remains local unless decided otherwise. & Jacob Turelli; integration authority TBD. & Adopt/defer OMS, service boundary, and approved interface contract TBD.\\
@@ -380,10 +380,11 @@ remains marked unknown.
 \item[Workload and overload.] Workload shall eventually define arrival rate,
 burst assumptions, service behavior, and available buffer. Capacity and
 overload response (drop, backpressure, stop, or another policy) are TBD.
-\item[Recovery acceptance.] Recovery shall eventually state the detectable
-fault, reported state, permitted retry/restart behavior, data-loss reporting,
-and return-to-service condition. Each criterion is TBD pending the named
-owner's decision.
+\item[Recovery acceptance.] The selected policy enters Faulted on an approved
+source-disconnection condition or SDK read error, reports the fault, prevents
+new reads, drains already accepted samples, forbids automatic retry, and
+requires an explicit recovery or stop decision. Exact detection thresholds,
+data-loss reporting fields, and stakeholder acceptance evidence remain TBD.
 \end{description}
 
 \section{Review Rules}
@@ -452,9 +453,9 @@ candidate decision register}.
 \RequirementID{REQ-F-002} & Template example (outside sensor scope): the system shall display a service-request status. & \gls{should} & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-002} & \TestCaseRef{TC-002}\\
 \RequirementID{REQ-F-003} & Template example (outside sensor scope): the system shall export request history. & \gls{would} & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-003} & \TestCaseRef{TC-004}\\
 \RequirementID{REQ-F-004} & Candidate: The acquisition component shall preserve each observed ADC0804 conversion code as an unmodified eight-bit raw value. & TBD & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-004} & \TestCaseRef{TC-012}\\
-\RequirementID{REQ-F-005} & Candidate: When the approved source-disconnection condition is detected, the acquisition system shall enter the approved recovery state. Detection condition, state, and recovery behavior are TBD. & TBD & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-006} & \TestCaseRef{TC-017}\\
-\RequirementID{REQ-F-006} & Candidate: When the acquisition system enters the approved recovery state, it shall report that state. Reporting mechanism and state definition are TBD. & TBD & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-006} & \TestCaseRef{TC-017}\\
-\RequirementID{REQ-F-007} & Candidate: The acquisition system shall accept an operator request to start a session while Stopped and enter Acquiring, and accept a stop request while Acquiring, enter Stop requested, and prevent new ADC reads from starting. Start preconditions and shutdown completion criteria are TBD. & TBD & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-004} & TBD\\
+\RequirementID{REQ-F-005} & Candidate: When an approved source-disconnection condition or SDK read error is detected, the acquisition system shall enter Faulted, record and report the fault, prevent new ADC reads, allow already accepted samples to drain, and require an explicit recovery or stop decision; it shall not retry automatically. & TBD & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-004}, \UseCaseRef{UC-006} & \TestCaseRef{TC-017}\\
+\RequirementID{REQ-F-006} & Candidate: During recovery from Faulted, the acquisition system shall reinitialize and validate the source before returning to Acquiring; if validation fails, it shall remain Faulted and report the failed recovery. & TBD & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-006} & \TestCaseRef{TC-017}\\
+\RequirementID{REQ-F-007} & Candidate: The acquisition system shall accept an operator request to start a session while Stopped and enter Acquiring, and accept a stop request while Acquiring, enter Stop requested, finish any read already in progress, prevent new ADC reads, drain accepted samples, finalize and close the recording, and enter Stopped only after all accepted samples resolve to successful writes or explicit loss records. A pending-write failure shall enter Faulted. Start preconditions remain TBD. & TBD & \ReqStatusOpen & \NoVersion & \UseCaseRef{UC-004} & \TestCaseRef{TC-022}\\
 \end{tabularx}
 
 \subsection{Quality Requirements}

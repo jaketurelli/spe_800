@@ -1,20 +1,28 @@
 \begin{tikzpicture}[
   class/.style={draw=speBlue, fill=speLightBlue, rounded corners=2pt,
-    minimum width=3.0cm, minimum height=0.8cm, align=center, font=\scriptsize},
+    minimum width=3.1cm, minimum height=1.45cm, text width=2.9cm,
+    align=center, font=\scriptsize},
   external/.style={draw=speGray, fill=speGray!8, rounded corners=2pt,
     minimum width=2.4cm, minimum height=0.7cm, align=center, font=\scriptsize},
   relation/.style={draw=speGray, line width=0.7pt},
-  ownership/.style={relation, -{Diamond[open,scale=0.8]}},
+  ownership/.style={relation, {Diamond[open,scale=0.8]}-},
   data/.style={relation, -{Latex[scale=0.7]}}
 ]
-  \node[class] (controller) at (0,2.6) {\hyperref[Class:AcquisitionController]{AcquisitionController}};
-  \node[class] (reader) at (-4.2,0.6) {\hyperref[Class:ADCReader]{ADCReader}};
-  \node[class] (qualifier) at (-1.4,0.6) {\hyperref[Class:SampleQualifier]{SampleQualifier}};
-  \node[class] (buffer) at (1.6,0.6) {\hyperref[Class:SampleBuffer]{SampleBuffer}};
-  \node[class] (recorder) at (4.6,0.6) {\hyperref[Class:Recorder]{Recorder}};
-  \node[class] (sample) at (-1.4,-1.4) {\hyperref[Class:Sample]{Sample}};
-  \node[class] (writer) at (4.6,-1.4) {\hyperref[Class:StorageWriter]{StorageWriter}};
-  \node[external] (storage) at (4.6,-3.0) {External Storage};
+  \node[class] (controller) at (0,4.1)
+    {\hyperref[Class:AcquisitionController]{AcquisitionController}\\\rule{2.6cm}{0.2pt}\\\texttt{start()}\\\texttt{stop()}\\\texttt{reportStatus()}};
+  \node[class] (reader) at (-4.2,1.7)
+    {\hyperref[Class:ADCReader]{ADCReader}\\\rule{2.6cm}{0.2pt}\\\texttt{begin()}\\\texttt{read()}};
+  \node[class] (qualifier) at (-1.4,1.7)
+    {\hyperref[Class:SampleQualifier]{SampleQualifier}\\\rule{2.6cm}{0.2pt}\\\texttt{qualify(sample)}};
+  \node[class] (buffer) at (1.6,1.7)
+    {\hyperref[Class:SampleBuffer]{SampleBuffer}\\\rule{2.6cm}{0.2pt}\\\texttt{enqueue(sample,result)}\\\texttt{take()}};
+  \node[class] (recorder) at (4.6,1.7)
+    {\hyperref[Class:Recorder]{Recorder}\\\rule{2.6cm}{0.2pt}\\\texttt{record()}\\\texttt{write(sample)}};
+  \node[class] (sample) at (-1.4,-1.1)
+    {\hyperref[Class:Sample]{Sample}\\\rule{2.6cm}{0.2pt}\\\texttt{raw code}\\\texttt{metadata/result}};
+  \node[class] (writer) at (4.6,-1.1)
+    {\hyperref[Class:StorageWriter]{StorageWriter}\\\rule{2.6cm}{0.2pt}\\\texttt{write(sample)}\\\texttt{store(record)}};
+  \node[external] (storage) at (4.6,-3.4) {External Storage};
   \draw[ownership] (controller.south west) -- ++(-1.0,-0.8) |- node[near start,above,font=\tiny]{1} (reader.north);
   \draw[ownership] (controller.south) -- ++(0,-0.8) |- node[near start,right,font=\tiny]{1} (qualifier.north);
   \draw[ownership] (controller.south east) -- ++(1.0,-0.8) |- node[near start,above,font=\tiny]{1} (buffer.north);

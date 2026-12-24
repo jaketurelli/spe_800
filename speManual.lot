@@ -7,48 +7,50 @@
 \addvspace {10\p@ }
 \contentsline {table}{\numberline {4.1}{User Story Register}}{12}{table.4.1}%
 \addvspace {10\p@ }
-\contentsline {table}{\numberline {5.1}{Requirement Identifier Segments and Family Codes}}{15}{table.5.1}%
-\contentsline {table}{\numberline {5.2}{Requirement Status Definitions}}{16}{table.5.2}%
-\contentsline {table}{\numberline {5.3}{Requirement Families, Subtypes, and Quality Attributes}}{18}{table.5.3}%
-\contentsline {table}{\numberline {5.4}{Candidate Sensor-Sample Requirement Decisions}}{23}{table.5.4}%
-\contentsline {table}{\numberline {5.5}{Business Requirements Register}}{26}{table.5.5}%
-\contentsline {table}{\numberline {5.6}{Functional Requirements Register}}{27}{table.5.6}%
-\contentsline {table}{\numberline {5.7}{Quality Requirements Register}}{28}{table.5.7}%
-\contentsline {table}{\numberline {5.8}{Interface Requirements Register}}{29}{table.5.8}%
-\contentsline {table}{\numberline {5.9}{Security Requirements Register}}{30}{table.5.9}%
-\contentsline {table}{\numberline {5.10}{Data Requirements Register}}{31}{table.5.10}%
-\contentsline {table}{\numberline {5.11}{Constraint Requirements Register}}{31}{table.5.11}%
+\contentsline {table}{\numberline {5.1}{Requirement Identifier Segments and Family Codes}}{16}{table.5.1}%
+\contentsline {table}{\numberline {5.2}{Requirement Status Definitions}}{17}{table.5.2}%
+\contentsline {table}{\numberline {5.3}{Requirement Families, Subtypes, and Quality Attributes}}{19}{table.5.3}%
+\contentsline {table}{\numberline {5.4}{Candidate Sensor-Sample Requirement Decisions}}{24}{table.5.4}%
+\contentsline {table}{\numberline {5.5}{Business Requirements Register}}{28}{table.5.5}%
+\contentsline {table}{\numberline {5.6}{Functional Requirements Register}}{29}{table.5.6}%
+\contentsline {table}{\numberline {5.7}{Quality Requirements Register}}{30}{table.5.7}%
+\contentsline {table}{\numberline {5.8}{Interface Requirements Register}}{32}{table.5.8}%
+\contentsline {table}{\numberline {5.9}{Security Requirements Register}}{33}{table.5.9}%
+\contentsline {table}{\numberline {5.10}{Data Requirements Register}}{34}{table.5.10}%
+\contentsline {table}{\numberline {5.11}{Constraint Requirements Register}}{34}{table.5.11}%
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \addvspace {10\p@ }
-\contentsline {table}{\numberline {9.1}{Sensor-Sample Component Responsibilities}}{43}{table.9.1}%
+\contentsline {table}{\numberline {9.1}{Sensor-Sample Component Responsibilities}}{46}{table.9.1}%
+\contentsline {table}{\numberline {9.2}{Initial class-responsibility register. Each row is the authoritative responsibility for the class named in Figure\nobreakspace {}\ref {Figure:InitialClassDiagram}.}}{49}{table.9.2}%
+\contentsline {table}{\numberline {9.3}{Initial class-responsibility register (continued).}}{49}{table.9.3}%
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \addvspace {10\p@ }
-\contentsline {table}{\numberline {14.1}{Test Case Examples}}{50}{table.14.1}%
+\contentsline {table}{\numberline {14.1}{Test Case Examples}}{57}{table.14.1}%
 \addvspace {10\p@ }
-\contentsline {table}{\numberline {15.1}{Traceability Register}}{57}{table.15.1}%
+\contentsline {table}{\numberline {15.1}{Traceability Register}}{65}{table.15.1}%
 \addvspace {10\p@ }
-\contentsline {table}{\numberline {16.1}{Verification Register}}{59}{table.16.1}%
+\contentsline {table}{\numberline {16.1}{Verification Register}}{67}{table.16.1}%
 \addvspace {10\p@ }
-\contentsline {table}{\numberline {17.1}{Validation Register}}{63}{table.17.1}%
-\addvspace {10\p@ }
-\addvspace {10\p@ }
-\contentsline {table}{\numberline {A.1}{Document-Authoring Requirements}}{68}{table.A.1}%
-\addvspace {10\p@ }
-\contentsline {table}{\numberline {B.1}{Embedded-Systems Core-Chapter Tailoring Map}}{78}{table.B.1}%
-\contentsline {table}{\numberline {B.2}{Embedded-System Requirement Categories}}{79}{table.B.2}%
-\contentsline {table}{\numberline {B.3}{Candidate Embedded-System Architecture Views}}{80}{table.B.3}%
-\contentsline {table}{\numberline {B.4}{Generic Embedded Resource Budget}}{82}{table.B.4}%
-\addvspace {10\p@ }
-\contentsline {table}{\numberline {C.1}{Repository AI Bootstrap Files}}{88}{table.C.1}%
-\contentsline {table}{\numberline {C.2}{AI Skills Register}}{91}{table.C.2}%
-\contentsline {table}{\numberline {C.3}{AI-Assisted Change Completion Checklist}}{104}{table.C.3}%
+\contentsline {table}{\numberline {17.1}{Validation Register}}{71}{table.17.1}%
 \addvspace {10\p@ }
 \addvspace {10\p@ }
+\contentsline {table}{\numberline {A.1}{Document-Authoring Requirements}}{76}{table.A.1}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {B.1}{Embedded-Systems Core-Chapter Tailoring Map}}{86}{table.B.1}%
+\contentsline {table}{\numberline {B.2}{Embedded-System Requirement Categories}}{87}{table.B.2}%
+\contentsline {table}{\numberline {B.3}{Candidate Embedded-System Architecture Views}}{88}{table.B.3}%
+\contentsline {table}{\numberline {B.4}{Generic Embedded Resource Budget}}{90}{table.B.4}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {C.1}{Repository AI Bootstrap Files}}{96}{table.C.1}%
+\contentsline {table}{\numberline {C.2}{AI Skills Register}}{99}{table.C.2}%
+\contentsline {table}{\numberline {C.3}{AI-Assisted Change Completion Checklist}}{112}{table.C.3}%
 \addvspace {10\p@ }
 \addvspace {10\p@ }
-\contentsline {table}{\numberline {G.1}{Document Update History}}{119}{table.G.1}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {G.1}{Document Update History}}{127}{table.G.1}%
