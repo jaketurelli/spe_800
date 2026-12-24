@@ -30,3 +30,53 @@ Qualification component & Apply stakeholder-approved validity/freshness/fault ru
 Recorder and replay source & Preserve profile and provenance and identify replayed/synthetic input; format TBD.\\
 Mission product adapter & Transform qualified records into a separately defined mission-facing product only if OMS or another contract is selected; mapping TBD.\\
 \end{tabularx}
+
+\section{Initial Acquisition Class Model (Candidate)}
+The initial class model answers which responsibilities collaborate during one
+active acquisition session. Composition marks lifecycle ownership; ordinary
+associations mark sample flow and external interaction. Figure~\ref{Figure:InitialClassDiagram}
+shows the candidate structure. The class names link to the responsibility
+register in Table~\ref{Table:InitialClassResponsibilities}.
+
+\begin{figure}[htbp]
+\centering
+\resizebox{\linewidth}{!}{\input{TikZ/speLogicalView/speInitialClassDiagram.tex}}
+\caption{Candidate UML class diagram for one acquisition session. The design question is which objects own session components and how samples move to storage.}
+\label{Figure:InitialClassDiagram}
+\end{figure}
+
+\begin{landscape}
+\begin{table}[p]
+\centering
+\scriptsize
+\begin{tabularx}{\linewidth}{L{2.8cm}YYYY}
+\caption{Initial class-responsibility register. Each row is the authoritative responsibility for the class named in Figure~\ref{Figure:InitialClassDiagram}.\label{Table:InitialClassResponsibilities}}\\
+\toprule
+\textbf{Class or interface} & \textbf{Purpose} & \textbf{Responsibilities} & \textbf{Principal collaborators} & \textbf{Ownership and lifetime}\\
+\midrule
+\endfirsthead
+\multicolumn{5}{l}{\small\itshape Initial class-responsibility register (continued)}\\
+\toprule\textbf{Class or interface} & \textbf{Purpose} & \textbf{Responsibilities} & \textbf{Principal collaborators} & \textbf{Ownership and lifetime}\\\midrule
+\endhead
+\bottomrule
+\endlastfoot
+\phantomsection\label{Class:AcquisitionController}\hyperref[Class:AcquisitionController]{\texttt{AcquisitionController}} & Coordinate one acquisition session. & Handle start and stop, own session state, coordinate components, and report status and read errors. & Operator, ADCReader, SampleQualifier, SampleBuffer, Recorder. & Controller owns one session's components and releases them at session end; exact construction mechanism TBD.\\
+\phantomsection\label{Class:ADCReader}\hyperref[Class:ADCReader]{\texttt{ADCReader}} & Obtain ADC observations. & Read the selected ADC/interface, create raw Samples, and report SDK read errors; start no new reads after stop. & AcquisitionController, SampleQualifier. & Created and released by AcquisitionController; in-progress read cancellation TBD.\\
+\phantomsection\label{Class:SampleQualifier}\hyperref[Class:SampleQualifier]{\texttt{SampleQualifier}} & Evaluate an acquired Sample. & Apply the approved qualification policy and set or produce qualificationResult without changing the raw ADC code. & ADCReader, Sample, SampleBuffer. & One qualifier per session, owned by AcquisitionController; policy and result values TBD.\\
+\phantomsection\label{Class:SampleBuffer}\hyperref[Class:SampleBuffer]{\texttt{SampleBuffer}} & Hold samples between acquisition and recording. & Accept qualified Samples and provide pending Samples to Recorder. & SampleQualifier, Recorder, Sample. & Controller owns the buffer; buffer owns queued Samples; capacity, synchronization, and overflow policy TBD.\\
+\end{tabularx}
+\end{table}
+\begin{table}[p]
+\centering
+\scriptsize
+\begin{tabularx}{\linewidth}{L{2.8cm}YYYY}
+\caption{Initial class-responsibility register (continued).\label{Table:InitialClassResponsibilitiesContinued}}\\
+\toprule
+\textbf{Class or interface} & \textbf{Purpose} & \textbf{Responsibilities} & \textbf{Principal collaborators} & \textbf{Ownership and lifetime}\\
+\midrule
+\phantomsection\label{Class:Sample}\hyperref[Class:Sample]{\texttt{Sample}} & Represent one ADC observation. & Preserve raw ADC code and distinct counter/timestamp fields, plus qualificationResult. & ADCReader, SampleQualifier, SampleBuffer, Recorder. & ADCReader creates it; SampleBuffer owns it while queued; Recorder owns it until write success.\\
+\phantomsection\label{Class:Recorder}\hyperref[Class:Recorder]{\texttt{Recorder}} & Persist acquired Samples. & Take Samples, request writes, retain responsibility until success, and report write outcomes. & SampleBuffer, StorageWriter. & Owned by AcquisitionController; owns StorageWriter and one destination per session; failed-write disposition TBD.\\
+\phantomsection\label{Class:StorageWriter}\hyperref[Class:StorageWriter]{\texttt{StorageWriter}} & Adapt application writes to external storage. & Provide the write interface and report success or failure. & Recorder, external Storage. & Owned by Recorder; owns no storage device and no Sample.\\
+\end{tabularx}
+\end{table}
+\end{landscape}

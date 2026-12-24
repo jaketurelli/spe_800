@@ -17,8 +17,55 @@ free-running ADC bus may be incoherent, so the state flow does not itself
 guarantee a coherent conversion. The acquisition profile is TBD.
 
 Candidate states are \textit{Not Configured}, \textit{Acquiring},
-\textit{Qualification Pending}, \textit{Overload}, \textit{Source Fault},
+\textit{Qualification Pending}, \textit{Overload}, \textit{Faulted},
 \textit{Recovering}, and \textit{Stopped}. These are descriptive placeholders,
-not approved interface status values. Entry conditions, transitions, retry
-policy, sample-loss behavior, and recovery acceptance are TBD. State status
-must not be mapped to OMS/UCI until a program contract is selected.
+not approved interface status values. An SDK read error enters Faulted, stops
+new ADC reads, records the fault, and permits already accepted samples to drain
+before an explicit recovery or stop decision. Automatic retry is not permitted;
+recovery must reinitialize and validate the source before returning to
+Acquiring. State status must not be mapped to OMS/UCI until a program contract
+is selected.
+
+\section{Recording Interaction and Lifecycle (Candidate)}
+The sequence view answers how one representative sample moves from the
+operator's start request through acquisition, qualification, buffering, and
+storage, and how stop and SDK-error alternatives are reported. Figure~\ref{Figure:RecordingSequence}
+shows the interaction; repetition is represented by the recurring sample
+messages rather than by drawing every sample.
+
+\begin{figure}[htbp]
+\centering
+\resizebox{\linewidth}{!}{\input{TikZ/speProcessView/speRecordingSequence.tex}}
+\caption{Candidate UML sequence diagram for Record samples. The design question is how concurrent acquisition and recording exchange ownership of a sample.}
+\label{Figure:RecordingSequence}
+\end{figure}
+
+\section{Acquisition Session State Machine (Candidate)}
+The state view answers which acquisition-session states and transitions are
+legal. `Stop requested' is distinct from `Stopped' so that pending work and
+shutdown completion are not silently conflated. Figure~\ref{Figure:AcquisitionStateMachine}
+shows the candidate lifecycle. Stop completion requires the current read to
+finish, new reads to be inhibited, accepted samples to drain, and the recording
+to be finalized and closed. A storage/write failure routes to Faulted rather
+than claiming a clean stop.
+
+\begin{figure}[htbp]
+\centering
+\input{TikZ/speProcessView/speAcquisitionStateMachine.tex}
+\caption{Candidate UML state machine for the acquisition session. The design question is how start, stop, SDK read error, and shutdown completion affect lifecycle state.}
+\label{Figure:AcquisitionStateMachine}
+\end{figure}
+
+\section{Concurrent Acquisition and Recording (Candidate)}
+The optional activity view answers whether acquisition and recording proceed in
+parallel and where synchronization is required. Figure~\ref{Figure:ConcurrentRecordingActivity}
+shows the proposed fork and join followed by the selected shutdown sequence:
+inhibit new reads, finish the current read, drain accepted samples, and finalize
+the recording.
+
+\begin{figure}[htbp]
+\centering
+\input{TikZ/speProcessView/speConcurrentRecordingActivity.tex}
+\caption{Optional UML activity diagram for concurrent acquisition and recording.}
+\label{Figure:ConcurrentRecordingActivity}
+\end{figure}
