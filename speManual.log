@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.14159265-2.6-1.40.20 (TeX Live 2019/Debian) (preloaded format=pdflatex 2026.11.5)  24 DEC 2026 09:33
+This is pdfTeX, Version 3.14159265-2.6-1.40.20 (TeX Live 2019/Debian) (preloaded format=pdflatex 2026.11.5)  24 DEC 2026 10:24
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -922,12 +922,12 @@ File: l3backend-pdfmode.def 2020-02-03 L3 backend support: PDF mode
 (./speDevelopmentPlan.aux) (./speSystemContext.aux) (./speUserStories.aux)
 (./speRequirements.aux) (./speUseCases.aux) (./speArchitectureOverview.aux)
 (./speUserInterfaceDesign.aux) (./speLogicalView.aux) (./speProcessView.aux)
-(./speDevelopmentView.aux) (./spePhysicalView.aux) (./speImplementation.aux)
-(./speTests.aux) (./speTraceability.aux) (./speVerification.aux)
-(./speValidation.aux) (./speRelease.aux) (./speDocumentGuide.aux)
-(./speEmbeddedSystemsProfile.aux) (./speAIAgentGuide.aux)
-(./speAIImplementationWorkflow.aux) (./speAIPromptLog.aux)
-(./speTestEvidence.aux) (./speDocumentHistory.aux))
+(./speDevelopmentView.aux) (./spePhysicalView.aux)
+(./speHardwarePowerBudgets.aux) (./speImplementation.aux) (./speTests.aux)
+(./speTraceability.aux) (./speVerification.aux) (./speValidation.aux)
+(./speRelease.aux) (./speDocumentGuide.aux) (./speEmbeddedSystemsProfile.aux)
+(./speAIAgentGuide.aux) (./speAIImplementationWorkflow.aux)
+(./speAIPromptLog.aux) (./speTestEvidence.aux) (./speDocumentHistory.aux))
 \openout1 = `speManual.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 136.
@@ -1032,28 +1032,28 @@ Abstract
 ] (./speManual.toc [5
 
 
-] [6] [7] [8]
-Overfull \hbox (0.91447pt too wide) detected at line 188
+] [6] [7] [8] [9]
+Overfull \hbox (0.91447pt too wide) detected at line 201
 \T1/lmr/m/n/12 C.10.10 
  []
 
 
-Overfull \hbox (0.91447pt too wide) detected at line 189
+Overfull \hbox (0.91447pt too wide) detected at line 202
 \T1/lmr/m/n/12 C.10.11 
  []
 
 
-Overfull \hbox (0.91447pt too wide) detected at line 190
+Overfull \hbox (0.91447pt too wide) detected at line 203
 \T1/lmr/m/n/12 C.10.12 
  []
 
 
-Overfull \hbox (0.91447pt too wide) detected at line 191
+Overfull \hbox (0.91447pt too wide) detected at line 204
 \T1/lmr/m/n/12 C.10.13 
  []
 
-[9]
-Overfull \hbox (0.91447pt too wide) detected at line 192
+
+Overfull \hbox (0.91447pt too wide) detected at line 205
 \T1/lmr/m/n/12 C.10.14 
  []
 
@@ -1279,11 +1279,45 @@ Chapter 12.
 
 
 ] [55]
+\openout2 = `speHardwarePowerBudgets.aux'.
+
+ (./speHardwarePowerBudgets.tex
+Chapter 13.
+[56
+
+
+
+]
+Overfull \hbox (33.58661pt too wide) in paragraph at lines 88--88
+[]|\T1/lmr/m/n/12 ADC0804LCN/LCWM|  
+ []
+
+[57]
+Overfull \hbox (16.21349pt too wide) detected at line 109
+\OML/lmm/m/it/12 NM[] \OT1/lmr/m/n/12 = \OML/lmm/m/it/12 V[] \OMS/lmsy/m/n/12 ^
+^@ \OML/lmm/m/it/12 V[] \OT1/lmr/m/n/12 = 3\OML/lmm/m/it/12 :\OT1/lmr/m/n/12 2 
+\OMS/lmsy/m/n/12 ^^@ \OT1/lmr/m/n/12 2\OML/lmm/m/it/12 :\OT1/lmr/m/n/12 0 = 1\O
+ML/lmm/m/it/12 :\OT1/lmr/m/n/12 2 V\OML/lmm/m/it/12 ;  NM[] \OT1/lmr/m/n/12 = \
+OML/lmm/m/it/12 V[] \OMS/lmsy/m/n/12 ^^@ \OML/lmm/m/it/12 V[] \OT1/lmr/m/n/12 =
+ 0\OML/lmm/m/it/12 :\OT1/lmr/m/n/12 8 \OMS/lmsy/m/n/12 ^^@ \OT1/lmr/m/n/12 0\OM
+L/lmm/m/it/12 :\OT1/lmr/m/n/12 6 = 0\OML/lmm/m/it/12 :\OT1/lmr/m/n/12 2 V\OML/l
+mm/m/it/12 :
+ []
+
+[58]
+Overfull \hbox (3.33156pt too wide) in paragraph at lines 112--116
+[]\T1/lmr/m/n/12 For $\OML/lmm/m/it/12 n$ \T1/lmr/m/n/12 iden-ti-cal SN74LS193N
+ in-puts, the high-state cur-rent bound gives $\OML/lmm/m/it/12 n \OMS/lmsy/m/n
+/12 ^^T \OT1/lmr/m/n/12 2 []\OML/lmm/m/it/12 =\OT1/lmr/m/n/12 20 \OML/lmm/m/it/
+12 ^^V\OT1/lmr/m/n/12 A =
+ []
+
+[59] [60]) [61] [62]
 \openout2 = `speImplementation.aux'.
 
  (./speImplementation.tex
-Chapter 13.
-) [56
+Chapter 14.
+) [63
 
 
 
@@ -1291,47 +1325,47 @@ Chapter 13.
 \openout2 = `speTests.aux'.
 
  (./speTests.tex
-Chapter 14.
-[57
-
-
-
-] [58] [59] [60] [61] [62]) [63]
-\openout2 = `speTraceability.aux'.
-
- (./speTraceability.tex
 Chapter 15.
 [64
 
 
 
-] [65
+] [65] [66] [67] [68] [69]) [70]
+\openout2 = `speTraceability.aux'.
 
-] [66])
-\openout2 = `speVerification.aux'.
-
- (./speVerification.tex
+ (./speTraceability.tex
 Chapter 16.
-[67
-
-
-
-
-] [68] [69]) [70]
-\openout2 = `speValidation.aux'.
-
- (./speValidation.tex
-Chapter 17.
 [71
 
 
 
-] [72]) [73]
+] [72
+
+] [73])
+\openout2 = `speVerification.aux'.
+
+ (./speVerification.tex
+Chapter 17.
+[74
+
+
+
+
+] [75] [76]) [77]
+\openout2 = `speValidation.aux'.
+
+ (./speValidation.tex
+Chapter 18.
+[78
+
+
+
+] [79]) [80]
 \openout2 = `speRelease.aux'.
 
  (./speRelease.tex
-Chapter 18.
-) [74
+Chapter 19.
+) [81
 
 
 
@@ -1340,17 +1374,17 @@ Chapter 18.
 
  (./speDocumentGuide.tex
 Appendix A.
-[75
+[82
 
 
 
-] [76] [77] [78] [79] [80] [81] [82] [83]) [84]
+] [83] [84] [85] [86] [87] [88] [89] [90]) [91]
 \openout2 = `speEmbeddedSystemsProfile.aux'.
 
 
 (./speEmbeddedSystemsProfile.tex
 Appendix B.
-[85
+[92
 
 
 
@@ -1358,12 +1392,12 @@ Appendix B.
 Overfull \vbox (19.60286pt too high) has occurred while \output is active []
 
 
-[86] [87] [88] [89] [90] [91]) [92]
+[93] [94] [95] [96] [97] [98]) [99]
 \openout2 = `speAIAgentGuide.aux'.
 
  (./speAIAgentGuide.tex
 Appendix C.
-[93
+[100
 
 
 
@@ -1374,38 +1408,38 @@ for AI agent role iden-ti-fiers: \T1/lmtt/m/n/12 aiaCoordinator\T1/lmr/m/n/12 ,
 
  []
 
-[94] [95] [96] (./TikZ/speAIAgentGuide/speAIGuideActivity.tex) [97] [98]
-[99] [100] [101] [102] [103] [104] [105] [106] [107] [108] [109] [110] [111]
-[112]) [113]
+[101] [102] [103] (./TikZ/speAIAgentGuide/speAIGuideActivity.tex) [104]
+[105] [106] [107] [108] [109] [110] [111] [112] [113] [114] [115] [116]
+[117] [118] [119]) [120]
 \openout2 = `speAIImplementationWorkflow.aux'.
 
  (./speAIImplementationWorkflow.tex
 Appendix D.
-[114
+[121
 
 
 
-] [115] [116] [117] [118] [119] [120]
+] [122] [123] [124] [125] [126] [127]
 (./TikZ/speAIImplementationWorkflow/speAIImplementationSequence.tex)
 
 LaTeX Warning: Float too large for page by 0.23164pt on input line 315.
 
-(./TikZ/speAIImplementationWorkflow/speAITaskExecutionActivity.tex)) [121]
-[122] [123]
+(./TikZ/speAIImplementationWorkflow/speAITaskExecutionActivity.tex)) [128]
+[129] [130]
 \openout2 = `speAIPromptLog.aux'.
 
  (./speAIPromptLog.tex
 Appendix E.
-[124
+[131
 
 
 
-]) [125]
+]) [132]
 \openout2 = `speTestEvidence.aux'.
 
  (./speTestEvidence.tex
 Appendix F.
-) [126
+) [133
 
 
 
@@ -1415,84 +1449,92 @@ Appendix F.
  (./speDocumentHistory.tex
 Appendix G.
 
-Overfull \hbox (8.69502pt too wide) in paragraph at lines 95--95
+Overfull \hbox (2.49712pt too wide) in paragraph at lines 96--96
+[]|[][]\T1/lmr/m/n/12 Chapter 13[][][], 
+ []
+
+
+Overfull \hbox (8.69502pt too wide) in paragraph at lines 96--96
 []|[][]\T1/lmr/m/n/12 Initialization 
  []
 
 
-Overfull \hbox (11.95901pt too wide) in paragraph at lines 95--95
+Overfull \hbox (11.95901pt too wide) in paragraph at lines 96--96
 []|[][]\T1/lmr/m/n/12 Initialization[][], 
  []
 
 
-Overfull \hbox (5.1039pt too wide) in paragraph at lines 95--95
+Overfull \hbox (5.1039pt too wide) in paragraph at lines 96--96
 []|[][]\T1/lmr/m/n/12 Verification[][], 
  []
 
-[127
+[134
 
 
 
-] [128] [129] [130] [131] [132] [133] [134] [135] [136]) [137]
-(./speManual.gls [138
+] [135] [136] [137] [138] [139] [140] [141] [142] [143]) [144]
+(./speManual.gls [145
 
-] [139
+] [146
 
 
-]) (./speManual.acr [140]) (./speManual.bbl [141
+]) (./speManual.acr [147]) (./speManual.bbl [148
 
 
 ]
-[142
+[149
 
-]) [143] (./speManual.ind [144
+]) [150] (./speManual.ind [151
 
 
-] [145] [146
-
-])
-Package atveryend Info: Empty hook `BeforeClearDocument' on input line 196.
-Package atveryend Info: Empty hook `AfterLastShipout' on input line 196.
+] [152] [153])
+Package atveryend Info: Empty hook `BeforeClearDocument' on input line 198.
+Package atveryend Info: Empty hook `AfterLastShipout' on input line 198.
  (./speManual.aux
 (./spePrologue.aux) (./speIntroduction.aux) (./speDevelopmentPlan.aux)
 (./speSystemContext.aux) (./speUserStories.aux) (./speRequirements.aux)
 (./speUseCases.aux) (./speArchitectureOverview.aux)
 (./speUserInterfaceDesign.aux) (./speLogicalView.aux) (./speProcessView.aux)
-(./speDevelopmentView.aux) (./spePhysicalView.aux) (./speImplementation.aux)
-(./speTests.aux) (./speTraceability.aux) (./speVerification.aux)
-(./speValidation.aux) (./speRelease.aux) (./speDocumentGuide.aux)
-(./speEmbeddedSystemsProfile.aux) (./speAIAgentGuide.aux)
-(./speAIImplementationWorkflow.aux) (./speAIPromptLog.aux)
-(./speTestEvidence.aux) (./speDocumentHistory.aux))
-Package atveryend Info: Executing hook `AtVeryEndDocument' on input line 196.
-Package atveryend Info: Executing hook `AtEndAfterFileList' on input line 196.
+(./speDevelopmentView.aux) (./spePhysicalView.aux)
+(./speHardwarePowerBudgets.aux) (./speImplementation.aux) (./speTests.aux)
+(./speTraceability.aux) (./speVerification.aux) (./speValidation.aux)
+(./speRelease.aux) (./speDocumentGuide.aux) (./speEmbeddedSystemsProfile.aux)
+(./speAIAgentGuide.aux) (./speAIImplementationWorkflow.aux)
+(./speAIPromptLog.aux) (./speTestEvidence.aux) (./speDocumentHistory.aux))
+Package atveryend Info: Executing hook `AtVeryEndDocument' on input line 198.
+Package atveryend Info: Executing hook `AtEndAfterFileList' on input line 198.
 Package rerunfilecheck Info: File `speManual.out' has not changed.
-(rerunfilecheck)             Checksum: 471ADF1DEDE209462380EFCDD5CF3EE9;17002.
+(rerunfilecheck)             Checksum: 7EE1681CCAC86F39493EB54CC190B3D2;17968.
  ) 
 Here is how much of TeX's memory you used:
- 29119 strings out of 483183
- 536728 string characters out of 5966292
- 1054930 words of memory out of 5000000
- 42618 multiletter control sequences out of 15000+600000
- 630782 words of font info for 90 fonts, out of 8000000 for 9000
+ 29186 strings out of 483183
+ 537848 string characters out of 5966292
+ 1061386 words of memory out of 5000000
+ 42649 multiletter control sequences out of 15000+600000
+ 633773 words of font info for 91 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
- 60i,12n,79p,1410b,894s stack positions out of 5000i,500n,10000p,200000b,80000s
+ 60i,13n,79p,1410b,894s stack positions out of 5000i,500n,10000p,200000b,80000s
 {/usr/share/texmf/fonts/enc/dvips/lm/lm-ec.enc}{/usr/share/texmf/fonts/enc/dv
-ips/lm/lm-ts1.enc}</usr/share/texmf/fonts/type1/public/lm/lmbx10.pfb></usr/shar
-e/texmf/fonts/type1/public/lm/lmbx12.pfb></usr/share/texmf/fonts/type1/public/l
-m/lmbx8.pfb></usr/share/texmf/fonts/type1/public/lm/lmr10.pfb></usr/share/texmf
-/fonts/type1/public/lm/lmr12.pfb></usr/share/texmf/fonts/type1/public/lm/lmr17.
-pfb></usr/share/texmf/fonts/type1/public/lm/lmr6.pfb></usr/share/texmf/fonts/ty
-pe1/public/lm/lmr7.pfb></usr/share/texmf/fonts/type1/public/lm/lmr8.pfb></usr/s
-hare/texmf/fonts/type1/public/lm/lmri10.pfb></usr/share/texmf/fonts/type1/publi
-c/lm/lmri12.pfb></usr/share/texmf/fonts/type1/public/lm/lmri8.pfb></usr/share/t
-exmf/fonts/type1/public/lm/lmtt10.pfb></usr/share/texmf/fonts/type1/public/lm/l
-mtt12.pfb></usr/share/texmf/fonts/type1/public/lm/lmtt8.pfb></usr/share/texlive
-/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
-Output written on speManual.pdf (160 pages, 800144 bytes).
+ips/lm/lm-mathex.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-mathsy.enc}{/usr/s
+hare/texmf/fonts/enc/dvips/lm/lm-rm.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm
+-mathit.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-ts1.enc}</usr/share/texmf/f
+onts/type1/public/lm/lmbx10.pfb></usr/share/texmf/fonts/type1/public/lm/lmbx12.
+pfb></usr/share/texmf/fonts/type1/public/lm/lmbx8.pfb></usr/share/texmf/fonts/t
+ype1/public/lm/lmex10.pfb></usr/share/texmf/fonts/type1/public/lm/lmmi12.pfb></
+usr/share/texmf/fonts/type1/public/lm/lmmi8.pfb></usr/share/texmf/fonts/type1/p
+ublic/lm/lmr10.pfb></usr/share/texmf/fonts/type1/public/lm/lmr12.pfb></usr/shar
+e/texmf/fonts/type1/public/lm/lmr17.pfb></usr/share/texmf/fonts/type1/public/lm
+/lmr6.pfb></usr/share/texmf/fonts/type1/public/lm/lmr7.pfb></usr/share/texmf/fo
+nts/type1/public/lm/lmr8.pfb></usr/share/texmf/fonts/type1/public/lm/lmri10.pfb
+></usr/share/texmf/fonts/type1/public/lm/lmri12.pfb></usr/share/texmf/fonts/typ
+e1/public/lm/lmri8.pfb></usr/share/texmf/fonts/type1/public/lm/lmsy10.pfb></usr
+/share/texmf/fonts/type1/public/lm/lmtt10.pfb></usr/share/texmf/fonts/type1/pub
+lic/lm/lmtt12.pfb></usr/share/texmf/fonts/type1/public/lm/lmtt8.pfb></usr/share
+/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
+Output written on speManual.pdf (167 pages, 841455 bytes).
 PDF statistics:
- 5249 PDF objects out of 6186 (max. 8388607)
- 3580 compressed objects within 36 object streams
- 699 named destinations out of 1000 (max. 500000)
- 1869 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 5405 PDF objects out of 6186 (max. 8388607)
+ 3719 compressed objects within 38 object streams
+ 727 named destinations out of 1000 (max. 500000)
+ 1973 words of extra memory for PDF output out of 10000 (max. 10000000)
 

@@ -80,104 +80,109 @@
 \indexentry{UseCase!UC-004|hyperpage}{38}
 \indexentry{UseCase!UC-005|hyperpage}{39}
 \indexentry{UseCase!UC-006|hyperpage}{40}
-\indexentry{TestCase!TC-001|hyperpage}{57}
-\indexentry{TestCase!TC-002|hyperpage}{57}
-\indexentry{TestCase!TC-003|hyperpage}{58}
-\indexentry{TestCase!TC-004|hyperpage}{58}
-\indexentry{TestCase!TC-005|hyperpage}{58}
-\indexentry{TestCase!TC-006|hyperpage}{58}
-\indexentry{TestCase!TC-007|hyperpage}{58}
-\indexentry{TestCase!TC-008|hyperpage}{58}
-\indexentry{TestCase!TC-009|hyperpage}{58}
-\indexentry{TestCase!TC-010|hyperpage}{59}
-\indexentry{TestCase!TC-011|hyperpage}{59}
-\indexentry{TestCase!TC-012|hyperpage}{60}
-\indexentry{TestCase!TC-013|hyperpage}{60}
-\indexentry{TestCase!TC-014|hyperpage}{60}
-\indexentry{TestCase!TC-015|hyperpage}{60}
-\indexentry{TestCase!TC-016|hyperpage}{61}
-\indexentry{TestCase!TC-017|hyperpage}{61}
-\indexentry{TestCase!TC-018|hyperpage}{61}
-\indexentry{TestCase!TC-019|hyperpage}{62}
-\indexentry{TestCase!TC-020|hyperpage}{62}
-\indexentry{TestCase!TC-021|hyperpage}{62}
-\indexentry{TestCase!TC-022|hyperpage}{63}
-\indexentry{traceability|hyperpage}{64}
-\indexentry{requirements traceability matrix|hyperpage}{64}
-\indexentry{verification|hyperpage}{67}
-\indexentry{verification method|hyperpage}{67}
-\indexentry{Verification!VER-001|hyperpage}{67}
-\indexentry{Verification!VER-002|hyperpage}{67}
-\indexentry{Verification!VER-003|hyperpage}{68}
-\indexentry{Verification!VER-004|hyperpage}{68}
-\indexentry{Verification!VER-005|hyperpage}{68}
-\indexentry{Verification!VER-006|hyperpage}{68}
-\indexentry{Verification!VER-007|hyperpage}{68}
-\indexentry{Verification!VER-008|hyperpage}{68}
-\indexentry{Verification!VER-009|hyperpage}{68}
-\indexentry{Verification!VER-010|hyperpage}{68}
-\indexentry{Verification!VER-011|hyperpage}{68}
-\indexentry{Verification!VER-012|hyperpage}{68}
-\indexentry{Verification!VER-013|hyperpage}{68}
-\indexentry{Verification!VER-014|hyperpage}{69}
-\indexentry{Verification!VER-015|hyperpage}{69}
-\indexentry{Verification!VER-016|hyperpage}{69}
-\indexentry{Verification!VER-017|hyperpage}{69}
-\indexentry{Verification!VER-022|hyperpage}{69}
-\indexentry{Verification!VER-018|hyperpage}{69}
-\indexentry{Verification!VER-019|hyperpage}{69}
-\indexentry{Verification!VER-020|hyperpage}{70}
-\indexentry{Verification!VER-021|hyperpage}{70}
-\indexentry{Verification!VER-023|hyperpage}{70}
-\indexentry{validation|hyperpage}{71}
-\indexentry{validation scenario|hyperpage}{71}
-\indexentry{Validation!VAL-001|hyperpage}{71}
-\indexentry{Validation!VAL-002|hyperpage}{71}
-\indexentry{Validation!VAL-003|hyperpage}{72}
-\indexentry{Validation!VAL-004|hyperpage}{72}
-\indexentry{Validation!VAL-005|hyperpage}{72}
-\indexentry{Validation!VAL-006|hyperpage}{73}
-\indexentry{Validation!VAL-007|hyperpage}{73}
-\indexentry{LaTeX|hyperpage}{75}
-\indexentry{TikZ|hyperpage}{75}
-\indexentry{document conventions|hyperpage}{75}
-\indexentry{build tools|hyperpage}{75}
-\indexentry{AI agent!LaTeX installation prompt|hyperpage}{75}
-\indexentry{Appendix!Document Authoring Guide|hyperpage}{75}
-\indexentry{template provenance|hyperpage}{75}
-\indexentry{AI agent!architecture workflow|hyperpage}{75}
-\indexentry{diagram!TikZ source|hyperpage}{79}
-\indexentry{domain tailoring profile!embedded systems|hyperpage}{85}
-\indexentry{embedded systems|hyperpage}{85}
-\indexentry{hardware--software co-design|hyperpage}{85}
-\indexentry{AI agent!embedded systems tailoring|hyperpage}{91}
-\indexentry{AI agent|hyperpage}{93}
-\indexentry{AI agent!context routing|hyperpage}{93}
-\indexentry{AI agent!example prompts|hyperpage}{93}
-\indexentry{AI agent!human review|hyperpage}{93}
-\indexentry{AI agent!TikZ requirement|hyperpage}{93}
-\indexentry{Appendix!AI Agent Usage Guide|hyperpage}{93}
-\indexentry{source of truth|hyperpage}{93}
-\indexentry{AI agent!terminology consistency|hyperpage}{94}
-\indexentry{AI agent!linked references|hyperpage}{94}
-\indexentry{AI agent!quick start|hyperpage}{94}
-\indexentry{AI agent!repository bootstrap|hyperpage}{95}
-\indexentry{AGENTS.md|hyperpage}{95}
-\indexentry{CLAUDE.md|hyperpage}{95}
-\indexentry{SKILL.md|hyperpage}{95}
-\indexentry{AI agent!guide activity|hyperpage}{97}
-\indexentry{AI agent!skill selection|hyperpage}{97}
-\indexentry{AI agent!context pack|hyperpage}{101}
-\indexentry{AI agent!consistency rules|hyperpage}{103}
-\indexentry{AI agent!task steps|hyperpage}{104}
-\indexentry{AI agent!example prompts|hyperpage}{109}
-\indexentry{AI agent!human review|hyperpage}{111}
-\indexentry{AI agent!completion checklist|hyperpage}{112}
-\indexentry{AI agent!execution workflow|hyperpage}{114}
-\indexentry{AI agent!parallel delegation|hyperpage}{114}
-\indexentry{AI agent!independent review|hyperpage}{114}
-\indexentry{AI agent!agent-count decision|hyperpage}{118}
-\indexentry{AI agent!aiaCoordinator|hyperpage}{119}
-\indexentry{AI agent!aiaDeveloper|hyperpage}{119}
-\indexentry{AI agent!aiaReviewer|hyperpage}{119}
-\indexentry{document history|hyperpage}{127}
+\indexentry{hardware power budget|hyperpage}{56}
+\indexentry{FT245R|hyperpage}{56}
+\indexentry{UM245R|hyperpage}{56}
+\indexentry{ADC0804|hyperpage}{56}
+\indexentry{SN74LS193N|hyperpage}{56}
+\indexentry{TestCase!TC-001|hyperpage}{64}
+\indexentry{TestCase!TC-002|hyperpage}{64}
+\indexentry{TestCase!TC-003|hyperpage}{65}
+\indexentry{TestCase!TC-004|hyperpage}{65}
+\indexentry{TestCase!TC-005|hyperpage}{65}
+\indexentry{TestCase!TC-006|hyperpage}{65}
+\indexentry{TestCase!TC-007|hyperpage}{65}
+\indexentry{TestCase!TC-008|hyperpage}{65}
+\indexentry{TestCase!TC-009|hyperpage}{65}
+\indexentry{TestCase!TC-010|hyperpage}{66}
+\indexentry{TestCase!TC-011|hyperpage}{66}
+\indexentry{TestCase!TC-012|hyperpage}{67}
+\indexentry{TestCase!TC-013|hyperpage}{67}
+\indexentry{TestCase!TC-014|hyperpage}{67}
+\indexentry{TestCase!TC-015|hyperpage}{67}
+\indexentry{TestCase!TC-016|hyperpage}{68}
+\indexentry{TestCase!TC-017|hyperpage}{68}
+\indexentry{TestCase!TC-018|hyperpage}{68}
+\indexentry{TestCase!TC-019|hyperpage}{69}
+\indexentry{TestCase!TC-020|hyperpage}{69}
+\indexentry{TestCase!TC-021|hyperpage}{69}
+\indexentry{TestCase!TC-022|hyperpage}{70}
+\indexentry{traceability|hyperpage}{71}
+\indexentry{requirements traceability matrix|hyperpage}{71}
+\indexentry{verification|hyperpage}{74}
+\indexentry{verification method|hyperpage}{74}
+\indexentry{Verification!VER-001|hyperpage}{74}
+\indexentry{Verification!VER-002|hyperpage}{74}
+\indexentry{Verification!VER-003|hyperpage}{75}
+\indexentry{Verification!VER-004|hyperpage}{75}
+\indexentry{Verification!VER-005|hyperpage}{75}
+\indexentry{Verification!VER-006|hyperpage}{75}
+\indexentry{Verification!VER-007|hyperpage}{75}
+\indexentry{Verification!VER-008|hyperpage}{75}
+\indexentry{Verification!VER-009|hyperpage}{75}
+\indexentry{Verification!VER-010|hyperpage}{75}
+\indexentry{Verification!VER-011|hyperpage}{75}
+\indexentry{Verification!VER-012|hyperpage}{75}
+\indexentry{Verification!VER-013|hyperpage}{75}
+\indexentry{Verification!VER-014|hyperpage}{76}
+\indexentry{Verification!VER-015|hyperpage}{76}
+\indexentry{Verification!VER-016|hyperpage}{76}
+\indexentry{Verification!VER-017|hyperpage}{76}
+\indexentry{Verification!VER-022|hyperpage}{76}
+\indexentry{Verification!VER-018|hyperpage}{76}
+\indexentry{Verification!VER-019|hyperpage}{76}
+\indexentry{Verification!VER-020|hyperpage}{77}
+\indexentry{Verification!VER-021|hyperpage}{77}
+\indexentry{Verification!VER-023|hyperpage}{77}
+\indexentry{validation|hyperpage}{78}
+\indexentry{validation scenario|hyperpage}{78}
+\indexentry{Validation!VAL-001|hyperpage}{78}
+\indexentry{Validation!VAL-002|hyperpage}{78}
+\indexentry{Validation!VAL-003|hyperpage}{79}
+\indexentry{Validation!VAL-004|hyperpage}{79}
+\indexentry{Validation!VAL-005|hyperpage}{79}
+\indexentry{Validation!VAL-006|hyperpage}{80}
+\indexentry{Validation!VAL-007|hyperpage}{80}
+\indexentry{LaTeX|hyperpage}{82}
+\indexentry{TikZ|hyperpage}{82}
+\indexentry{document conventions|hyperpage}{82}
+\indexentry{build tools|hyperpage}{82}
+\indexentry{AI agent!LaTeX installation prompt|hyperpage}{82}
+\indexentry{Appendix!Document Authoring Guide|hyperpage}{82}
+\indexentry{template provenance|hyperpage}{82}
+\indexentry{AI agent!architecture workflow|hyperpage}{82}
+\indexentry{diagram!TikZ source|hyperpage}{86}
+\indexentry{domain tailoring profile!embedded systems|hyperpage}{92}
+\indexentry{embedded systems|hyperpage}{92}
+\indexentry{hardware--software co-design|hyperpage}{92}
+\indexentry{AI agent!embedded systems tailoring|hyperpage}{98}
+\indexentry{AI agent|hyperpage}{100}
+\indexentry{AI agent!context routing|hyperpage}{100}
+\indexentry{AI agent!example prompts|hyperpage}{100}
+\indexentry{AI agent!human review|hyperpage}{100}
+\indexentry{AI agent!TikZ requirement|hyperpage}{100}
+\indexentry{Appendix!AI Agent Usage Guide|hyperpage}{100}
+\indexentry{source of truth|hyperpage}{100}
+\indexentry{AI agent!terminology consistency|hyperpage}{101}
+\indexentry{AI agent!linked references|hyperpage}{101}
+\indexentry{AI agent!quick start|hyperpage}{101}
+\indexentry{AI agent!repository bootstrap|hyperpage}{102}
+\indexentry{AGENTS.md|hyperpage}{102}
+\indexentry{CLAUDE.md|hyperpage}{102}
+\indexentry{SKILL.md|hyperpage}{102}
+\indexentry{AI agent!guide activity|hyperpage}{104}
+\indexentry{AI agent!skill selection|hyperpage}{104}
+\indexentry{AI agent!context pack|hyperpage}{108}
+\indexentry{AI agent!consistency rules|hyperpage}{110}
+\indexentry{AI agent!task steps|hyperpage}{111}
+\indexentry{AI agent!example prompts|hyperpage}{116}
+\indexentry{AI agent!human review|hyperpage}{118}
+\indexentry{AI agent!completion checklist|hyperpage}{119}
+\indexentry{AI agent!execution workflow|hyperpage}{121}
+\indexentry{AI agent!parallel delegation|hyperpage}{121}
+\indexentry{AI agent!independent review|hyperpage}{121}
+\indexentry{AI agent!agent-count decision|hyperpage}{125}
+\indexentry{AI agent!aiaCoordinator|hyperpage}{126}
+\indexentry{AI agent!aiaDeveloper|hyperpage}{126}
+\indexentry{AI agent!aiaReviewer|hyperpage}{126}
+\indexentry{document history|hyperpage}{134}

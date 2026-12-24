@@ -14,6 +14,7 @@ A level-1 auxiliary file: speLogicalView.aux
 A level-1 auxiliary file: speProcessView.aux
 A level-1 auxiliary file: speDevelopmentView.aux
 A level-1 auxiliary file: spePhysicalView.aux
+A level-1 auxiliary file: speHardwarePowerBudgets.aux
 A level-1 auxiliary file: speImplementation.aux
 A level-1 auxiliary file: speTests.aux
 A level-1 auxiliary file: speTraceability.aux
@@ -39,44 +40,44 @@ Database file #1: speReferences.bib
 -- See the "IEEEtran_bst_HOWTO.pdf" manual for usage information.
 
 Done.
-You've used 16 entries,
+You've used 21 entries,
             3975 wiz_defined-function locations,
-            912 strings with 10567 characters,
-and the built_in function-call counts, 6952 in all, are:
-= -- 512
-> -- 86
+            941 strings with 11525 characters,
+and the built_in function-call counts, 8472 in all, are:
+= -- 647
+> -- 91
 < -- 70
-+ -- 41
++ -- 46
 - -- 6
-* -- 305
-:= -- 1229
-add.period$ -- 16
-call.type$ -- 16
-change.case$ -- 14
+* -- 355
+:= -- 1514
+add.period$ -- 21
+call.type$ -- 21
+change.case$ -- 19
 chr.to.int$ -- 210
-cite$ -- 16
-duplicate$ -- 529
-empty$ -- 519
+cite$ -- 21
+duplicate$ -- 674
+empty$ -- 659
 format.name$ -- 0
-if$ -- 1488
+if$ -- 1818
 int.to.chr$ -- 0
-int.to.str$ -- 16
-missing$ -- 113
-newline$ -- 96
+int.to.str$ -- 21
+missing$ -- 148
+newline$ -- 111
 num.names$ -- 0
-pop$ -- 268
+pop$ -- 338
 preamble$ -- 1
 purify$ -- 0
 quote$ -- 2
-skip$ -- 535
+skip$ -- 675
 stack$ -- 0
-substring$ -- 242
-swap$ -- 419
+substring$ -- 252
+swap$ -- 504
 text.length$ -- 0
 text.prefix$ -- 0
 top$ -- 5
 type$ -- 0
 warning$ -- 0
 while$ -- 3
-width$ -- 18
-write$ -- 177
+width$ -- 23
+write$ -- 217

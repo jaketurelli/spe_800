@@ -87,6 +87,30 @@
   Available: \url{https://www.esd.whs.mil/Directives/issuances/dodi/}
 \BIBentrySTDinterwordspacing
 
+\bibitem{MSEStudentV152}
+\emph{{Modeling, Simulation, and Execution: Student Manual}}, Stevens Institute
+  of Technology, 2026, course manual supplied as mseManualStudent-V1.52.pdf.
+  Exercise 8.3, printed pp. 165--166.
+
+\bibitem{FT245RDataSheet}
+\emph{{FT245R USB FIFO IC Datasheet}}, Future Technology Devices International
+  Limited, 2015, supplied as hw\_manuals/DS\_FT245R.pdf. Sections 5.2 and 6.
+
+\bibitem{UM245RDataSheet}
+\emph{{UM245R USB--Parallel FIFO Development Module Datasheet}}, Future
+  Technology Devices International Limited, 2015, supplied as
+  hw\_manuals/DS\_UM245R.pdf. Sections 4, 6, 8, and 9.
+
+\bibitem{ADC0804DataSheet}
+\emph{{ADC0801, ADC0802, ADC0803, ADC0804, ADC0805}}, Texas Instruments, 2015,
+  supplied as hw\_manuals/adc0804-n.pdf. Sections 5, 6.3, 6.6, and 10.
+
+\bibitem{SN74LS193DataSheet}
+\emph{{SN54LS192, SN54LS193, SN74LS192, SN74LS193 Synchronous 4-Bit Up/Down
+  Counters}}, Texas Instruments, 1988, supplied as hw\_manuals/sn74ls193.pdf.
+  Recommended operating conditions and electrical characteristics, printed p.
+  8.
+
 \bibitem{HomebrewInstallation}
 \BIBentryALTinterwordspacing
 \emph{{Homebrew Installation}}, Homebrew, accessed: October 13, 2026. [Online].

@@ -29,28 +29,32 @@
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \addvspace {10\p@ }
-\addvspace {10\p@ }
-\contentsline {table}{\numberline {14.1}{Test Case Examples}}{57}{table.14.1}%
-\addvspace {10\p@ }
-\contentsline {table}{\numberline {15.1}{Traceability Register}}{65}{table.15.1}%
-\addvspace {10\p@ }
-\contentsline {table}{\numberline {16.1}{Verification Register}}{67}{table.16.1}%
-\addvspace {10\p@ }
-\contentsline {table}{\numberline {17.1}{Validation Register}}{71}{table.17.1}%
+\contentsline {table}{\numberline {13.1}{Exercise 8.3 connection and load assumptions}}{57}{table.13.1}%
+\contentsline {table}{\numberline {13.2}{Limits used in the calculations}}{58}{table.13.2}%
+\contentsline {table}{\numberline {13.3}{Exercise conclusions}}{61}{table.13.3}%
 \addvspace {10\p@ }
 \addvspace {10\p@ }
-\contentsline {table}{\numberline {A.1}{Document-Authoring Requirements}}{76}{table.A.1}%
+\contentsline {table}{\numberline {15.1}{Test Case Examples}}{64}{table.15.1}%
 \addvspace {10\p@ }
-\contentsline {table}{\numberline {B.1}{Embedded-Systems Core-Chapter Tailoring Map}}{86}{table.B.1}%
-\contentsline {table}{\numberline {B.2}{Embedded-System Requirement Categories}}{87}{table.B.2}%
-\contentsline {table}{\numberline {B.3}{Candidate Embedded-System Architecture Views}}{88}{table.B.3}%
-\contentsline {table}{\numberline {B.4}{Generic Embedded Resource Budget}}{90}{table.B.4}%
+\contentsline {table}{\numberline {16.1}{Traceability Register}}{72}{table.16.1}%
 \addvspace {10\p@ }
-\contentsline {table}{\numberline {C.1}{Repository AI Bootstrap Files}}{96}{table.C.1}%
-\contentsline {table}{\numberline {C.2}{AI Skills Register}}{99}{table.C.2}%
-\contentsline {table}{\numberline {C.3}{AI-Assisted Change Completion Checklist}}{112}{table.C.3}%
+\contentsline {table}{\numberline {17.1}{Verification Register}}{74}{table.17.1}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {18.1}{Validation Register}}{78}{table.18.1}%
 \addvspace {10\p@ }
 \addvspace {10\p@ }
+\contentsline {table}{\numberline {A.1}{Document-Authoring Requirements}}{83}{table.A.1}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {B.1}{Embedded-Systems Core-Chapter Tailoring Map}}{93}{table.B.1}%
+\contentsline {table}{\numberline {B.2}{Embedded-System Requirement Categories}}{94}{table.B.2}%
+\contentsline {table}{\numberline {B.3}{Candidate Embedded-System Architecture Views}}{95}{table.B.3}%
+\contentsline {table}{\numberline {B.4}{Generic Embedded Resource Budget}}{97}{table.B.4}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {C.1}{Repository AI Bootstrap Files}}{103}{table.C.1}%
+\contentsline {table}{\numberline {C.2}{AI Skills Register}}{106}{table.C.2}%
+\contentsline {table}{\numberline {C.3}{AI-Assisted Change Completion Checklist}}{119}{table.C.3}%
 \addvspace {10\p@ }
 \addvspace {10\p@ }
-\contentsline {table}{\numberline {G.1}{Document Update History}}{127}{table.G.1}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {G.1}{Document Update History}}{134}{table.G.1}%

@@ -91,142 +91,155 @@
 \BOOKMARK [1][-]{section.12.1}{Chapter Responsibility}{chapter.12}% 91
 \BOOKMARK [1][-]{section.12.2}{How to Use This Chapter}{chapter.12}% 92
 \BOOKMARK [1][-]{section.12.3}{Teaching Hardware and Host Boundary \(Candidate\)}{chapter.12}% 93
-\BOOKMARK [0][-]{chapter.13}{Implementation}{}% 94
+\BOOKMARK [0][-]{chapter.13}{Hardware Power Budgets}{}% 94
 \BOOKMARK [1][-]{section.13.1}{Chapter Responsibility}{chapter.13}% 95
-\BOOKMARK [1][-]{section.13.2}{How to Use This Chapter}{chapter.13}% 96
-\BOOKMARK [1][-]{section.13.3}{Example}{chapter.13}% 97
-\BOOKMARK [0][-]{chapter.14}{Tests}{}% 98
-\BOOKMARK [1][-]{section.14.1}{Chapter Responsibility}{chapter.14}% 99
-\BOOKMARK [1][-]{section.14.2}{How to Use This Chapter}{chapter.14}% 100
-\BOOKMARK [1][-]{section.14.3}{Example Test Cases}{chapter.14}% 101
-\BOOKMARK [0][-]{chapter.15}{Traceability}{}% 102
-\BOOKMARK [1][-]{section.15.1}{Chapter Responsibility}{chapter.15}% 103
-\BOOKMARK [1][-]{section.15.2}{How to Use This Chapter}{chapter.15}% 104
-\BOOKMARK [1][-]{section.15.3}{Traceability Register}{chapter.15}% 105
-\BOOKMARK [0][-]{chapter.16}{Verification}{}% 106
-\BOOKMARK [1][-]{section.16.1}{Chapter Responsibility}{chapter.16}% 107
-\BOOKMARK [1][-]{section.16.2}{How to Use This Chapter}{chapter.16}% 108
-\BOOKMARK [1][-]{section.16.3}{Verification Register}{chapter.16}% 109
-\BOOKMARK [0][-]{chapter.17}{Validation}{}% 110
-\BOOKMARK [1][-]{section.17.1}{Chapter Responsibility}{chapter.17}% 111
-\BOOKMARK [1][-]{section.17.2}{How to Use This Chapter}{chapter.17}% 112
-\BOOKMARK [1][-]{section.17.3}{Validation Register}{chapter.17}% 113
-\BOOKMARK [0][-]{chapter.18}{Release}{}% 114
-\BOOKMARK [1][-]{section.18.1}{Chapter Responsibility}{chapter.18}% 115
-\BOOKMARK [1][-]{section.18.2}{How to Use This Chapter}{chapter.18}% 116
-\BOOKMARK [1][-]{section.18.3}{Example Checklist}{chapter.18}% 117
-\BOOKMARK [0][-]{appendix.A}{Document Authoring Guide}{}% 118
-\BOOKMARK [1][-]{section.A.1}{Chapter Responsibility}{appendix.A}% 119
-\BOOKMARK [1][-]{section.A.2}{How to Use This Appendix}{appendix.A}% 120
-\BOOKMARK [1][-]{section.A.3}{Template Provenance}{appendix.A}% 121
-\BOOKMARK [1][-]{section.A.4}{AI-Assisted Authoring}{appendix.A}% 122
-\BOOKMARK [1][-]{section.A.5}{File Naming}{appendix.A}% 123
-\BOOKMARK [2][-]{subsection.A.5.1}{Document-Authoring Requirements}{section.A.5}% 124
-\BOOKMARK [1][-]{section.A.6}{One Responsibility per Chapter}{appendix.A}% 125
-\BOOKMARK [1][-]{section.A.7}{Adding a Chapter}{appendix.A}% 126
-\BOOKMARK [1][-]{section.A.8}{Diagram Authoring with TikZ}{appendix.A}% 127
-\BOOKMARK [1][-]{section.A.9}{Building the PDF}{appendix.A}% 128
-\BOOKMARK [2][-]{subsection.A.9.1}{Installing the Tools on macOS}{section.A.9}% 129
-\BOOKMARK [2][-]{subsection.A.9.2}{Installing the Tools on Windows}{section.A.9}% 130
-\BOOKMARK [2][-]{subsection.A.9.3}{Installing the Tools on Ubuntu or Debian Linux}{section.A.9}% 131
-\BOOKMARK [2][-]{subsection.A.9.4}{AI-Agent Installation}{section.A.9}% 132
-\BOOKMARK [2][-]{subsection.A.9.5}{Building on macOS and Linux}{section.A.9}% 133
-\BOOKMARK [2][-]{subsection.A.9.6}{Building with Windows PowerShell}{section.A.9}% 134
-\BOOKMARK [2][-]{subsection.A.9.7}{Manual Build Sequence}{section.A.9}% 135
-\BOOKMARK [2][-]{subsection.A.9.8}{Build Verification and Troubleshooting}{section.A.9}% 136
-\BOOKMARK [1][-]{section.A.10}{Authoring Rules}{appendix.A}% 137
-\BOOKMARK [1][-]{section.A.11}{Citations and Bibliography}{appendix.A}% 138
-\BOOKMARK [1][-]{section.A.12}{Selective Builds}{appendix.A}% 139
-\BOOKMARK [0][-]{appendix.B}{Embedded Systems Tailoring Profile}{}% 140
-\BOOKMARK [1][-]{section.B.1}{Chapter Responsibility}{appendix.B}% 141
-\BOOKMARK [1][-]{section.B.2}{How to Use This Appendix}{appendix.B}% 142
-\BOOKMARK [1][-]{section.B.3}{Applicability}{appendix.B}% 143
-\BOOKMARK [1][-]{section.B.4}{Core-Chapter Tailoring Map}{appendix.B}% 144
-\BOOKMARK [1][-]{section.B.5}{Hardware\205Software Boundary and Allocation}{appendix.B}% 145
-\BOOKMARK [1][-]{section.B.6}{Embedded Requirement Categories}{appendix.B}% 146
-\BOOKMARK [1][-]{section.B.7}{Required Architecture Views}{appendix.B}% 147
-\BOOKMARK [1][-]{section.B.8}{Interfaces and Protocols}{appendix.B}% 148
-\BOOKMARK [1][-]{section.B.9}{Resource Budgets}{appendix.B}% 149
-\BOOKMARK [1][-]{section.B.10}{Safety, Reliability, and Fault Management}{appendix.B}% 150
-\BOOKMARK [1][-]{section.B.11}{Embedded Security}{appendix.B}% 151
-\BOOKMARK [1][-]{section.B.12}{Toolchain and Configuration Control}{appendix.B}% 152
-\BOOKMARK [1][-]{section.B.13}{Embedded Verification and Validation}{appendix.B}% 153
-\BOOKMARK [1][-]{section.B.14}{AI Tailoring Instructions}{appendix.B}% 154
-\BOOKMARK [1][-]{section.B.15}{Embedded-Profile Completion Checklist}{appendix.B}% 155
-\BOOKMARK [0][-]{appendix.C}{AI Agent Usage Guide}{}% 156
-\BOOKMARK [1][-]{section.C.1}{Chapter Responsibility}{appendix.C}% 157
-\BOOKMARK [1][-]{section.C.2}{How to Use This Appendix}{appendix.C}% 158
-\BOOKMARK [1][-]{section.C.3}{Governing Principles}{appendix.C}% 159
-\BOOKMARK [1][-]{section.C.4}{AI Quick Start}{appendix.C}% 160
-\BOOKMARK [1][-]{section.C.5}{Repository AI Bootstrap}{appendix.C}% 161
-\BOOKMARK [1][-]{section.C.6}{Guide Activity}{appendix.C}% 162
-\BOOKMARK [1][-]{section.C.7}{AI Skills Register}{appendix.C}% 163
-\BOOKMARK [1][-]{section.C.8}{Task-Specific Context Packs}{appendix.C}% 164
-\BOOKMARK [2][-]{subsection.C.8.1}{Planning and Estimation Context}{section.C.8}% 165
-\BOOKMARK [2][-]{subsection.C.8.2}{Domain-Profile Context}{section.C.8}% 166
-\BOOKMARK [2][-]{subsection.C.8.3}{User-Story Context}{section.C.8}% 167
-\BOOKMARK [2][-]{subsection.C.8.4}{Requirements Context}{section.C.8}% 168
-\BOOKMARK [2][-]{subsection.C.8.5}{Use-Case Context}{section.C.8}% 169
-\BOOKMARK [2][-]{subsection.C.8.6}{Architecture Context}{section.C.8}% 170
-\BOOKMARK [2][-]{subsection.C.8.7}{Testing and Evidence Context}{section.C.8}% 171
-\BOOKMARK [2][-]{subsection.C.8.8}{Release Context}{section.C.8}% 172
-\BOOKMARK [2][-]{subsection.C.8.9}{Document-Authoring Context}{section.C.8}% 173
-\BOOKMARK [1][-]{section.C.9}{Mandatory Consistency Rules}{appendix.C}% 174
-\BOOKMARK [1][-]{section.C.10}{Skill-Specific Steps and Acceptance}{appendix.C}% 175
-\BOOKMARK [2][-]{subsection.C.10.1}{Estimate AI Work}{section.C.10}% 176
-\BOOKMARK [2][-]{subsection.C.10.2}{Initialize a Project}{section.C.10}% 177
-\BOOKMARK [2][-]{subsection.C.10.3}{Tailor an Embedded System}{section.C.10}% 178
-\BOOKMARK [2][-]{subsection.C.10.4}{Create Repository AI Bootstrap Files}{section.C.10}% 179
-\BOOKMARK [2][-]{subsection.C.10.5}{Develop User Stories}{section.C.10}% 180
-\BOOKMARK [2][-]{subsection.C.10.6}{Add or Change a Requirement}{section.C.10}% 181
-\BOOKMARK [2][-]{subsection.C.10.7}{Add or Change a Use Case}{section.C.10}% 182
-\BOOKMARK [2][-]{subsection.C.10.8}{Develop or Change Architecture}{section.C.10}% 183
-\BOOKMARK [2][-]{subsection.C.10.9}{Add Tests or Evidence}{section.C.10}% 184
-\BOOKMARK [2][-]{subsection.C.10.10}{Perform Verification}{section.C.10}% 185
-\BOOKMARK [2][-]{subsection.C.10.11}{Perform Validation}{section.C.10}% 186
-\BOOKMARK [2][-]{subsection.C.10.12}{Review and Prepare a Release}{section.C.10}% 187
-\BOOKMARK [2][-]{subsection.C.10.13}{Review Consistency}{section.C.10}% 188
-\BOOKMARK [2][-]{subsection.C.10.14}{Compile or Troubleshoot}{section.C.10}% 189
-\BOOKMARK [1][-]{section.C.11}{Example AI Requests and Prompts}{appendix.C}% 190
-\BOOKMARK [2][-]{subsection.C.11.1}{Initialize the Architecture Book}{section.C.11}% 191
-\BOOKMARK [2][-]{subsection.C.11.2}{Tailor an Embedded System}{section.C.11}% 192
-\BOOKMARK [2][-]{subsection.C.11.3}{Create Repository AI Bootstrap Files}{section.C.11}% 193
-\BOOKMARK [2][-]{subsection.C.11.4}{Develop Requirements}{section.C.11}% 194
-\BOOKMARK [2][-]{subsection.C.11.5}{Develop Use Cases}{section.C.11}% 195
-\BOOKMARK [2][-]{subsection.C.11.6}{Develop an Architecture Decision}{section.C.11}% 196
-\BOOKMARK [2][-]{subsection.C.11.7}{Develop Tests and Traceability}{section.C.11}% 197
-\BOOKMARK [2][-]{subsection.C.11.8}{Review Release Readiness}{section.C.11}% 198
-\BOOKMARK [1][-]{section.C.12}{Human Decisions and Information Boundaries}{appendix.C}% 199
-\BOOKMARK [1][-]{section.C.13}{Completion Checklist}{appendix.C}% 200
-\BOOKMARK [0][-]{appendix.D}{AI-Assisted Execution Workflow}{}% 201
-\BOOKMARK [1][-]{section.D.1}{Chapter Responsibility}{appendix.D}% 202
-\BOOKMARK [1][-]{section.D.2}{Purpose and Scope}{appendix.D}% 203
-\BOOKMARK [1][-]{section.D.3}{Starting the Workflow in an AI Chat}{appendix.D}% 204
-\BOOKMARK [2][-]{subsection.D.3.1}{Start Any Selected AI Skill}{section.D.3}% 205
-\BOOKMARK [2][-]{subsection.D.3.2}{Develop an Approved Change}{section.D.3}% 206
-\BOOKMARK [2][-]{subsection.D.3.3}{Prepare a Requirements Package}{section.D.3}% 207
-\BOOKMARK [2][-]{subsection.D.3.4}{Other AI Tools}{section.D.3}% 208
-\BOOKMARK [1][-]{section.D.4}{Plan the Selected Tasks}{appendix.D}% 209
-\BOOKMARK [1][-]{section.D.5}{Choose and Invoke Agents}{appendix.D}% 210
-\BOOKMARK [1][-]{section.D.6}{Responsibilities and Handoffs}{appendix.D}% 211
-\BOOKMARK [1][-]{section.D.7}{Develop, Integrate, and Verify}{appendix.D}% 212
-\BOOKMARK [1][-]{section.D.8}{Validate with Stakeholders}{appendix.D}% 213
-\BOOKMARK [1][-]{section.D.9}{Project Tailoring Checklist}{appendix.D}% 214
-\BOOKMARK [0][-]{appendix.E}{AI Prompt Log}{}% 215
-\BOOKMARK [1][-]{section.E.1}{Chapter Responsibility}{appendix.E}% 216
-\BOOKMARK [1][-]{section.E.2}{How to Use This Appendix}{appendix.E}% 217
-\BOOKMARK [1][-]{section.E.3}{Example Record}{appendix.E}% 218
-\BOOKMARK [1][-]{section.E.4}{Project Initialization Record}{appendix.E}% 219
-\BOOKMARK [1][-]{section.E.5}{ADC0804 Sensor-Sample Package Record}{appendix.E}% 220
-\BOOKMARK [1][-]{section.E.6}{Requirement Scope or Family Extension Record}{appendix.E}% 221
-\BOOKMARK [0][-]{appendix.F}{Test Evidence}{}% 222
-\BOOKMARK [1][-]{section.F.1}{Chapter Responsibility}{appendix.F}% 223
-\BOOKMARK [1][-]{section.F.2}{How to Use This Appendix}{appendix.F}% 224
-\BOOKMARK [1][-]{section.F.3}{Example Evidence Record}{appendix.F}% 225
-\BOOKMARK [0][-]{appendix.G}{Document History}{}% 226
-\BOOKMARK [1][-]{section.G.1}{Chapter Responsibility}{appendix.G}% 227
-\BOOKMARK [1][-]{section.G.2}{How to Use This Appendix}{appendix.G}% 228
-\BOOKMARK [0][-]{section*.387}{Glossary}{}% 229
-\BOOKMARK [0][-]{section*.389}{Acronyms}{}% 230
-\BOOKMARK [0][-]{appendix*.391}{Bibliography}{}% 231
-\BOOKMARK [0][-]{section*.392}{Index}{}% 232
+\BOOKMARK [1][-]{section.13.2}{Exercise Scope and Evidence}{chapter.13}% 96
+\BOOKMARK [1][-]{section.13.3}{Configuration and Assumptions}{chapter.13}% 97
+\BOOKMARK [1][-]{section.13.4}{Connection and Load Table}{chapter.13}% 98
+\BOOKMARK [1][-]{section.13.5}{Datasheet Limits}{chapter.13}% 99
+\BOOKMARK [1][-]{section.13.6}{Signal Loading and Fan-Out}{chapter.13}% 100
+\BOOKMARK [2][-]{subsection.13.6.1}{Shared-net input currents}{section.13.6}% 101
+\BOOKMARK [1][-]{section.13.7}{LED Loading}{chapter.13}% 102
+\BOOKMARK [1][-]{section.13.8}{USB-Fed 5 V Power Budget}{chapter.13}% 103
+\BOOKMARK [1][-]{section.13.9}{Startup, Enumeration, Suspend, and Rail Separation}{chapter.13}% 104
+\BOOKMARK [1][-]{section.13.10}{Exercise 8.3 Conclusions}{chapter.13}% 105
+\BOOKMARK [1][-]{section.13.11}{Recommended Design}{chapter.13}% 106
+\BOOKMARK [0][-]{chapter.14}{Implementation}{}% 107
+\BOOKMARK [1][-]{section.14.1}{Chapter Responsibility}{chapter.14}% 108
+\BOOKMARK [1][-]{section.14.2}{How to Use This Chapter}{chapter.14}% 109
+\BOOKMARK [1][-]{section.14.3}{Example}{chapter.14}% 110
+\BOOKMARK [0][-]{chapter.15}{Tests}{}% 111
+\BOOKMARK [1][-]{section.15.1}{Chapter Responsibility}{chapter.15}% 112
+\BOOKMARK [1][-]{section.15.2}{How to Use This Chapter}{chapter.15}% 113
+\BOOKMARK [1][-]{section.15.3}{Example Test Cases}{chapter.15}% 114
+\BOOKMARK [0][-]{chapter.16}{Traceability}{}% 115
+\BOOKMARK [1][-]{section.16.1}{Chapter Responsibility}{chapter.16}% 116
+\BOOKMARK [1][-]{section.16.2}{How to Use This Chapter}{chapter.16}% 117
+\BOOKMARK [1][-]{section.16.3}{Traceability Register}{chapter.16}% 118
+\BOOKMARK [0][-]{chapter.17}{Verification}{}% 119
+\BOOKMARK [1][-]{section.17.1}{Chapter Responsibility}{chapter.17}% 120
+\BOOKMARK [1][-]{section.17.2}{How to Use This Chapter}{chapter.17}% 121
+\BOOKMARK [1][-]{section.17.3}{Verification Register}{chapter.17}% 122
+\BOOKMARK [0][-]{chapter.18}{Validation}{}% 123
+\BOOKMARK [1][-]{section.18.1}{Chapter Responsibility}{chapter.18}% 124
+\BOOKMARK [1][-]{section.18.2}{How to Use This Chapter}{chapter.18}% 125
+\BOOKMARK [1][-]{section.18.3}{Validation Register}{chapter.18}% 126
+\BOOKMARK [0][-]{chapter.19}{Release}{}% 127
+\BOOKMARK [1][-]{section.19.1}{Chapter Responsibility}{chapter.19}% 128
+\BOOKMARK [1][-]{section.19.2}{How to Use This Chapter}{chapter.19}% 129
+\BOOKMARK [1][-]{section.19.3}{Example Checklist}{chapter.19}% 130
+\BOOKMARK [0][-]{appendix.A}{Document Authoring Guide}{}% 131
+\BOOKMARK [1][-]{section.A.1}{Chapter Responsibility}{appendix.A}% 132
+\BOOKMARK [1][-]{section.A.2}{How to Use This Appendix}{appendix.A}% 133
+\BOOKMARK [1][-]{section.A.3}{Template Provenance}{appendix.A}% 134
+\BOOKMARK [1][-]{section.A.4}{AI-Assisted Authoring}{appendix.A}% 135
+\BOOKMARK [1][-]{section.A.5}{File Naming}{appendix.A}% 136
+\BOOKMARK [2][-]{subsection.A.5.1}{Document-Authoring Requirements}{section.A.5}% 137
+\BOOKMARK [1][-]{section.A.6}{One Responsibility per Chapter}{appendix.A}% 138
+\BOOKMARK [1][-]{section.A.7}{Adding a Chapter}{appendix.A}% 139
+\BOOKMARK [1][-]{section.A.8}{Diagram Authoring with TikZ}{appendix.A}% 140
+\BOOKMARK [1][-]{section.A.9}{Building the PDF}{appendix.A}% 141
+\BOOKMARK [2][-]{subsection.A.9.1}{Installing the Tools on macOS}{section.A.9}% 142
+\BOOKMARK [2][-]{subsection.A.9.2}{Installing the Tools on Windows}{section.A.9}% 143
+\BOOKMARK [2][-]{subsection.A.9.3}{Installing the Tools on Ubuntu or Debian Linux}{section.A.9}% 144
+\BOOKMARK [2][-]{subsection.A.9.4}{AI-Agent Installation}{section.A.9}% 145
+\BOOKMARK [2][-]{subsection.A.9.5}{Building on macOS and Linux}{section.A.9}% 146
+\BOOKMARK [2][-]{subsection.A.9.6}{Building with Windows PowerShell}{section.A.9}% 147
+\BOOKMARK [2][-]{subsection.A.9.7}{Manual Build Sequence}{section.A.9}% 148
+\BOOKMARK [2][-]{subsection.A.9.8}{Build Verification and Troubleshooting}{section.A.9}% 149
+\BOOKMARK [1][-]{section.A.10}{Authoring Rules}{appendix.A}% 150
+\BOOKMARK [1][-]{section.A.11}{Citations and Bibliography}{appendix.A}% 151
+\BOOKMARK [1][-]{section.A.12}{Selective Builds}{appendix.A}% 152
+\BOOKMARK [0][-]{appendix.B}{Embedded Systems Tailoring Profile}{}% 153
+\BOOKMARK [1][-]{section.B.1}{Chapter Responsibility}{appendix.B}% 154
+\BOOKMARK [1][-]{section.B.2}{How to Use This Appendix}{appendix.B}% 155
+\BOOKMARK [1][-]{section.B.3}{Applicability}{appendix.B}% 156
+\BOOKMARK [1][-]{section.B.4}{Core-Chapter Tailoring Map}{appendix.B}% 157
+\BOOKMARK [1][-]{section.B.5}{Hardware\205Software Boundary and Allocation}{appendix.B}% 158
+\BOOKMARK [1][-]{section.B.6}{Embedded Requirement Categories}{appendix.B}% 159
+\BOOKMARK [1][-]{section.B.7}{Required Architecture Views}{appendix.B}% 160
+\BOOKMARK [1][-]{section.B.8}{Interfaces and Protocols}{appendix.B}% 161
+\BOOKMARK [1][-]{section.B.9}{Resource Budgets}{appendix.B}% 162
+\BOOKMARK [1][-]{section.B.10}{Safety, Reliability, and Fault Management}{appendix.B}% 163
+\BOOKMARK [1][-]{section.B.11}{Embedded Security}{appendix.B}% 164
+\BOOKMARK [1][-]{section.B.12}{Toolchain and Configuration Control}{appendix.B}% 165
+\BOOKMARK [1][-]{section.B.13}{Embedded Verification and Validation}{appendix.B}% 166
+\BOOKMARK [1][-]{section.B.14}{AI Tailoring Instructions}{appendix.B}% 167
+\BOOKMARK [1][-]{section.B.15}{Embedded-Profile Completion Checklist}{appendix.B}% 168
+\BOOKMARK [0][-]{appendix.C}{AI Agent Usage Guide}{}% 169
+\BOOKMARK [1][-]{section.C.1}{Chapter Responsibility}{appendix.C}% 170
+\BOOKMARK [1][-]{section.C.2}{How to Use This Appendix}{appendix.C}% 171
+\BOOKMARK [1][-]{section.C.3}{Governing Principles}{appendix.C}% 172
+\BOOKMARK [1][-]{section.C.4}{AI Quick Start}{appendix.C}% 173
+\BOOKMARK [1][-]{section.C.5}{Repository AI Bootstrap}{appendix.C}% 174
+\BOOKMARK [1][-]{section.C.6}{Guide Activity}{appendix.C}% 175
+\BOOKMARK [1][-]{section.C.7}{AI Skills Register}{appendix.C}% 176
+\BOOKMARK [1][-]{section.C.8}{Task-Specific Context Packs}{appendix.C}% 177
+\BOOKMARK [2][-]{subsection.C.8.1}{Planning and Estimation Context}{section.C.8}% 178
+\BOOKMARK [2][-]{subsection.C.8.2}{Domain-Profile Context}{section.C.8}% 179
+\BOOKMARK [2][-]{subsection.C.8.3}{User-Story Context}{section.C.8}% 180
+\BOOKMARK [2][-]{subsection.C.8.4}{Requirements Context}{section.C.8}% 181
+\BOOKMARK [2][-]{subsection.C.8.5}{Use-Case Context}{section.C.8}% 182
+\BOOKMARK [2][-]{subsection.C.8.6}{Architecture Context}{section.C.8}% 183
+\BOOKMARK [2][-]{subsection.C.8.7}{Testing and Evidence Context}{section.C.8}% 184
+\BOOKMARK [2][-]{subsection.C.8.8}{Release Context}{section.C.8}% 185
+\BOOKMARK [2][-]{subsection.C.8.9}{Document-Authoring Context}{section.C.8}% 186
+\BOOKMARK [1][-]{section.C.9}{Mandatory Consistency Rules}{appendix.C}% 187
+\BOOKMARK [1][-]{section.C.10}{Skill-Specific Steps and Acceptance}{appendix.C}% 188
+\BOOKMARK [2][-]{subsection.C.10.1}{Estimate AI Work}{section.C.10}% 189
+\BOOKMARK [2][-]{subsection.C.10.2}{Initialize a Project}{section.C.10}% 190
+\BOOKMARK [2][-]{subsection.C.10.3}{Tailor an Embedded System}{section.C.10}% 191
+\BOOKMARK [2][-]{subsection.C.10.4}{Create Repository AI Bootstrap Files}{section.C.10}% 192
+\BOOKMARK [2][-]{subsection.C.10.5}{Develop User Stories}{section.C.10}% 193
+\BOOKMARK [2][-]{subsection.C.10.6}{Add or Change a Requirement}{section.C.10}% 194
+\BOOKMARK [2][-]{subsection.C.10.7}{Add or Change a Use Case}{section.C.10}% 195
+\BOOKMARK [2][-]{subsection.C.10.8}{Develop or Change Architecture}{section.C.10}% 196
+\BOOKMARK [2][-]{subsection.C.10.9}{Add Tests or Evidence}{section.C.10}% 197
+\BOOKMARK [2][-]{subsection.C.10.10}{Perform Verification}{section.C.10}% 198
+\BOOKMARK [2][-]{subsection.C.10.11}{Perform Validation}{section.C.10}% 199
+\BOOKMARK [2][-]{subsection.C.10.12}{Review and Prepare a Release}{section.C.10}% 200
+\BOOKMARK [2][-]{subsection.C.10.13}{Review Consistency}{section.C.10}% 201
+\BOOKMARK [2][-]{subsection.C.10.14}{Compile or Troubleshoot}{section.C.10}% 202
+\BOOKMARK [1][-]{section.C.11}{Example AI Requests and Prompts}{appendix.C}% 203
+\BOOKMARK [2][-]{subsection.C.11.1}{Initialize the Architecture Book}{section.C.11}% 204
+\BOOKMARK [2][-]{subsection.C.11.2}{Tailor an Embedded System}{section.C.11}% 205
+\BOOKMARK [2][-]{subsection.C.11.3}{Create Repository AI Bootstrap Files}{section.C.11}% 206
+\BOOKMARK [2][-]{subsection.C.11.4}{Develop Requirements}{section.C.11}% 207
+\BOOKMARK [2][-]{subsection.C.11.5}{Develop Use Cases}{section.C.11}% 208
+\BOOKMARK [2][-]{subsection.C.11.6}{Develop an Architecture Decision}{section.C.11}% 209
+\BOOKMARK [2][-]{subsection.C.11.7}{Develop Tests and Traceability}{section.C.11}% 210
+\BOOKMARK [2][-]{subsection.C.11.8}{Review Release Readiness}{section.C.11}% 211
+\BOOKMARK [1][-]{section.C.12}{Human Decisions and Information Boundaries}{appendix.C}% 212
+\BOOKMARK [1][-]{section.C.13}{Completion Checklist}{appendix.C}% 213
+\BOOKMARK [0][-]{appendix.D}{AI-Assisted Execution Workflow}{}% 214
+\BOOKMARK [1][-]{section.D.1}{Chapter Responsibility}{appendix.D}% 215
+\BOOKMARK [1][-]{section.D.2}{Purpose and Scope}{appendix.D}% 216
+\BOOKMARK [1][-]{section.D.3}{Starting the Workflow in an AI Chat}{appendix.D}% 217
+\BOOKMARK [2][-]{subsection.D.3.1}{Start Any Selected AI Skill}{section.D.3}% 218
+\BOOKMARK [2][-]{subsection.D.3.2}{Develop an Approved Change}{section.D.3}% 219
+\BOOKMARK [2][-]{subsection.D.3.3}{Prepare a Requirements Package}{section.D.3}% 220
+\BOOKMARK [2][-]{subsection.D.3.4}{Other AI Tools}{section.D.3}% 221
+\BOOKMARK [1][-]{section.D.4}{Plan the Selected Tasks}{appendix.D}% 222
+\BOOKMARK [1][-]{section.D.5}{Choose and Invoke Agents}{appendix.D}% 223
+\BOOKMARK [1][-]{section.D.6}{Responsibilities and Handoffs}{appendix.D}% 224
+\BOOKMARK [1][-]{section.D.7}{Develop, Integrate, and Verify}{appendix.D}% 225
+\BOOKMARK [1][-]{section.D.8}{Validate with Stakeholders}{appendix.D}% 226
+\BOOKMARK [1][-]{section.D.9}{Project Tailoring Checklist}{appendix.D}% 227
+\BOOKMARK [0][-]{appendix.E}{AI Prompt Log}{}% 228
+\BOOKMARK [1][-]{section.E.1}{Chapter Responsibility}{appendix.E}% 229
+\BOOKMARK [1][-]{section.E.2}{How to Use This Appendix}{appendix.E}% 230
+\BOOKMARK [1][-]{section.E.3}{Example Record}{appendix.E}% 231
+\BOOKMARK [1][-]{section.E.4}{Project Initialization Record}{appendix.E}% 232
+\BOOKMARK [1][-]{section.E.5}{ADC0804 Sensor-Sample Package Record}{appendix.E}% 233
+\BOOKMARK [1][-]{section.E.6}{Requirement Scope or Family Extension Record}{appendix.E}% 234
+\BOOKMARK [0][-]{appendix.F}{Test Evidence}{}% 235
+\BOOKMARK [1][-]{section.F.1}{Chapter Responsibility}{appendix.F}% 236
+\BOOKMARK [1][-]{section.F.2}{How to Use This Appendix}{appendix.F}% 237
+\BOOKMARK [1][-]{section.F.3}{Example Evidence Record}{appendix.F}% 238
+\BOOKMARK [0][-]{appendix.G}{Document History}{}% 239
+\BOOKMARK [1][-]{section.G.1}{Chapter Responsibility}{appendix.G}% 240
+\BOOKMARK [1][-]{section.G.2}{How to Use This Appendix}{appendix.G}% 241
+\BOOKMARK [0][-]{section*.387}{Glossary}{}% 242
+\BOOKMARK [0][-]{section*.389}{Acronyms}{}% 243
+\BOOKMARK [0][-]{appendix*.391}{Bibliography}{}% 244
+\BOOKMARK [0][-]{section*.392}{Index}{}% 245
